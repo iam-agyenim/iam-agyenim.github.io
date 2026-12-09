@@ -1,7 +1,7 @@
 /* ==========================================================================
    Richmond Agyenim-Boateng · a desk that notices you
    One page, drawn from content.json:
-   - A wallpaper of dots that brightens near the visitor, like a proximity sensor
+   - A night skyline that lights up around the visitor, with a field of listening dots on top
    - Desktop icons and a dock that open windows (drag, focus, minimise, maximise)
    - Apps: About, Projects (+ one window per project), Experience, Skills,
      How I work, The Board (projects as chess pieces), Terminal, Contact, Résumé
@@ -746,16 +746,39 @@
       if (!reduceMotion && !document.hidden) requestAnimationFrame(frame);
     }
 
-    // the wallpaper's dunes lean toward the pointer, nearer ones more
+    // the skyline drifts with the pointer and lights up around it; glass
+    // catches a highlight where the pointer crosses it
     const wall = $('#wall');
     const setPointer = (e) => {
       pointer = e.target.closest && e.target.closest('.win, .dock, .menubar, .simple') ? pointer : { x: e.clientX, y: e.clientY };
-      if (!reduceMotion && wall) {
-        wall.style.setProperty('--px', ((e.clientX / innerWidth) - 0.5) * 2);
-        wall.style.setProperty('--py', ((e.clientY / innerHeight) - 0.5) * 2);
+      if (wall) {
+        wall.style.setProperty('--mx', e.clientX + 'px');
+        wall.style.setProperty('--my', e.clientY + 'px');
+        if (!reduceMotion) {
+          wall.style.setProperty('--px', ((e.clientX / innerWidth) - 0.5) * 2);
+          wall.style.setProperty('--py', ((e.clientY / innerHeight) - 0.5) * 2);
+        }
+      }
+      const glass = e.target.closest && e.target.closest('.win, .dock');
+      if (glass) {
+        const r = glass.getBoundingClientRect();
+        glass.style.setProperty('--gx', (e.clientX - r.left) + 'px');
+        glass.style.setProperty('--gy', (e.clientY - r.top) + 'px');
       }
       if (reduceMotion) frame(performance.now());
     };
+    // a click on the empty desk sends a sonar ping across the city
+    addEventListener('click', (e) => {
+      if (reduceMotion || !e.target.closest || e.target.closest('button, a, .win, .dock, .menubar, .simple, .sticky, .hello, input, dialog')) return;
+      if (!e.target.closest('.desk')) return;
+      ['', ' two'].forEach((cls) => {
+        const ring = document.createElement('span');
+        ring.className = 'sonar' + cls;
+        ring.style.left = e.clientX + 'px'; ring.style.top = e.clientY + 'px';
+        ring.addEventListener('animationend', () => ring.remove());
+        document.body.appendChild(ring);
+      });
+    });
     addEventListener('pointermove', setPointer, { passive: true });
     addEventListener('pointerdown', setPointer, { passive: true });
     document.documentElement.addEventListener('pointerleave', () => { pointer = null; if (reduceMotion) frame(performance.now()); });

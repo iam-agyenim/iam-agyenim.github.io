@@ -6,14 +6,10 @@
 
 /* Dark is the default; visitors can switch to light with the menu bar toggle. */
 :root {
-  /* wallpaper: desert dunes under a night sky */
-  --sky-1: #070818; --sky-2: #15123a; --sky-3: #3b1d4f;
-  --sun: #ff8a4c; --blob-1: #6a3fe0; --blob-2: #d23f7d;
-  --d1a: #2b2163; --d1b: #1a1442;
-  --d2a: #5b2c86; --d2b: #2c1a55;
-  --d3a: #b84a6e; --d3b: #5a2160;
-  --d4a: #1c1335; --d4b: #0a0816;
-  --crest: rgba(255, 255, 255, 0.16); --stars: 1;
+  /* wallpaper: the skyline photo, dimmed away from the pointer */
+  --sky-1: #0c0b17;
+  --wall-filter: brightness(0.9) saturate(1.1);
+  --wall-dim: rgba(6, 6, 18, 0.5); --wall-veil: transparent;
   --label-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
   --hello-shadow: 0 2px 24px rgba(5, 4, 20, 0.55);
   --glow-text: #ffb48f;
@@ -21,8 +17,9 @@
   --glow: #ff8a5c; --glow-rgb: 255, 138, 92; --glow-soft: rgba(255, 138, 92, 0.18);
 
   /* glass */
-  --win: rgba(28, 27, 38, 0.78); --win-solid: #1d1c27; --bar: rgba(44, 42, 58, 0.62); --chrome: rgba(16, 15, 28, 0.42);
-  --rim: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --win: rgba(22, 21, 34, 0.6); --win-solid: #1d1c27; --bar: rgba(255, 255, 255, 0.04); --chrome: rgba(20, 18, 34, 0.28);
+  --rim: inset 0 1px 0 rgba(255, 255, 255, 0.28), inset 0 -1px 0 rgba(255, 255, 255, 0.06), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  --sheen: rgba(255, 255, 255, 0.14);
   --ink: #f2f1f8; --ink-2: #bdbbcf; --ink-3: #85839a;
   --line: rgba(255, 255, 255, 0.09); --field: rgba(255, 255, 255, 0.05);
   --accent: #8f9bff; --accent-ink: #0b0c18; --accent-soft: rgba(143, 155, 255, 0.15);
@@ -38,22 +35,19 @@
   color-scheme: dark;
 }
 :root[data-theme="light"] {
-  /* the same dunes at dawn */
-  --sky-1: #fbf1ea; --sky-2: #f6dcd6; --sky-3: #eec3c9;
-  --sun: #ffb36b; --blob-1: #b9a6ff; --blob-2: #ff9fb6;
-  --d1a: #d9c6f2; --d1b: #c7b1ea;
-  --d2a: #f0a9c2; --d2b: #d98bb2;
-  --d3a: #ffb07a; --d3b: #f08a7a;
-  --d4a: #fbe6d6; --d4b: #f6d3bd;
-  --crest: rgba(255, 255, 255, 0.55); --stars: 0;
+  /* the same skyline, washed toward dawn */
+  --sky-1: #f3eef0;
+  --wall-filter: brightness(1.25) saturate(0.85) contrast(0.9);
+  --wall-dim: rgba(255, 246, 240, 0.28); --wall-veil: rgba(255, 240, 232, 0.32);
   --label-shadow: 0 1px 6px rgba(255, 255, 255, 0.9);
   --hello-shadow: 0 1px 18px rgba(255, 255, 255, 0.6);
   --glow-text: #e2531f;
   --dot: rgba(70, 40, 60, 0.1);
   --glow: #ff6a3d; --glow-rgb: 255, 106, 61; --glow-soft: rgba(255, 106, 61, 0.16);
 
-  --win: rgba(255, 255, 255, 0.82); --win-solid: #ffffff; --bar: rgba(246, 244, 248, 0.75); --chrome: rgba(255, 255, 255, 0.45);
-  --rim: inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  --win: rgba(255, 255, 255, 0.66); --win-solid: #ffffff; --bar: rgba(255, 255, 255, 0.25); --chrome: rgba(255, 255, 255, 0.35);
+  --rim: inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 -1px 0 rgba(255, 255, 255, 0.35), inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+  --sheen: rgba(255, 255, 255, 0.5);
   --ink: #17161f; --ink-2: #4b4a5c; --ink-3: #8b8a9b;
   --line: rgba(23, 22, 31, 0.1); --field: rgba(23, 22, 31, 0.04);
   --accent: #3446f0; --accent-ink: #ffffff; --accent-soft: rgba(52, 70, 240, 0.1);
@@ -71,13 +65,28 @@ body {
 }
 
 /* ---------------------------------------------------------- wallpaper */
-.wall { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; z-index: 0; pointer-events: none; }
-.w-layer { transform: translate(calc(var(--px, 0) * var(--d) * 1px), calc(var(--py, 0) * var(--d) * 0.45px)); transition: transform 1.4s cubic-bezier(.2,.7,.2,1); }
-.w-crest { fill: none; stroke: var(--crest); stroke-width: 1.4; }
-.w-stars { opacity: var(--stars); transition: opacity 0.6s; }
-.w-stars circle:nth-child(4n) { animation: twinkle 5s ease-in-out infinite; }
-.w-stars circle:nth-child(7n) { animation: twinkle 7s ease-in-out infinite 1.5s; }
-@keyframes twinkle { 50% { opacity: 0.1; } }
+.wall { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; background: var(--sky-1); --mx: 50%; --my: 60%; }
+.wall img {
+  position: absolute; inset: -30px; width: calc(100% + 60px); height: calc(100% + 60px); max-width: none;
+  object-fit: cover; object-position: 50% 72%; filter: var(--wall-filter);
+  transform: translate(calc(var(--px, 0) * -18px), calc(var(--py, 0) * -10px)) scale(1.02);
+  transition: transform 1.6s cubic-bezier(.2,.7,.2,1), filter 0.6s;
+}
+/* a soft torch: the city is brighter where you are, dimmer everywhere else */
+.wall-light {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(circle 420px at var(--mx) var(--my), transparent 0, var(--wall-dim) 100%),
+    linear-gradient(var(--wall-veil), var(--wall-veil));
+}
+.sonar {
+  position: fixed; z-index: 1; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; pointer-events: none;
+  border: 1.5px solid rgba(var(--glow-rgb), 0.9); box-shadow: 0 0 18px rgba(var(--glow-rgb), 0.6);
+  animation: sonar 1.4s cubic-bezier(.1,.6,.3,1) forwards;
+}
+.sonar.two { animation-delay: 0.18s; opacity: 0; }
+@keyframes sonar { 0% { transform: scale(0.4); opacity: 1; } 100% { transform: scale(22); opacity: 0; } }
+.defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 
 button { font: inherit; color: inherit; }
 a { color: inherit; }
@@ -107,8 +116,8 @@ img, svg, video, iframe { display: block; max-width: 100%; }
 .menubar {
   position: fixed; inset: 0 0 auto 0; z-index: 60; height: var(--mb);
   display: flex; align-items: center; gap: 18px; padding: 0 14px;
-  background: var(--chrome); backdrop-filter: blur(20px) saturate(1.6); -webkit-backdrop-filter: blur(20px) saturate(1.6);
-  border-bottom: 1px solid var(--line); font-size: 0.86rem;
+  background: var(--chrome); backdrop-filter: blur(24px) saturate(1.9) brightness(1.05); -webkit-backdrop-filter: blur(24px) saturate(1.9) brightness(1.05);
+  border-bottom: 1px solid var(--line); box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.05); font-size: 0.86rem;
 }
 .mb-brand { display: inline-flex; align-items: center; gap: 8px; background: none; border: 0; padding: 0; cursor: pointer; }
 .mb-brand b { font: 700 0.92rem var(--display); letter-spacing: -0.01em; }
@@ -191,9 +200,9 @@ img, svg, video, iframe { display: block; max-width: 100%; }
 .dock {
   position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); z-index: 55;
   display: flex; align-items: flex-end; gap: 6px; padding: 7px 9px;
-  background: var(--chrome); border: 1px solid var(--line); border-radius: 20px;
-  backdrop-filter: blur(22px) saturate(1.6); -webkit-backdrop-filter: blur(22px) saturate(1.6);
-  box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.5), var(--rim);
+  background: linear-gradient(180deg, var(--sheen), transparent 60%), var(--chrome); border: 0; border-radius: 24px; isolation: isolate;
+  backdrop-filter: blur(14px) saturate(2) brightness(1.08); -webkit-backdrop-filter: blur(14px) saturate(2) brightness(1.08);
+  box-shadow: 0 24px 50px -22px rgba(0, 0, 0, 0.6), var(--rim);
 }
 .dock-item { position: relative; width: 50px; height: 50px; padding: 0; background: none; border: 0; cursor: pointer; transition: transform 0.18s cubic-bezier(.3,.7,.2,1); transform-origin: bottom center; }
 .dock-item svg { width: 100%; height: 100%; }
@@ -216,9 +225,16 @@ body.simple-on .win[data-layer="desk"] { visibility: hidden; }
 .win {
   position: absolute; display: flex; flex-direction: column; pointer-events: auto;
   min-width: 320px; min-height: 220px; resize: both; overflow: hidden;
-  background: var(--win); color: var(--ink); border-radius: 13px; box-shadow: var(--shadow), var(--rim);
-  backdrop-filter: blur(30px) saturate(1.5); -webkit-backdrop-filter: blur(30px) saturate(1.5);
+  background: var(--win); color: var(--ink); box-shadow: var(--shadow), var(--rim);
+  backdrop-filter: blur(34px) saturate(1.9) brightness(1.04); -webkit-backdrop-filter: blur(34px) saturate(1.9) brightness(1.04);
+  border-radius: 16px; isolation: isolate;
   transition: opacity 0.16s, transform 0.2s cubic-bezier(.2,.8,.2,1);
+}
+/* specular highlight that slides across the glass with the pointer */
+.win::before, .dock::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 3;
+  background: radial-gradient(circle 240px at var(--gx, 30%) var(--gy, -20%), var(--sheen), transparent 70%);
+  mix-blend-mode: overlay;
 }
 .win.opening { opacity: 0; transform: scale(0.96) translateY(10px); }
 .win.closing { opacity: 0; transform: scale(0.97); }
@@ -229,6 +245,7 @@ body.simple-on .win[data-layer="desk"] { visibility: hidden; }
 .win-bar {
   position: relative; flex: none; height: 38px; display: flex; align-items: center; padding: 0 12px;
   background: var(--bar); border-bottom: 1px solid var(--line); cursor: grab; touch-action: none;
+  box-shadow: inset 0 1px 0 var(--sheen);
 }
 .win.dragging .win-bar { cursor: grabbing; }
 .lights { display: flex; gap: 8px; position: relative; z-index: 1; }
