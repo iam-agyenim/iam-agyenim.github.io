@@ -4,7 +4,7 @@
    - A night skyline that lights up around the visitor, with a field of listening dots on top
    - Desktop icons and a dock that open windows (drag, focus, minimise, maximise)
    - Apps: About, Projects (+ one window per project), Experience, Skills,
-     How I work, The Board (projects as chess pieces), Terminal, Contact, Résumé
+     How I work, Chess (play the desk), Terminal, Contact, Résumé
    - Simple view: the same content as one plain, scrolling page
    On phones the desk becomes a home screen and windows open full screen.
    ========================================================================== */
@@ -62,13 +62,13 @@
     experience: { title: 'Experience', icon: 'folder', w: 640, h: 560, render: experienceApp },
     skills:     { title: 'Skills.txt', icon: 'doc', w: 560, h: 480, render: skillsApp },
     process:    { title: 'How I work.txt', icon: 'doc', w: 640, h: 600, render: processApp },
-    board:      { title: 'The Board', icon: 'board', w: 820, h: 660, render: boardApp },
+    board:      { title: 'Chess', icon: 'board', w: 820, h: 660, render: boardApp },
     terminal:   { title: 'Terminal', icon: 'term', w: 660, h: 420, render: terminalApp },
     contact:    { title: 'Say hello', icon: 'mail', w: 540, h: 470, render: contactApp },
     resume:     { title: 'Résumé.pdf', icon: 'pdf', w: 760, h: 820, render: resumeApp },
   };
-  const DESK_ICONS = [['about', 'About Me.txt'], ['projects', 'Projects'], ['experience', 'Experience'], ['skills', 'Skills.txt'], ['process', 'How I work.txt'], ['resume', 'Résumé.pdf'], ['contact', 'Say hello'], ['board', 'The Board'], ['terminal', 'Terminal'], ['simple', 'Simple view']];
-  const DOCK = [['contact', 'Say hello'], ['resume', 'Résumé'], ['board', 'The Board'], ['terminal', 'Terminal'], ['projects', 'Projects'], 'sep', ['simple', 'Simple view']];
+  const DESK_ICONS = [['about', 'About Me.txt'], ['projects', 'Projects'], ['experience', 'Experience'], ['skills', 'Skills.txt'], ['process', 'How I work.txt'], ['resume', 'Résumé.pdf'], ['contact', 'Say hello'], ['board', 'Chess'], ['terminal', 'Terminal'], ['simple', 'Simple view']];
+  const DOCK = [['contact', 'Say hello'], ['resume', 'Résumé'], ['board', 'Chess'], ['terminal', 'Terminal'], ['projects', 'Projects'], 'sep', ['simple', 'Simple view']];
   const iconFor = (id) => (id === 'simple' ? ICON.simple : ICON[(APPS[id] || {}).icon] || ICON.doc);
 
   /* ============================================================ paint */
@@ -314,7 +314,7 @@
           <button class="btn ghost" type="button" data-open="resume">Résumé</button>
           <button class="btn ghost" type="button" data-open="contact">Say hello</button>
         </div>
-        <p class="tip mono">Tip: try the Terminal, or play The Board, where every project is a chess piece.</p>
+        <p class="tip mono">Tip: try the Terminal, or play a game of Chess against the desk.</p>
       </div>`;
   }
 
@@ -374,7 +374,6 @@
           ${cats.length ? `<div><dt>Category</dt><dd>${cats.map(esc).join(', ')}</dd></div>` : ''}
           ${(p.tools || []).length ? `<div><dt>Tools</dt><dd><ul class="tags">${p.tools.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></dd></div>` : ''}
           ${(p.links || []).length ? `<div><dt>Links</dt><dd class="links">${p.links.map((l) => `<a href="${esc(safeUrl(l.url))}"${ext(l.url)}>${esc(l.label)} ↗</a>`).join('')}</dd></div>` : ''}
-          ${p.piece ? `<div><dt>On the board</dt><dd><span class="glyph">${GLYPH[p.piece.type]}${VS}</span> ${esc(NAME[p.piece.type])}. ${esc(p.piece.why || '')}</dd></div>` : ''}
         </dl>
         <div class="doc">
           ${how.length ? `<section class="doc-summary">${p.howTitle ? `<h4 class="kicker">${esc(p.howTitle)}</h4>` : ''}${how.map((t) => `<p>${rich(t)}</p>`).join('')}</section>` : ''}
@@ -483,89 +482,226 @@
   // Every project with a piece sits on its square. Click a piece to read about
   // its project and see where it could move; click a dot to move it there.
   function boardApp(body) {
-    const pieces = D.projects.filter((p) => p.piece && /^[a-h][1-8]$/.test(p.piece.square || ''))
-      .map((p) => ({ p, sq: p.piece.square, home: p.piece.square }));
-    const intro = D.board || {};
+    // A small, complete chess game: you play white against an engine that
+    // searches a few moves ahead. Castling, en passant and promotion included.
+    const G = { K: '♚', Q: '♛', R: '♜', B: '♝', N: '♞', P: '♟' };
+    const NAMES = { K: 'King', Q: 'Queen', R: 'Rook', B: 'Bishop', N: 'Knight', P: 'Pawn' };
+    const VAL = { P: 100, N: 320, B: 330, R: 500, Q: 900, K: 0 };
+    // centre-loving bonus for knights/bishops/pawns, from white's side
+    const CENTER = [0, 1, 2, 3, 3, 2, 1, 0];
+    const LEVELS = [['Easy', 1], ['Normal', 2], ['Hard', 3]];
+
     body.innerHTML = `
       <div class="board-app">
-        <div class="board-wrap"><div class="chess" role="grid" aria-label="Chess board of projects"></div>
-          <div class="files mono" aria-hidden="true">${'abcdefgh'.split('').map((f) => `<span>${f}</span>`).join('')}</div></div>
-        <aside class="board-panel" aria-live="polite">
-          <h3 class="case-title small">${esc(intro.title || 'Every project is a piece.')}</h3>
-          <p class="muted">${esc(intro.introText || 'Click a piece to see its project and its moves.')}</p>
-          <div class="board-info"></div>
-          <div class="row-btns"><button type="button" class="btn ghost small" data-act="random">Make a move for me</button><button type="button" class="btn ghost small" data-act="reset">Reset</button></div>
-          <p class="board-log mono">No moves yet.</p>
+        <div class="board-wrap">
+          <div class="captured mono" data-side="b"></div>
+          <div class="chess" role="grid" aria-label="Chess board"></div>
+          <div class="files mono" aria-hidden="true">${'abcdefgh'.split('').map((f) => `<span>${f}</span>`).join('')}</div>
+          <div class="captured mono" data-side="w"></div>
+        </div>
+        <aside class="board-panel">
+          <h3 class="case-title small">Play me at chess.</h3>
+          <p class="muted">You're white. The engine on this desk plays black, and it thinks a few moves ahead.</p>
+          <p class="chess-status" aria-live="polite"></p>
+          <div class="seg" role="radiogroup" aria-label="Difficulty">${LEVELS.map(([l, d]) => `<button type="button" role="radio" data-depth="${d}">${l}</button>`).join('')}</div>
+          <div class="row-btns"><button type="button" class="btn small" data-act="new">New game</button><button type="button" class="btn ghost small" data-act="undo">Undo</button></div>
+          <ol class="chess-log mono"></ol>
         </aside>
       </div>`;
-    const grid = $('.chess', body), info = $('.board-info', body), log = $('.board-log', body);
-    let sel = null, moves = [], count = 0;
-    const at = (sq) => pieces.find((x) => x.sq === sq);
-    const coord = (sq) => [sq.charCodeAt(0) - 97, +sq[1] - 1];
-    const name = (f, r) => (f >= 0 && f < 8 && r >= 0 && r < 8 ? String.fromCharCode(97 + f) + (r + 1) : null);
+    const grid = $('.chess', body), status = $('.chess-status', body), logEl = $('.chess-log', body);
+    const color = (p) => (p ? (p === p.toUpperCase() ? 'w' : 'b') : null);
+    const sqName = (i) => 'abcdefgh'[i % 8] + (Math.floor(i / 8) + 1);
 
-    function legal(x) {
-      const [f, r] = coord(x.sq);
-      const out = [];
-      const ray = (df, dr, max = 8) => { for (let k = 1; k <= max; k++) { const s = name(f + df * k, r + dr * k); if (!s || at(s)) break; out.push(s); } };
-      const t = x.p.piece.type;
-      if (t === 'R' || t === 'Q') [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(([a, b]) => ray(a, b));
-      if (t === 'B' || t === 'Q') [[1, 1], [1, -1], [-1, 1], [-1, -1]].forEach(([a, b]) => ray(a, b));
-      if (t === 'K') [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]].forEach(([a, b]) => ray(a, b, 1));
-      if (t === 'N') [[1, 2], [2, 1], [-1, 2], [-2, 1], [1, -2], [2, -1], [-1, -2], [-2, -1]].forEach(([a, b]) => { const s = name(f + a, r + b); if (s && !at(s)) out.push(s); });
-      if (t === 'P') { const s1 = name(f, r + 1); if (s1 && !at(s1)) { out.push(s1); const s2 = name(f, r + 2); if (r === 1 && s2 && !at(s2)) out.push(s2); } }
+    function start() {
+      const back = 'RNBQKBNR';
+      const b = new Array(64).fill(null);
+      for (let f = 0; f < 8; f++) { b[f] = back[f]; b[8 + f] = 'P'; b[48 + f] = 'p'; b[56 + f] = back[f].toLowerCase(); }
+      return { b, turn: 'w', castle: { K: true, Q: true, k: true, q: true }, ep: -1 };
+    }
+
+    function attacked(b, sq, by) {
+      const f = sq % 8, r = Math.floor(sq / 8);
+      const at = (ff, rr) => (ff >= 0 && ff < 8 && rr >= 0 && rr < 8 ? b[rr * 8 + ff] : undefined);
+      const is = (p, t) => p && color(p) === by && p.toUpperCase() === t;
+      const pr = by === 'w' ? r - 1 : r + 1;
+      if (is(at(f - 1, pr), 'P') || is(at(f + 1, pr), 'P')) return true;
+      for (const [a, c] of [[1, 2], [2, 1], [-1, 2], [-2, 1], [1, -2], [2, -1], [-1, -2], [-2, -1]]) if (is(at(f + a, r + c), 'N')) return true;
+      for (let a = -1; a <= 1; a++) for (let c = -1; c <= 1; c++) if ((a || c) && is(at(f + a, r + c), 'K')) return true;
+      const rays = (dirs, types) => dirs.some(([a, c]) => {
+        for (let k = 1; k < 8; k++) { const p = at(f + a * k, r + c * k); if (p === undefined) return false; if (p) return color(p) === by && types.includes(p.toUpperCase()); }
+        return false;
+      });
+      return rays([[1, 0], [-1, 0], [0, 1], [0, -1]], 'RQ') || rays([[1, 1], [1, -1], [-1, 1], [-1, -1]], 'BQ');
+    }
+
+    function pseudo(s) {
+      const out = [], b = s.b, me = s.turn, them = me === 'w' ? 'b' : 'w';
+      for (let i = 0; i < 64; i++) {
+        const p = b[i]; if (!p || color(p) !== me) continue;
+        const t = p.toUpperCase(), f = i % 8, r = Math.floor(i / 8);
+        const add = (to, extra) => out.push(Object.assign({ from: i, to, piece: p, cap: b[to] }, extra));
+        const step = (a, c) => { const ff = f + a, rr = r + c; if (ff < 0 || ff > 7 || rr < 0 || rr > 7) return null; return rr * 8 + ff; };
+        if (t === 'P') {
+          const dir = me === 'w' ? 1 : -1, startR = me === 'w' ? 1 : 6, lastR = me === 'w' ? 7 : 0;
+          const one = step(0, dir);
+          if (one !== null && !b[one]) {
+            add(one, Math.floor(one / 8) === lastR ? { promo: me === 'w' ? 'Q' : 'q' } : {});
+            const two = step(0, 2 * dir);
+            if (r === startR && !b[two]) add(two, { double: true });
+          }
+          for (const a of [-1, 1]) {
+            const to = step(a, dir); if (to === null) continue;
+            if (b[to] && color(b[to]) === them) add(to, Math.floor(to / 8) === lastR ? { promo: me === 'w' ? 'Q' : 'q' } : {});
+            else if (to === s.ep) add(to, { epCap: to - 8 * dir, cap: b[to - 8 * dir] });
+          }
+        } else if (t === 'N' || t === 'K') {
+          const d = t === 'N' ? [[1, 2], [2, 1], [-1, 2], [-2, 1], [1, -2], [2, -1], [-1, -2], [-2, -1]] : [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]];
+          for (const [a, c] of d) { const to = step(a, c); if (to !== null && color(b[to]) !== me) add(to); }
+          if (t === 'K') {
+            const home = me === 'w' ? 4 : 60, k = me === 'w' ? 'K' : 'k', q = me === 'w' ? 'Q' : 'q';
+            if (i === home && !attacked(b, i, them)) {
+              if (s.castle[k] && !b[i + 1] && !b[i + 2] && b[i + 3] === (me === 'w' ? 'R' : 'r') && !attacked(b, i + 1, them) && !attacked(b, i + 2, them)) add(i + 2, { castle: 'k' });
+              if (s.castle[q] && !b[i - 1] && !b[i - 2] && !b[i - 3] && b[i - 4] === (me === 'w' ? 'R' : 'r') && !attacked(b, i - 1, them) && !attacked(b, i - 2, them)) add(i - 2, { castle: 'q' });
+            }
+          }
+        } else {
+          const d = [];
+          if (t !== 'B') d.push([1, 0], [-1, 0], [0, 1], [0, -1]);
+          if (t !== 'R') d.push([1, 1], [1, -1], [-1, 1], [-1, -1]);
+          for (const [a, c] of d) for (let k = 1; k < 8; k++) {
+            const to = step(a * k, c * k); if (to === null) break;
+            if (!b[to]) { add(to); continue; }
+            if (color(b[to]) === them) add(to);
+            break;
+          }
+        }
+      }
       return out;
     }
 
+    function play(s, m) {
+      const b = s.b.slice(), castle = Object.assign({}, s.castle);
+      b[m.to] = m.promo || m.piece; b[m.from] = null;
+      if (m.epCap !== undefined) b[m.epCap] = null;
+      if (m.castle === 'k') { b[m.to - 1] = b[m.to + 1]; b[m.to + 1] = null; }
+      if (m.castle === 'q') { b[m.to + 1] = b[m.to - 2]; b[m.to - 2] = null; }
+      if (m.piece === 'K') castle.K = castle.Q = false;
+      if (m.piece === 'k') castle.k = castle.q = false;
+      [[0, 'Q'], [7, 'K'], [56, 'q'], [63, 'k']].forEach(([sq, c]) => { if (m.from === sq || m.to === sq) castle[c] = false; });
+      return { b, turn: s.turn === 'w' ? 'b' : 'w', castle, ep: m.double ? (m.from + m.to) / 2 : -1 };
+    }
+
+    const kingAt = (b, c) => b.indexOf(c === 'w' ? 'K' : 'k');
+    const inCheck = (s) => attacked(s.b, kingAt(s.b, s.turn), s.turn === 'w' ? 'b' : 'w');
+    const legal = (s) => pseudo(s).filter((m) => { const n = play(s, m); return !attacked(n.b, kingAt(n.b, s.turn), n.turn); });
+
+    // ------------------------------------------------------------- engine
+    function evaluate(b) { // from white's point of view
+      let v = 0;
+      for (let i = 0; i < 64; i++) {
+        const p = b[i]; if (!p) continue;
+        const t = p.toUpperCase(), f = i % 8, r = Math.floor(i / 8);
+        let x = VAL[t];
+        if (t === 'N' || t === 'B') x += (CENTER[f] + CENTER[r]) * 6;
+        if (t === 'P') x += (color(p) === 'w' ? r - 1 : 6 - r) * 8 + CENTER[f] * 3;
+        v += color(p) === 'w' ? x : -x;
+      }
+      return v;
+    }
+    function search(s, depth, alpha, beta) {
+      const moves = legal(s);
+      if (!moves.length) return inCheck(s) ? -100000 - depth : 0;
+      if (depth === 0) return (s.turn === 'w' ? 1 : -1) * evaluate(s.b);
+      moves.sort((a, c) => (c.cap ? VAL[c.cap.toUpperCase()] : 0) - (a.cap ? VAL[a.cap.toUpperCase()] : 0));
+      for (const m of moves) {
+        const v = -search(play(s, m), depth - 1, -beta, -alpha);
+        if (v >= beta) return beta;
+        if (v > alpha) alpha = v;
+      }
+      return alpha;
+    }
+    function best(s, depth) {
+      const moves = legal(s).sort(() => Math.random() - 0.5);
+      let top = null, score = -Infinity;
+      for (const m of moves) {
+        const v = -search(play(s, m), depth - 1, -Infinity, -score);
+        if (v > score) { score = v; top = m; }
+      }
+      return top;
+    }
+
+    // ----------------------------------------------------------------- UI
+    let state, history, sel, targets, last, thinking, depth = 2, log;
+    const notation = (s, m) => {
+      if (m.castle) return m.castle === 'k' ? 'O-O' : 'O-O-O';
+      const t = m.piece.toUpperCase();
+      return `${t === 'P' ? (m.cap ? sqName(m.from)[0] : '') : t}${m.cap ? 'x' : ''}${sqName(m.to)}${m.promo ? '=Q' : ''}`;
+    };
+
+    function reset() { state = start(); history = []; log = []; sel = null; targets = []; last = null; thinking = false; draw(); }
+
     function draw() {
+      const moves = legal(state), check = inCheck(state), king = kingAt(state.b, state.turn);
       let html = '';
       for (let r = 7; r >= 0; r--) for (let f = 0; f < 8; f++) {
-        const sq = name(f, r), x = at(sq), dark = (f + r) % 2 === 0;
-        const isSel = sel && x === sel, isMove = moves.includes(sq);
-        html += `<button type="button" class="sq${dark ? ' d' : ''}${isSel ? ' sel' : ''}${isMove ? ' mv' : ''}" data-sq="${sq}"
-          aria-label="${sq}${x ? `: ${NAME[x.p.piece.type]}, ${esc(x.p.title)}` : isMove ? ': move here' : ''}"${f === 0 ? ` data-rank="${r + 1}"` : ''}>${x ? `<span class="pc">${GLYPH[x.p.piece.type]}${VS}</span>` : ''}</button>`;
+        const i = r * 8 + f, p = state.b[i], dark = (f + r) % 2 === 0;
+        const cls = ['sq', dark && 'd', sel === i && 'sel', targets.includes(i) && (p ? 'cap' : 'mv'), last && (last.from === i || last.to === i) && 'last', check && i === king && 'check'].filter(Boolean).join(' ');
+        html += `<button type="button" class="${cls}" data-i="${i}" aria-label="${sqName(i)}${p ? `: ${color(p) === 'w' ? 'white' : 'black'} ${NAMES[p.toUpperCase()]}` : ''}"${f === 0 ? ` data-rank="${r + 1}"` : ''}>${p ? `<span class="pc ${color(p)}">${G[p.toUpperCase()]}︎</span>` : ''}</button>`;
       }
       grid.innerHTML = html;
+      // captured pieces
+      const count = (c) => { const onBoard = state.b.filter((p) => p && color(p) === c).map((p) => p.toUpperCase()); const full = 'QRRBBNNPPPPPPPP'.split(''); onBoard.forEach((t) => { const k = full.indexOf(t); if (k >= 0) full.splice(k, 1); }); return full; };
+      $('[data-side="b"]', body).textContent = count('w').map((t) => G[t] + '︎').join('');
+      $('[data-side="w"]', body).textContent = count('b').map((t) => G[t] + '︎').join('');
+      // status
+      if (!moves.length) status.textContent = check ? (state.turn === 'w' ? 'Checkmate. The desk wins this one.' : 'Checkmate. You win!') : 'Stalemate. A draw.';
+      else if (thinking) status.textContent = 'Thinking…';
+      else status.textContent = check ? 'Check! Your move.' : 'Your move.';
+      status.classList.toggle('alert', check || !moves.length);
+      $$('.seg button', body).forEach((b) => b.setAttribute('aria-checked', String(+b.dataset.depth === depth)));
+      logEl.innerHTML = log.reduce((acc, n, k) => (k % 2 ? acc : acc + `<li>${esc(n)}${log[k + 1] ? ` &nbsp;${esc(log[k + 1])}` : ''}</li>`), '');
+      logEl.scrollTop = logEl.scrollHeight;
     }
 
-    function show(x) {
-      if (!x) { info.innerHTML = ''; return; }
-      info.innerHTML = `
-        <p class="kicker"><span class="glyph">${GLYPH[x.p.piece.type]}${VS}</span> ${esc(NAME[x.p.piece.type])} · ${esc(x.sq)}</p>
-        <h4>${esc(x.p.title)}</h4>
-        ${x.p.piece.why ? `<p class="muted"><em>${esc(x.p.piece.why)}</em></p>` : ''}
-        <p>${rich(x.p.pitch || '')}</p>
-        <button type="button" class="btn small" data-open="p/${esc(x.p.id)}">Open the project →</button>`;
+    function commit(m) {
+      history.push({ state, last, log: log.slice() });
+      log.push(notation(state, m));
+      state = play(state, m); last = m; sel = null; targets = [];
     }
 
-    function move(x, to) {
-      const from = x.sq;
-      x.sq = to; count++;
-      log.textContent = `${count}. ${NAME[x.p.piece.type]} ${from} → ${to}`;
-      sel = x; moves = legal(x); draw(); show(x);
+    function engineMove() {
+      if (!legal(state).length) return draw();
+      thinking = true; draw();
+      setTimeout(() => {
+        const m = best(state, depth);
+        thinking = false;
+        if (m) commit(m);
+        draw();
+      }, 260);
     }
 
     grid.addEventListener('click', (e) => {
-      const b = e.target.closest('.sq');
-      if (!b) return;
-      const sq = b.dataset.sq, x = at(sq);
-      if (sel && moves.includes(sq)) { move(sel, sq); return; }
-      sel = x || null; moves = x ? legal(x) : [];
-      draw(); show(sel);
+      const b = e.target.closest('.sq'); if (!b || thinking || state.turn !== 'w') return;
+      const i = +b.dataset.i, p = state.b[i];
+      if (sel !== null && targets.includes(i)) {
+        const m = legal(state).find((x) => x.from === sel && x.to === i);
+        commit(m); draw(); engineMove(); return;
+      }
+      if (p && color(p) === 'w') { sel = i; targets = legal(state).filter((x) => x.from === i).map((x) => x.to); }
+      else { sel = null; targets = []; }
+      draw();
     });
-    $('[data-act="reset"]', body).addEventListener('click', () => {
-      pieces.forEach((x) => { x.sq = x.home; }); sel = null; moves = []; count = 0;
-      log.textContent = 'No moves yet.'; draw(); show(null);
+    $('[data-act="new"]', body).addEventListener('click', reset);
+    $('[data-act="undo"]', body).addEventListener('click', () => {
+      if (thinking) return;
+      // step back to the last position where it was your turn
+      let h = history.pop();
+      while (h && h.state.turn !== 'w') h = history.pop();
+      if (!h) return;
+      state = h.state; last = h.last; log = h.log; sel = null; targets = []; draw();
     });
-    $('[data-act="random"]', body).addEventListener('click', () => {
-      const options = pieces.map((x) => [x, legal(x)]).filter(([, m]) => m.length);
-      if (!options.length) return;
-      const [x, m] = options[Math.floor(Math.random() * options.length)];
-      move(x, m[Math.floor(Math.random() * m.length)]);
-    });
-    draw();
-    const king = pieces.find((x) => x.p.piece.type === 'K') || pieces[0];
-    if (king) { sel = king; moves = legal(king); draw(); show(king); }
+    $$('.seg button', body).forEach((b) => b.addEventListener('click', () => { depth = +b.dataset.depth; draw(); }));
+    reset();
   }
 
   /* ======================================================== terminal */
@@ -578,7 +714,7 @@
     let hi = 0;
     const say = (html, cls = '') => { out.insertAdjacentHTML('beforeend', `<div class="${cls}">${html}</div>`); term.scrollTop = term.scrollHeight; };
     const { site, contact, projects } = D;
-    const names = { about: 'about', projects: 'projects', experience: 'experience', skills: 'skills', process: 'process', board: 'board', contact: 'contact', resume: 'resume', simple: 'simple' };
+    const names = { about: 'about', projects: 'projects', experience: 'experience', skills: 'skills', process: 'process', board: 'board', chess: 'board', contact: 'contact', resume: 'resume', simple: 'simple' };
 
     const CMDS = {
       help: () => say(`commands:

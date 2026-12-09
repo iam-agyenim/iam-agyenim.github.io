@@ -24,7 +24,7 @@
   --line: rgba(255, 255, 255, 0.09); --field: rgba(255, 255, 255, 0.05);
   --accent: #8f9bff; --accent-ink: #0b0c18; --accent-soft: rgba(143, 155, 255, 0.15);
   --shadow: 0 40px 90px -24px rgba(0, 0, 0, 0.8), 0 0 0 0.5px rgba(0, 0, 0, 0.7);
-  --sq-l: #2d2a40; --sq-d: #453553;
+  --sq-l: #ecd9bd; --sq-d: #b4835c;
 
   --display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
   --sans: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
@@ -43,7 +43,7 @@
   --line: rgba(23, 22, 31, 0.1); --field: rgba(23, 22, 31, 0.04);
   --accent: #3446f0; --accent-ink: #ffffff; --accent-soft: rgba(52, 70, 240, 0.1);
   --shadow: 0 30px 80px -20px rgba(80, 30, 40, 0.35), 0 0 0 0.5px rgba(23, 22, 31, 0.18);
-  --sq-l: #f8efe9; --sq-d: #e8cdbf;
+  --sq-l: #ecd9bd; --sq-d: #b4835c;
   color-scheme: light;
 }
 /* text that sits straight on the wallpaper stays light, as on a Mac desktop */
@@ -440,17 +440,26 @@ body.simple-on .win[data-layer="desk"] { visibility: hidden; }
 .chess { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); grid-template-rows: repeat(8, minmax(0, 1fr)); aspect-ratio: 1; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 20px 40px -24px rgba(0, 0, 0, 0.5); }
 .sq { position: relative; min-width: 0; min-height: 0; aspect-ratio: 1; border: 0; padding: 0; background: var(--sq-l); display: grid; place-items: center; cursor: pointer; }
 .sq.d { background: var(--sq-d); }
-.sq[data-rank]::before { content: attr(data-rank); position: absolute; left: 3px; top: 1px; font: 0.6rem var(--mono); color: var(--ink-3); }
-.sq.sel { box-shadow: inset 0 0 0 3px var(--glow); background: var(--glow-soft); }
-.sq.mv::after { content: ""; width: 26%; height: 26%; border-radius: 50%; background: var(--glow); opacity: 0.6; animation: breathe 1.6s ease-in-out infinite; }
-.pc { font: clamp(1.4rem, 3.4vw, 2.3rem)/1 var(--chess); color: var(--ink); transition: transform 0.2s; }
-.sq:hover .pc { transform: translateY(-3px) scale(1.08); }
-.sq.sel .pc { color: var(--glow); }
+.sq[data-rank]::before { content: attr(data-rank); position: absolute; left: 3px; top: 1px; font: 0.6rem var(--mono); color: rgba(60, 35, 15, 0.6); }
+.sq.sel { box-shadow: inset 0 0 0 3px var(--glow); }
+.sq.last { background-image: linear-gradient(rgba(var(--glow-rgb), 0.28), rgba(var(--glow-rgb), 0.28)); }
+.sq.check { background-image: radial-gradient(circle, rgba(255, 60, 60, 0.85) 0, rgba(255, 60, 60, 0.35) 45%, transparent 72%); }
+.sq.mv::after { content: ""; position: absolute; width: 28%; height: 28%; border-radius: 50%; background: rgba(var(--glow-rgb), 0.75); }
+.sq.cap::after { content: ""; position: absolute; inset: 6%; border-radius: 50%; border: 3px solid rgba(var(--glow-rgb), 0.85); }
+.pc { font: clamp(1.6rem, 3.8vw, 2.6rem)/1 var(--chess); transition: transform 0.2s; position: relative; z-index: 1; }
+.pc.w { color: #fffaf2; -webkit-text-stroke: 1px #2a2230; text-shadow: 0 2px 3px rgba(0, 0, 0, 0.35); }
+.pc.b { color: #1d1824; -webkit-text-stroke: 0.6px rgba(255, 255, 255, 0.35); text-shadow: 0 2px 3px rgba(0, 0, 0, 0.3); }
+.sq:hover .pc.w { transform: translateY(-3px) scale(1.08); }
 .files { display: grid; grid-template-columns: repeat(8, 1fr); text-align: center; color: var(--ink-3); margin-top: 4px; font-size: 0.66rem; }
+.captured { min-height: 1.5em; font: 1.05rem/1.4 var(--chess); color: var(--ink-2); letter-spacing: 1px; margin: 4px 2px; }
 .board-panel p { margin: 0 0 10px; }
-.board-info h4 { font: 650 1.2rem/1.2 var(--display); margin: 0 0 6px; }
-.board-info .kicker { margin-top: 14px; }
-.board-log { color: var(--ink-3); margin-top: 10px !important; }
+.chess-status { font: 650 1.05rem var(--display); color: var(--ink); }
+.chess-status.alert { color: var(--glow); }
+.seg { display: inline-flex; padding: 3px; gap: 2px; border-radius: 9px; background: var(--field); border: 1px solid var(--line); margin-bottom: 12px; }
+.seg button { border: 0; background: none; padding: 4px 11px; border-radius: 7px; font-size: 0.8rem; cursor: pointer; color: var(--ink-2); }
+.seg button[aria-checked="true"] { background: var(--win-solid); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25); }
+.chess-log { margin: 14px 0 0; padding-left: 26px; max-height: 190px; overflow: auto; color: var(--ink-2); font-size: 0.78rem; }
+.chess-log li { padding: 1px 0; }
 
 /* ---------------------------------------------------------- terminal */
 .term { flex: 1; overflow: auto; background: #0e1018; color: #d8dcea; padding: 14px 16px; font: 0.84rem/1.55 var(--mono); }
