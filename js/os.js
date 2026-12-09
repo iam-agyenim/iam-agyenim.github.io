@@ -103,6 +103,45 @@
     $('#simple-cv').href = CV || '#';
   }
 
+  /* ==================================================== icon dragging */
+  // Desktop icons can be dragged around like on a Mac. Positions are not
+  // saved, so every refresh puts the desk back in order. A drag never opens.
+  let dragMoved = false;
+  const clearSelection = () => document.querySelectorAll('.icons .icon.selected').forEach((i) => i.classList.toggle('selected', false));
+  document.addEventListener('pointerdown', (e) => {
+    const icon = e.target.closest('.icons .icon');
+    if (!icon) { clearSelection(); return; }
+    if (e.button !== 0 || e.pointerType === 'touch' || matchMedia('(max-width: 819px)').matches) return;
+    const desk = document.querySelector('.desk').getBoundingClientRect();
+    const start = { x: e.clientX, y: e.clientY, dx: +icon.dataset.dx || 0, dy: +icon.dataset.dy || 0 };
+    const r0 = icon.getBoundingClientRect();
+    const home = { left: r0.left - start.dx, top: r0.top - start.dy };
+    let moved = false;
+    const move = (ev) => {
+      if (!moved && Math.hypot(ev.clientX - start.x, ev.clientY - start.y) < 5) return;
+      if (!moved) { moved = true; clearSelection(); icon.classList.add('selected', 'dragging'); }
+      let dx = start.dx + ev.clientX - start.x;
+      let dy = start.dy + ev.clientY - start.y;
+      // keep the icon on the desk, above the dock
+      dx = Math.min(Math.max(dx, desk.left - home.left), desk.right - r0.width - home.left);
+      dy = Math.min(Math.max(dy, desk.top - home.top), desk.bottom - r0.height - 90 - home.top);
+      icon.dataset.dx = dx; icon.dataset.dy = dy;
+      icon.style.transform = `translate(${dx}px, ${dy}px)`;
+    };
+    const up = () => {
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      icon.classList.toggle('dragging', false);
+      if (moved) { dragMoved = true; setTimeout(() => { dragMoved = false; }, 0); }
+    };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+  });
+  // swallow the click that ends a drag so the icon does not open
+  document.addEventListener('click', (e) => {
+    if (dragMoved && e.target.closest('.icons .icon')) { e.stopImmediatePropagation(); e.preventDefault(); }
+  }, true);
+
   /* ========================================================= windows */
   const wins = new Map(); // id -> { el, title }
   let z = 10;

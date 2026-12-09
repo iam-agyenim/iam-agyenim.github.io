@@ -169,6 +169,11 @@ img, svg, video, iframe { display: block; max-width: 100%; }
 .icon svg { width: 54px; height: 54px; filter: drop-shadow(0 6px 10px rgba(40, 20, 0, 0.18)); transition: transform 0.2s; }
 .icon:hover svg { transform: translateY(-3px) scale(1.05); }
 .icon:hover, .icon:focus-visible { background: var(--chrome); }
+.icons .icon { position: relative; touch-action: none; }
+.icons .icon.selected { background: rgba(255, 255, 255, 0.16); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22); }
+.icons .icon.selected span { background: var(--accent); color: #fff; border-radius: 4px; padding: 0 5px; text-shadow: none; }
+.icons .icon.dragging { z-index: 5; cursor: grabbing; opacity: 0.85; }
+.icons .icon.dragging svg { transform: scale(1.06); filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.45)); }
 .icon span { font-size: 0.78rem; font-weight: 500; text-align: center; line-height: 1.2; text-shadow: var(--label-shadow); }
 
 /* the icon drawings */
