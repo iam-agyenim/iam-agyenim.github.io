@@ -5,8 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Richmond Agyenim-Boateng</title>
   <meta name="description" content="Richmond Agyenim-Boateng designs and builds interactive things that notice people." />
-  <meta name="theme-color" content="#f4ece3" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#0b0d16" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#070818" />
   <meta property="og:title" content="Richmond Agyenim-Boateng · Product and interaction designer" />
   <meta property="og:description" content="A desk that notices you. Open anything on it." />
   <meta property="og:type" content="website" />
@@ -14,11 +13,37 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
-  <script>try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
-  <link rel="stylesheet" href="css/os.css?v=20261209" />
+  <script>var t = 'dark'; try { var s = localStorage.getItem('theme'); if (s === 'light' || s === 'dark') t = s; } catch (e) {} document.documentElement.dataset.theme = t;</script>
+  <link rel="stylesheet" href="css/os.css?v=20261209b" />
 </head>
 <body>
   <!-- Everything on this desk (words, projects, links) comes from content.json. -->
+
+  <!-- ======================================================= wallpaper -->
+  <!-- Desert dunes under a night sky (dawn in light mode). Drawn here, not a photo,
+       so it follows the theme; each layer drifts a little toward the pointer. -->
+  <svg class="wall" id="wall" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="w-sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" style="stop-color: var(--sky-1)"/><stop offset=".55" style="stop-color: var(--sky-2)"/><stop offset="1" style="stop-color: var(--sky-3)"/>
+      </linearGradient>
+      <radialGradient id="w-sun"><stop offset="0" style="stop-color: var(--sun)" stop-opacity=".95"/><stop offset=".35" style="stop-color: var(--sun)" stop-opacity=".45"/><stop offset="1" style="stop-color: var(--sun)" stop-opacity="0"/></radialGradient>
+      <radialGradient id="w-b1"><stop offset="0" style="stop-color: var(--blob-1)" stop-opacity=".7"/><stop offset="1" style="stop-color: var(--blob-1)" stop-opacity="0"/></radialGradient>
+      <radialGradient id="w-b2"><stop offset="0" style="stop-color: var(--blob-2)" stop-opacity=".55"/><stop offset="1" style="stop-color: var(--blob-2)" stop-opacity="0"/></radialGradient>
+      <linearGradient id="w-d1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color: var(--d1a)"/><stop offset="1" style="stop-color: var(--d1b)"/></linearGradient>
+      <linearGradient id="w-d2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color: var(--d2a)"/><stop offset="1" style="stop-color: var(--d2b)"/></linearGradient>
+      <linearGradient id="w-d3" x1="1" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color: var(--d3a)"/><stop offset="1" style="stop-color: var(--d3b)"/></linearGradient>
+      <linearGradient id="w-d4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color: var(--d4a)"/><stop offset="1" style="stop-color: var(--d4b)"/></linearGradient>
+    </defs>
+    <rect width="1600" height="1000" fill="url(#w-sky)"/>
+    <g class="w-stars" fill="#fff"><circle cx="663" cy="154" r="1.6" opacity="0.35"/><circle cx="148" cy="96" r="1.2" opacity="0.35"/><circle cx="1039" cy="219" r="0.8" opacity="0.35"/><circle cx="888" cy="428" r="0.8" opacity="0.5"/><circle cx="185" cy="434" r="0.8" opacity="0.35"/><circle cx="457" cy="63" r="1.6" opacity="0.35"/><circle cx="452" cy="47" r="1" opacity="0.7"/><circle cx="858" cy="147" r="0.8" opacity="0.7"/><circle cx="1147" cy="185" r="0.8" opacity="0.5"/><circle cx="762" cy="99" r="0.8" opacity="0.35"/><circle cx="1267" cy="210" r="1.6" opacity="0.9"/><circle cx="1591" cy="321" r="1.6" opacity="0.9"/><circle cx="740" cy="306" r="1" opacity="0.5"/><circle cx="1431" cy="249" r="0.8" opacity="0.7"/><circle cx="1075" cy="506" r="1.2" opacity="0.9"/><circle cx="589" cy="74" r="0.8" opacity="0.9"/><circle cx="337" cy="350" r="1" opacity="0.9"/><circle cx="863" cy="40" r="0.8" opacity="0.7"/><circle cx="696" cy="358" r="1.6" opacity="0.9"/><circle cx="140" cy="95" r="1.2" opacity="0.9"/><circle cx="1427" cy="66" r="0.8" opacity="0.7"/><circle cx="1325" cy="456" r="1.2" opacity="0.9"/><circle cx="1369" cy="355" r="0.8" opacity="0.9"/><circle cx="727" cy="172" r="0.8" opacity="0.9"/><circle cx="120" cy="223" r="1.2" opacity="0.5"/><circle cx="1512" cy="253" r="1.6" opacity="0.9"/><circle cx="1016" cy="82" r="1" opacity="0.9"/><circle cx="822" cy="284" r="1" opacity="0.9"/><circle cx="1126" cy="285" r="1.6" opacity="0.7"/><circle cx="1398" cy="389" r="1" opacity="0.5"/><circle cx="169" cy="180" r="1" opacity="0.5"/><circle cx="1348" cy="238" r="0.8" opacity="0.9"/><circle cx="1206" cy="186" r="1.2" opacity="0.7"/><circle cx="8" cy="149" r="1.6" opacity="0.7"/><circle cx="1248" cy="326" r="1" opacity="0.35"/><circle cx="935" cy="401" r="1.6" opacity="0.9"/><circle cx="807" cy="106" r="1.6" opacity="0.9"/><circle cx="127" cy="195" r="0.8" opacity="0.5"/><circle cx="902" cy="166" r="0.8" opacity="0.7"/><circle cx="1230" cy="53" r="0.8" opacity="0.35"/><circle cx="1160" cy="154" r="0.8" opacity="0.7"/><circle cx="1256" cy="26" r="0.8" opacity="0.5"/><circle cx="1257" cy="385" r="1" opacity="0.7"/><circle cx="711" cy="372" r="1.6" opacity="0.35"/><circle cx="236" cy="499" r="1.6" opacity="0.9"/><circle cx="990" cy="319" r="0.8" opacity="0.5"/><circle cx="209" cy="350" r="1.2" opacity="0.9"/><circle cx="1417" cy="165" r="0.8" opacity="0.5"/><circle cx="1081" cy="370" r="1" opacity="0.35"/><circle cx="1552" cy="305" r="0.8" opacity="0.7"/><circle cx="1061" cy="375" r="1" opacity="0.7"/><circle cx="1580" cy="228" r="1.2" opacity="0.5"/><circle cx="1255" cy="199" r="1" opacity="0.9"/><circle cx="1515" cy="232" r="1" opacity="0.9"/><circle cx="728" cy="29" r="0.8" opacity="0.7"/><circle cx="967" cy="265" r="1" opacity="0.7"/><circle cx="915" cy="357" r="1.2" opacity="0.35"/><circle cx="451" cy="104" r="1" opacity="0.9"/><circle cx="402" cy="345" r="1" opacity="0.9"/><circle cx="1278" cy="1" r="1.6" opacity="0.7"/><circle cx="1317" cy="86" r="0.8" opacity="0.9"/><circle cx="1457" cy="204" r="1.6" opacity="0.5"/><circle cx="888" cy="340" r="0.8" opacity="0.9"/><circle cx="948" cy="411" r="0.8" opacity="0.5"/><circle cx="348" cy="130" r="0.8" opacity="0.5"/><circle cx="1209" cy="476" r="1" opacity="0.9"/><circle cx="1346" cy="358" r="1" opacity="0.5"/><circle cx="43" cy="14" r="0.8" opacity="0.5"/><circle cx="888" cy="199" r="1" opacity="0.35"/><circle cx="515" cy="217" r="1.2" opacity="0.5"/><circle cx="1564" cy="333" r="1.2" opacity="0.9"/><circle cx="268" cy="62" r="1.2" opacity="0.9"/><circle cx="1356" cy="430" r="1" opacity="0.5"/><circle cx="1072" cy="19" r="1.6" opacity="0.5"/><circle cx="1246" cy="4" r="1" opacity="0.5"/><circle cx="289" cy="484" r="0.8" opacity="0.35"/><circle cx="667" cy="494" r="0.8" opacity="0.35"/><circle cx="508" cy="195" r="1.2" opacity="0.35"/><circle cx="1581" cy="100" r="1.6" opacity="0.35"/><circle cx="1556" cy="64" r="1.6" opacity="0.7"/><circle cx="1254" cy="517" r="1" opacity="0.7"/><circle cx="926" cy="520" r="1.6" opacity="0.5"/><circle cx="1431" cy="265" r="1" opacity="0.9"/><circle cx="280" cy="426" r="0.8" opacity="0.9"/><circle cx="905" cy="323" r="0.8" opacity="0.5"/><circle cx="877" cy="74" r="1" opacity="0.7"/><circle cx="250" cy="158" r="1.2" opacity="0.5"/><circle cx="518" cy="140" r="1.6" opacity="0.5"/><circle cx="1529" cy="96" r="1.6" opacity="0.9"/><circle cx="333" cy="229" r="1" opacity="0.9"/></g>
+    <g class="w-layer" style="--d: 6"><ellipse cx="380" cy="300" rx="520" ry="300" fill="url(#w-b1)"/><ellipse cx="1350" cy="260" rx="460" ry="280" fill="url(#w-b2)"/></g>
+    <g class="w-layer" style="--d: 10"><circle cx="1120" cy="560" r="330" fill="url(#w-sun)"/></g>
+    <g class="w-layer" style="--d: 14"><path fill="url(#w-d1)" d="M-60 590 C 220 500, 480 620, 800 552 S 1340 440, 1660 520 V1060 H-60 Z"/><path class="w-crest" d="M-60 590 C 220 500, 480 620, 800 552 S 1340 440, 1660 520"/></g>
+    <g class="w-layer" style="--d: 22"><path fill="url(#w-d2)" d="M-60 676 C 280 580, 560 716, 900 650 S 1380 572, 1660 640 V1060 H-60 Z"/><path class="w-crest" d="M-60 676 C 280 580, 560 716, 900 650 S 1380 572, 1660 640"/></g>
+    <g class="w-layer" style="--d: 32"><path fill="url(#w-d3)" d="M-60 790 C 320 700, 640 820, 990 752 S 1420 690, 1660 744 V1060 H-60 Z"/><path class="w-crest" d="M-60 790 C 320 700, 640 820, 990 752 S 1420 690, 1660 744"/></g>
+    <g class="w-layer" style="--d: 44"><path fill="url(#w-d4)" d="M-60 846 C 380 772, 740 884, 1080 828 S 1480 776, 1660 812 V1060 H-60 Z"/><path class="w-crest" d="M-60 846 C 380 772, 740 884, 1080 828 S 1480 776, 1660 812"/></g>
+  </svg>
 
   <!-- ====================================================== boot screen -->
   <div class="boot" id="boot" hidden>
@@ -90,8 +115,8 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" defer></script>
   <script src="js/art.js?v=20261209"></script>
-  <script src="js/common.js?v=20261209"></script>
+  <script src="js/common.js?v=20261209b"></script>
   <script src="js/doc.js?v=20261209"></script>
-  <script src="js/os.js?v=20261209"></script>
+  <script src="js/os.js?v=20261209b"></script>
 </body>
 </html>

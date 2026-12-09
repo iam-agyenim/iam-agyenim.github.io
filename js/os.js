@@ -746,8 +746,14 @@
       if (!reduceMotion && !document.hidden) requestAnimationFrame(frame);
     }
 
+    // the wallpaper's dunes lean toward the pointer, nearer ones more
+    const wall = $('#wall');
     const setPointer = (e) => {
       pointer = e.target.closest && e.target.closest('.win, .dock, .menubar, .simple') ? pointer : { x: e.clientX, y: e.clientY };
+      if (!reduceMotion && wall) {
+        wall.style.setProperty('--px', ((e.clientX / innerWidth) - 0.5) * 2);
+        wall.style.setProperty('--py', ((e.clientY / innerHeight) - 0.5) * 2);
+      }
       if (reduceMotion) frame(performance.now());
     };
     addEventListener('pointermove', setPointer, { passive: true });
