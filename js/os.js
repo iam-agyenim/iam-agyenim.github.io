@@ -254,7 +254,7 @@
     body.innerHTML = `
       <div class="pad about">
         <div class="about-head">
-          <span class="avatar" aria-hidden="true"><b>${esc(initials)}</b></span>
+          <span class="avatar"><b aria-hidden="true">${esc(initials)}</b><img src="${esc(about.photo || 'assets/richmond.jpg')}" alt="Portrait of ${esc(site.firstName)}" onerror="this.remove()" /></span>
           <div>
             <h3 class="about-name">${esc(site.firstName)} ${esc(site.lastName)}</h3>
             <p class="muted">${esc((site.roles || []).join(' · '))}</p>
