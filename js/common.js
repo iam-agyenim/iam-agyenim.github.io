@@ -70,7 +70,7 @@ window.PF = (() => {
     };
     btn.addEventListener('click', () => {
       root.dataset.theme = current() === 'dark' ? 'light' : 'dark';
-      try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+      try { sessionStorage.setItem('theme', root.dataset.theme); localStorage.removeItem('theme'); } catch (e) {}
       paint();
     });
     paint();
