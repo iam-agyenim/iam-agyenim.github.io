@@ -35,17 +35,8 @@
   color-scheme: dark;
 }
 :root[data-theme="light"] {
-  /* the same skyline, washed toward dawn */
-  --sky-1: #f3eef0;
-  --wall-filter: brightness(1.25) saturate(0.85) contrast(0.9);
-  --wall-dim: rgba(255, 246, 240, 0.28); --wall-veil: rgba(255, 240, 232, 0.32);
-  --label-shadow: 0 1px 6px rgba(255, 255, 255, 0.9);
-  --hello-shadow: 0 1px 18px rgba(255, 255, 255, 0.6);
-  --glow-text: #e2531f;
-  --dot: rgba(70, 40, 60, 0.1);
-  --glow: #ff6a3d; --glow-rgb: 255, 106, 61; --glow-soft: rgba(255, 106, 61, 0.16);
-
-  --win: rgba(255, 255, 255, 0.66); --win-solid: #ffffff; --bar: rgba(255, 255, 255, 0.25); --chrome: rgba(255, 255, 255, 0.35);
+  /* like a Mac in light mode: the wallpaper stays, only the apps turn white */
+  --win: rgba(255, 255, 255, 0.86); --win-solid: #ffffff; --bar: rgba(246, 246, 248, 0.7); --chrome: rgba(255, 255, 255, 0.62);
   --rim: inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 -1px 0 rgba(255, 255, 255, 0.35), inset 0 0 0 1px rgba(255, 255, 255, 0.5);
   --sheen: rgba(255, 255, 255, 0.5);
   --ink: #17161f; --ink-2: #4b4a5c; --ink-3: #8b8a9b;
@@ -54,6 +45,13 @@
   --shadow: 0 30px 80px -20px rgba(80, 30, 40, 0.35), 0 0 0 0.5px rgba(23, 22, 31, 0.18);
   --sq-l: #f8efe9; --sq-d: #e8cdbf;
   color-scheme: light;
+}
+/* text that sits straight on the wallpaper stays light, as on a Mac desktop */
+:root[data-theme="light"] .icon span { color: #fff; }
+@media (max-width: 819px) { :root[data-theme="light"] .hello { --hello-shadow: none; --glow-text: #e2531f; } }
+@media (min-width: 820px) {
+  :root[data-theme="light"] .hello { --ink: #f2f1f8; --ink-2: #d9d7e6; --ink-3: #aeacc0; --glow-text: #ffb48f; --hello-shadow: 0 2px 24px rgba(5, 4, 20, 0.55); color: var(--ink); }
+  :root[data-theme="light"] .hello .btn.ghost { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.25); color: #fff; }
 }
 
 * { box-sizing: border-box; }
