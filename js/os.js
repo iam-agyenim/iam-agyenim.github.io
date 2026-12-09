@@ -330,7 +330,7 @@
     const { projects, categories } = D;
     body.innerHTML = `
       <div class="pad">
-        <p class="lede">${esc((D.work && D.work.title) || 'Projects')}. ${projects.length} of them, from cardboard tents to robot arms and AI research. Open one to read how I made it.</p>
+        <p class="hint mono">Click a project to read more about it.</p>
         <div class="chips" role="group" aria-label="Filter projects">
           ${[{ id: 'all', label: 'All' }, ...categories].map((c, i) => `<button type="button" class="chip${i ? '' : ' on'}" data-filter="${esc(c.id)}" aria-pressed="${!i}">${esc(c.label)}</button>`).join('')}
         </div>
