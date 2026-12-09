@@ -1,28 +1,29 @@
 {
   "site": {
     "title": "Richmond Agyenim-Boateng",
-    "description": "Richmond Agyenim-Boateng is a product designer and creative technologist who designs and builds interactive objects and spaces that respond to people.",
+    "description": "Richmond Agyenim-Boateng is a product and interaction designer who designs and builds objects, installations and interfaces that notice people.",
     "firstName": "Richmond",
     "lastName": "Agyenim-Boateng",
     "roles": [
-      "Product designer",
-      "Creative technologist"
+      "Product & interaction designer"
     ],
-    "places": "Ghana · Abu Dhabi · Paris · New York",
+    "places": "NYU Abu Dhabi · from Ghana",
     "quote": "I want to keep building things that wake up when someone reaches for them.",
     "quoteAuthor": "Richmond",
     "disciplines": [
-      "Interactive products",
       "Physical computing",
-      "Installations",
-      "Interfaces & UX"
+      "Interaction & UX design",
+      "Prototyping",
+      "Creative coding"
     ],
-    "footer": "Built by hand, one move at a time."
+    "footer": "Designed and coded by me. The dots at the top are listening.",
+    "headline": "I design things that *notice people*.",
+    "intro": "I’m Richmond, and I study Interactive Media and Computer Science at NYU Abu Dhabi. I build objects, installations and interfaces that sense what a person does and respond, and I prototype them with cardboard, sensors and code, then keep changing them until they make sense to someone other than me."
   },
   "about": {
     "title": "About",
     "exploringTitle": "Now exploring",
-    "text": "I’m Richmond, a designer and creative technologist from Ghana, studying Interactive Media with a minor in Computer Science at NYU Abu Dhabi. I build interactive objects and spaces that respond to people, and I’m drawn to presence and the invisible. I want to design interactive products where the digital and the physical meet.",
+    "text": "I’m Richmond, a product and interaction designer from Ghana, studying Interactive Media with a minor in Computer Science at NYU Abu Dhabi. I build interactive objects and spaces that respond to people, and I’m drawn to presence and the invisible. I want to design interactive products where the digital and the physical meet.",
     "exploring": "How can we give ordinary objects a sense of awareness, presence, and personality?\nHow can we make invisible human experiences, like memory, emotion, and attention, tangible through interaction?\nHow can machines become creative collaborators rather than simply tools that follow instructions?"
   },
   "board": {
@@ -32,12 +33,12 @@
     "introText": "Each piece moves the way its project thinks. Click one to see its moves, then click a dot to play it."
   },
   "work": {
-    "title": "Work"
+    "title": "Things I’ve built"
   },
   "categories": [
     {
       "id": "physical",
-      "label": "Installation & physical"
+      "label": "Physical & installation"
     },
     {
       "id": "vr",
@@ -49,12 +50,16 @@
     },
     {
       "id": "web",
-      "label": "Web"
+      "label": "Web & UX"
+    },
+    {
+      "id": "art",
+      "label": "Art & exhibitions"
     }
   ],
   "contact": {
-    "title": "Your move.",
-    "text": "I’m open to collaborations and opportunities in product design, creative technology and interactive installations.",
+    "title": "Say hello.",
+    "text": "I’m looking for opportunities in product and interaction design, and I’m always happy to talk about physical computing, prototyping and interactive installations.",
     "email": "ra4150@nyu.edu",
     "links": [
       {
@@ -67,7 +72,7 @@
       },
       {
         "label": "CV",
-        "url": "assets/Richmond-Agyenim-Boateng-CV.pdf"
+        "url": "assets/Richmond-Agyenim-Boateng-Resume.pdf"
       }
     ]
   },
@@ -591,225 +596,6 @@
       }
     },
     {
-      "id": "echoes-of-place",
-      "title": "Echoes of Place",
-      "featured": false,
-      "meta": "Site-specific sound artwork · with Areeba",
-      "categories": [
-        "physical"
-      ],
-      "pitch": "A dark room, a pair of headphones and the recorded sounds of a real place. Can you be somewhere without being there?",
-      "howTitle": "How I made it",
-      "how": [
-        "We recorded ambient sound and reflections at a real site and played them in a darkened room with waveforms and photos, then asked listeners to pin their reactions to the wall."
-      ],
-      "tools": [
-        "Field recording",
-        "Sound design",
-        "Projection"
-      ],
-      "links": [],
-      "media": {
-        "art": "",
-        "image": "assets/media/echoes-1.jpg",
-        "video": "",
-        "embed": "",
-        "alt": "Echoes of Place"
-      },
-      "piece": {
-        "type": "P",
-        "square": "g2",
-        "why": "You hear it before you see it.",
-        "promotion": ""
-      },
-      "doc": {
-        "time": 1793627734371,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "cnyCcQTpGz",
-            "type": "paragraph",
-            "data": {
-              "text": "Richmond Agyenim-Boateng and Areeba · Site-specific sound artwork"
-            }
-          },
-          {
-            "id": "rJIBWTiGdw",
-            "type": "header",
-            "data": {
-              "text": "1. The idea",
-              "level": 2
-            }
-          },
-          {
-            "id": "4AtTQ2QVlW",
-            "type": "paragraph",
-            "data": {
-              "text": "Echoes of Place is a sound-based artwork about how spaces hold emotional memory. We recorded ambient sounds and spoken reflections at a real site, then invited listeners to experience that place again through sound alone."
-            }
-          },
-          {
-            "id": "EVnHu7nBJ9",
-            "type": "paragraph",
-            "data": {
-              "text": "It starts with one question. How does sound shape our perception of a place?"
-            }
-          },
-          {
-            "id": "kH3ggXfiT8",
-            "type": "header",
-            "data": {
-              "text": "My role",
-              "level": 3
-            }
-          },
-          {
-            "id": "8phungMGI6",
-            "type": "paragraph",
-            "data": {
-              "text": "I built the digital installation: the visuals that play in the dark room alongside the sound, such as the audio waveforms and photos of the site."
-            }
-          },
-          {
-            "id": "9ikWivJXSm",
-            "type": "header",
-            "data": {
-              "text": "2. The concept",
-              "level": 2
-            }
-          },
-          {
-            "id": "yB6vQudPKq",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "A sound-based exploration of how spaces hold emotional memory.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "It combines ambient sounds and reflections recorded at a real site.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "It encourages listeners to re-experience familiar spaces through sound.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          },
-          {
-            "id": "YaSAa2wVKD",
-            "type": "image",
-            "data": {
-              "caption": "Our concept",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/echoes-3.jpg"
-              }
-            }
-          },
-          {
-            "id": "2jOnMgZlpz",
-            "type": "header",
-            "data": {
-              "text": "3. The experience",
-              "level": 2
-            }
-          },
-          {
-            "id": "EXV7txjqdT",
-            "type": "paragraph",
-            "data": {
-              "text": "Listeners are taken into a darkened room and given headphones. As they listen to each recording, subtle visuals play around them, such as the audio waveforms and photos of the site."
-            }
-          },
-          {
-            "id": "EKzjj7i9Y4",
-            "type": "paragraph",
-            "data": {
-              "text": "Afterwards, they reflect on how the sound made them feel, write their thoughts on a piece of paper, and pin it to the wall, so the room slowly fills with other people’s memories of the place."
-            }
-          },
-          {
-            "id": "vhEdHDw6JB",
-            "type": "image",
-            "data": {
-              "caption": "The experience: a listener in the dark room, with notes pinned to the wall",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/echoes-6.jpg"
-              }
-            }
-          },
-          {
-            "id": "7Az4izMC45",
-            "type": "header",
-            "data": {
-              "text": "4. Inspiration",
-              "level": 2
-            }
-          },
-          {
-            "id": "rxdvsilxDW",
-            "type": "paragraph",
-            "data": {
-              "text": "<b>[murmur]</b> by James Roussel, Shawn Micallef and Gabe Sawhney was a public sound project in Toronto. Signs at specific locations showed a phone number. When people called, they heard recorded memories from others who had been in that exact spot."
-            }
-          },
-          {
-            "id": "yJQpvUyPzL",
-            "type": "header",
-            "data": {
-              "text": "5. Intention",
-              "level": 2
-            }
-          },
-          {
-            "id": "AK2UNKieJn",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "To recreate the invisible emotional geography of sound, how what we hear affects how we feel in a space.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "To blur the line between presence and memory, showing that sound alone can create a sense of location.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "To ask what makes a place feel real. Is it what we see, or what we hear around us?",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          },
-          {
-            "id": "WucEfIHLnd",
-            "type": "paragraph",
-            "data": {
-              "text": "<b>Can we experience a place without being physically present?</b>"
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "air-harp",
       "title": "Air Harp",
       "featured": false,
@@ -830,7 +616,7 @@
       "links": [],
       "media": {
         "art": "harp",
-        "image": "assets/media/ultrasonic-guitar-device-bba3a8.png",
+        "image": "",
         "video": "",
         "embed": "",
         "alt": ""
@@ -1218,6 +1004,137 @@
       }
     },
     {
+      "id": "listening-vessels",
+      "title": "Listening Vessels",
+      "featured": false,
+      "meta": "Capstone · in progress · with a groupmate",
+      "categories": [
+        "physical"
+      ],
+      "pitch": "Two parabolic dishes facing each other across a room, so two strangers sitting far apart can hear one another.",
+      "howTitle": "How I’m making it",
+      "how": [
+        "I built our first dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil, and tested it by playing music at its focal point."
+      ],
+      "tools": [
+        "Cardboard",
+        "Aluminium foil",
+        "CNC (next)",
+        "Fibreglass (next)"
+      ],
+      "links": [],
+      "media": {
+        "art": "dish",
+        "image": "",
+        "video": "",
+        "embed": "",
+        "alt": ""
+      },
+      "piece": null,
+      "doc": {
+        "time": 1795651200000,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "r9wWhOH2Bn",
+            "type": "header",
+            "data": {
+              "text": "Listening Vessels",
+              "level": 2
+            }
+          },
+          {
+            "id": "wBeP7Vdk1v",
+            "type": "paragraph",
+            "data": {
+              "text": "Two parabolic dishes facing each other across an open space, so two people sitting far apart can hear one another. This is my capstone, and it is still in progress."
+            }
+          },
+          {
+            "id": "okqULC6wjg",
+            "type": "header",
+            "data": {
+              "text": "1. The idea",
+              "level": 2
+            }
+          },
+          {
+            "id": "RGZG3LntO0",
+            "type": "paragraph",
+            "data": {
+              "text": "The project is inspired by the Listening Vessels at the Exploratorium in San Francisco. A whisper aimed into one dish bounces off its curve, travels across the room and is gathered by the other dish, right at the listener’s ear."
+            }
+          },
+          {
+            "id": "Kc1v2XYF1q",
+            "type": "paragraph",
+            "data": {
+              "text": "But the idea goes beyond hearing. My groupmate and I are interested in how listening to a stranger’s experiences might help a person reflect on their own."
+            }
+          },
+          {
+            "id": "rJZrqO1waF",
+            "type": "header",
+            "data": {
+              "text": "2. My part",
+              "level": 2
+            }
+          },
+          {
+            "id": "tQGjpi9lzY",
+            "type": "paragraph",
+            "data": {
+              "text": "I co-developed the concept with my groupmate. I designed and built our first prototype dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil. When I played music near its focal point, I could hear the shape directing the sound."
+            }
+          },
+          {
+            "id": "52qsAZET4Q",
+            "type": "header",
+            "data": {
+              "text": "3. What the midterm critique showed us",
+              "level": 2
+            }
+          },
+          {
+            "id": "znun4ez4MT",
+            "type": "paragraph",
+            "data": {
+              "text": "Carrying sound turned out to be the easy part. People felt uncomfortable facing each other, and our guiding questions made the conversations feel like interviews. The real problem is making people comfortable enough to listen."
+            }
+          },
+          {
+            "id": "5aPNFlZoqX",
+            "type": "paragraph",
+            "data": {
+              "text": "On Professor Shiloh’s advice, I wrote to a psychology professor to learn more about how strangers open up to each other."
+            }
+          },
+          {
+            "id": "W1gzOmPpjR",
+            "type": "header",
+            "data": {
+              "text": "4. Next steps",
+              "level": 2
+            }
+          },
+          {
+            "id": "0PzmDYBFxU",
+            "type": "paragraph",
+            "data": {
+              "text": "We will cut a full-size rib on the CNC machine and try fibreglass on one segment. We are also exploring a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down."
+            }
+          },
+          {
+            "id": "YIUujsVpOl",
+            "type": "paragraph",
+            "data": {
+              "text": "We have not tested the full installation with people yet. That is the next big step."
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "robotic-arm",
       "title": "Hand-Controlled Robotic Arm",
       "featured": false,
@@ -1245,7 +1162,7 @@
       ],
       "media": {
         "art": "hand",
-        "image": "assets/media/images-3-aaa9de.jpg",
+        "image": "",
         "video": "",
         "embed": "",
         "alt": ""
@@ -1529,538 +1446,6 @@
                   "items": []
                 }
               ]
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "forming-presence",
-      "title": "Forming Presence",
-      "featured": false,
-      "meta": "Exhibition · Co-curator · Fall 2025",
-      "categories": [
-        "physical"
-      ],
-      "pitch": "An exhibition on what it means to be present, with four new works in conversation with Vera Molnar, Myron Krueger, exonemo and Behnaz Farahi.",
-      "howTitle": "How I made it",
-      "how": [
-        "I co-curated the exhibition with Ahmad, Jason and Mustafa, writing the curatorial statement, selecting four artists and proposing a work in response to each."
-      ],
-      "tools": [
-        "Curation",
-        "Exhibition design",
-        "p5.js",
-        "Interactive installation"
-      ],
-      "links": [],
-      "media": {
-        "art": "",
-        "image": "assets/media/presence-1.jpg",
-        "video": "",
-        "embed": "",
-        "alt": "Forming Presence"
-      },
-      "piece": {
-        "type": "P",
-        "square": "h2",
-        "why": "It holds the whole board together.",
-        "promotion": ""
-      },
-      "doc": {
-        "time": 1793627734371,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "pKTeNocIta",
-            "type": "paragraph",
-            "data": {
-              "text": "Curated by Ahmad, Jason, Richmond and Mustafa · Exhibition catalogue · Fall 2025"
-            }
-          },
-          {
-            "id": "x9vFI5ZD01",
-            "type": "header",
-            "data": {
-              "text": "1. The idea",
-              "level": 2
-            }
-          },
-          {
-            "id": "trIichkIqy",
-            "type": "paragraph",
-            "data": {
-              "text": "Forming Presence is an exhibition I co-curated with Ahmad, Jason and Mustafa. We wrote the curatorial statement, chose four artists whose practice deals with presence, and proposed a new work in the spirit of each one. This catalogue brings it all together."
-            }
-          },
-          {
-            "id": "xBIQler65C",
-            "type": "header",
-            "data": {
-              "text": "My role",
-              "level": 3
-            }
-          },
-          {
-            "id": "RWPEdoL9Wv",
-            "type": "paragraph",
-            "data": {
-              "text": "Besides co-curating the exhibition, I built the digital installations and the p5.js artwork, including <i>Moments of Presence</i>, the series of grid prints generated with p5.js."
-            }
-          },
-          {
-            "id": "BrUC5UmOGS",
-            "type": "header",
-            "data": {
-              "text": "2. The curatorial statement",
-              "level": 2
-            }
-          },
-          {
-            "id": "eVs3SYJ5Cu",
-            "type": "paragraph",
-            "data": {
-              "text": "What does it mean to be present? Presence can be about the body, proof of our existence. It can be mental, a commitment of focus, or spiritual, a matter of belief. It is shaped by time and by space, by architecture, landscape and digital environments."
-            }
-          },
-          {
-            "id": "TTDS3GLDBY",
-            "type": "paragraph",
-            "data": {
-              "text": "Presence can also be felt in the smallest disruptions. A slight shift in a repeated form, or a pattern that wavers, can pull attention back into the moment. It also reveals itself through absence, in moments when body, mind and spirit fail to line up, a condition technology has made more common. The exhibition proposes that this fragmentation may itself be a form of presence."
-            }
-          },
-          {
-            "id": "dqXvaUJHZ9",
-            "type": "paragraph",
-            "data": {
-              "text": "Finally, presence is felt through the attention of others. A gaze, a touch or someone entering your space can turn your presence into a force acting on you."
-            }
-          },
-          {
-            "id": "6NZPfmXfbn",
-            "type": "header",
-            "data": {
-              "text": "3. The artists",
-              "level": 2
-            }
-          },
-          {
-            "id": "OIy9B460dy",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "Artist",
-                  "Why they belong here"
-                ],
-                [
-                  "Vera Molnar",
-                  "Her “1% disorder” shows that presence comes from noticing small changes in an ordered system"
-                ],
-                [
-                  "Myron Krueger",
-                  "His responsive environments treat presence as something you perform with your whole body"
-                ],
-                [
-                  "exonemo",
-                  "Their work shows how presence is negotiated between physical space and the internet"
-                ],
-                [
-                  "Behnaz Farahi",
-                  "Her responsive, soft-robotic work turns gaze and attention into physical behaviour"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "T0a8MFuzLg",
-            "type": "header",
-            "data": {
-              "text": "4. The works",
-              "level": 2
-            }
-          },
-          {
-            "id": "qt591vQ3Xj",
-            "type": "image",
-            "data": {
-              "caption": "The list of works",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/presence-9.jpg"
-              }
-            }
-          },
-          {
-            "id": "ypvqu427iS",
-            "type": "header",
-            "data": {
-              "text": "Login, after exonemo",
-              "level": 3
-            }
-          },
-          {
-            "id": "arQizTXi9X",
-            "type": "paragraph",
-            "data": {
-              "text": "A wall of synchronised monitors shows a blurred live feed of the audience. Viewers can choose to scan a QR code, and a central screen counts how many are “online”. The simple act of logging in creates a second, digital version of your presence."
-            }
-          },
-          {
-            "id": "xhyriyqhp7",
-            "type": "image",
-            "data": {
-              "caption": "Login",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/presence-10.jpg"
-              }
-            }
-          },
-          {
-            "id": "uEMaGSw3Th",
-            "type": "header",
-            "data": {
-              "text": "PRESENCE/RUPTURE, after Myron Krueger",
-              "level": 3
-            }
-          },
-          {
-            "id": "EXWvxDGQ5l",
-            "type": "paragraph",
-            "data": {
-              "text": "A participant moves in front of a camera while their silhouette is projected back in real time. When they are physically disconnected, their silhouette floats upward. When they are mentally elsewhere, ghostly echoes of past movements crowd around them. When they are spiritually fragmented, their body splits apart in the projection."
-            }
-          },
-          {
-            "id": "pblSDAdAdn",
-            "type": "image",
-            "data": {
-              "caption": "PRESENCE/RUPTURE",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/presence-11.jpg"
-              }
-            }
-          },
-          {
-            "id": "R1xzi4VXrF",
-            "type": "header",
-            "data": {
-              "text": "Moments of Presence, after Vera Molnar",
-              "level": 3
-            }
-          },
-          {
-            "id": "O8RzGW1UsJ",
-            "type": "paragraph",
-            "data": {
-              "text": "A sequence of framed digital prints, built with p5.js. It begins with an ordered geometric grid, and as the viewer moves from left to right, small changes appear. A line bends, a square disappears, a shape distorts. Each small shift catches the eye and pulls the viewer into the moment."
-            }
-          },
-          {
-            "id": "ntgJdKbAiW",
-            "type": "image",
-            "data": {
-              "caption": "Moments of Presence, built with p5.js",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/presence-13.jpg"
-              }
-            }
-          },
-          {
-            "id": "JYxpVFD5Fw",
-            "type": "header",
-            "data": {
-              "text": "Contours of Attention, after Behnaz Farahi",
-              "level": 3
-            }
-          },
-          {
-            "id": "6mSzlC0a4l",
-            "type": "paragraph",
-            "data": {
-              "text": "An interactive soft-robotic “body-landscape” of 3D-printed forms. When many visitors focus their gaze on one area, the membrane contracts. When attention disperses, it releases and breathes in slow, calming waves. A gentle touch makes it tighten, then soften. Presence becomes something shared rather than individual."
-            }
-          },
-          {
-            "id": "Grs8vpXuys",
-            "type": "image",
-            "data": {
-              "caption": "Contours of Attention",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/presence-14.jpg"
-              }
-            }
-          },
-          {
-            "id": "4pMEqFkxS5",
-            "type": "image",
-            "data": {
-              "caption": "Contours of Attention",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/presence-15.jpg"
-              }
-            }
-          },
-          {
-            "id": "A8GkZL13Dm",
-            "type": "header",
-            "data": {
-              "text": "5. What it says about presence",
-              "level": 2
-            }
-          },
-          {
-            "id": "ApRWCjJ9dn",
-            "type": "paragraph",
-            "data": {
-              "text": "Together, the works suggest that presence is not one thing but a relationship between body, mind, time, space and other people, an active process of engaging with the world rather than a state you are simply in."
-            }
-          },
-          {
-            "id": "igJdrnjztY",
-            "type": "image",
-            "data": {
-              "caption": "The back cover",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/presence-16.jpg"
-              }
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "a-noizzz",
-      "title": "A NOIZZZ",
-      "featured": false,
-      "meta": "Internet artwork · with Adeliya",
-      "categories": [
-        "web"
-      ],
-      "pitch": "An internet artwork about the noise of the comments section, and how it drowns out what we came to see.",
-      "howTitle": "How I made it",
-      "how": [
-        "A web-based piece built from the language of comment sections, exploring how feedback, opinion and nudging interfaces shape the way we take in content online."
-      ],
-      "tools": [
-        "Internet art",
-        "Web"
-      ],
-      "links": [
-        {
-          "label": "View artwork",
-          "url": "https://kobby12-2.github.io/UnderstanidingIM/"
-        }
-      ],
-      "media": {
-        "art": "",
-        "image": "assets/media/noizzz-1.jpg",
-        "video": "",
-        "embed": "",
-        "alt": "A NOIZZZ"
-      },
-      "piece": {
-        "type": "P",
-        "square": "b2",
-        "why": "A small piece that makes a lot of noise.",
-        "promotion": ""
-      },
-      "doc": {
-        "time": 1793628362656,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "98IXb10lmh",
-            "type": "paragraph",
-            "data": {
-              "text": "Richmond Agyenim-Boateng and Adeliya · Understanding Interactive Media · <a href=\"https://kobby12-2.github.io/UnderstanidingIM/\">See the artwork online</a>"
-            }
-          },
-          {
-            "id": "PfXXeL3749",
-            "type": "header",
-            "data": {
-              "text": "1. The idea",
-              "level": 2
-            }
-          },
-          {
-            "id": "aV2qbmjujP",
-            "type": "paragraph",
-            "data": {
-              "text": "A NOIZZZ is an internet-based artwork about noise on social media, especially in the comments section. It looks at the hierarchy and chaos that get in the way of how we take in content online, and at how little of that noise we choose."
-            }
-          },
-          {
-            "id": "3pMPFSLM2J",
-            "type": "header",
-            "data": {
-              "text": "My role",
-              "level": 3
-            }
-          },
-          {
-            "id": "KbGwMx5rt5",
-            "type": "paragraph",
-            "data": {
-              "text": "I built the digital artwork, the web piece itself, while we developed the concept together."
-            }
-          },
-          {
-            "id": "ta8iCWbfqL",
-            "type": "header",
-            "data": {
-              "text": "2. The concept",
-              "level": 2
-            }
-          },
-          {
-            "id": "kKBQkgMi9z",
-            "type": "paragraph",
-            "data": {
-              "text": "With 6.04 billion people online, every post arrives buried under feedback, opinions, propaganda and attempts at control. The comments become louder than the content itself. Platforms tell us “your opinion matters” and design their interfaces to nudge us into adding to the noise."
-            }
-          },
-          {
-            "id": "3LlAN42XLM",
-            "type": "paragraph",
-            "data": {
-              "text": "We treated the comment as an image made of text, and the comments section as an archive of our digital lives. The artwork asks what it feels like when that archive drowns out the thing it is responding to."
-            }
-          },
-          {
-            "id": "WEfGSuZWjS",
-            "type": "image",
-            "data": {
-              "caption": "The kinds of noise we explored: feedback, comments, propaganda, control, thoughts and opinion",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/noizzz-3.jpg"
-              }
-            }
-          },
-          {
-            "id": "UZBHoBCzfC",
-            "type": "header",
-            "data": {
-              "text": "Inspiration",
-              "level": 3
-            }
-          },
-          {
-            "id": "P8SCr2aUop",
-            "type": "paragraph",
-            "data": {
-              "text": "Our main reference was the essay collection <i>Too Much World: Is the Internet Dead?</i> Two lines shaped our thinking."
-            }
-          },
-          {
-            "id": "yjaKtEiH1e",
-            "type": "quote",
-            "data": {
-              "text": "The internet persists offline as a mode of life, surveillance, production, and organization, &nbsp;that is a form of intense voyeurism coupled with maximum nontransparency.",
-              "caption": "Too Much World: Is the Internet Dead?",
-              "alignment": "left"
-            }
-          },
-          {
-            "id": "lwyC6qxnmk",
-            "type": "quote",
-            "data": {
-              "text": "Networked space is itself a medium.",
-              "caption": "Too Much World: Is the Internet Dead?",
-              "alignment": "left"
-            }
-          },
-          {
-            "id": "ypxn1uSVIf",
-            "type": "header",
-            "data": {
-              "text": "3. The questions it asks",
-              "level": 2
-            }
-          },
-          {
-            "id": "Nmhtsvjxcn",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "Does the internet feel noisy to you?",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "Do you feel the urge to express your opinion when you are online?",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "Does your stance on a topic change because of other people’s comments?",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "Would social media still feel engaging if the comments section didn’t exist?",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          },
-          {
-            "id": "kWSHfgH0Tm",
-            "type": "image",
-            "data": {
-              "caption": "Real comments sections, the raw material of the piece",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/noizzz-2.jpg"
-              }
-            }
-          },
-          {
-            "id": "g4Odpf2x4s",
-            "type": "header",
-            "data": {
-              "text": "4. See it",
-              "level": 2
-            }
-          },
-          {
-            "id": "kNdzwFrsY9",
-            "type": "paragraph",
-            "data": {
-              "text": "The artwork lives on the web: <a href=\"https://kobby12-2.github.io/UnderstanidingIM/\">kobby12-2.github.io/UnderstanidingIM</a>"
             }
           }
         ]
@@ -2909,493 +2294,6 @@
       }
     },
     {
-      "id": "biocalm",
-      "title": "BioCalm",
-      "featured": false,
-      "meta": "Installation concept · with Darmen",
-      "categories": [
-        "physical",
-        "ai"
-      ],
-      "pitch": "A library installation that senses a stressed student and answers with calming light and scent.",
-      "howTitle": "How I made it",
-      "how": [
-        "A concept that pairs facial-expression recognition with an interactive LED floor and scent released from the ceiling, creating a personal pocket of calm during finals week."
-      ],
-      "tools": [
-        "Affect recognition",
-        "Interactive LED floor",
-        "Scent diffusion"
-      ],
-      "links": [],
-      "media": {
-        "art": "",
-        "image": "assets/media/biocalm-1.jpg",
-        "video": "",
-        "embed": "",
-        "alt": "BioCalm"
-      },
-      "piece": {
-        "type": "P",
-        "square": "d2",
-        "why": "It notices how you feel before you say a word.",
-        "promotion": ""
-      },
-      "doc": {
-        "time": 1793628400106,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "L1ZxXyQxNE",
-            "type": "paragraph",
-            "data": {
-              "text": "Richmond Agyenim-Boateng and Darmen &nbsp;- &nbsp;<b>Installation concept</b>"
-            }
-          },
-          {
-            "id": "ZzQ0uOhhDg",
-            "type": "header",
-            "data": {
-              "text": "1. The idea",
-              "level": 2
-            }
-          },
-          {
-            "id": "omskACH9j5",
-            "type": "paragraph",
-            "data": {
-              "text": "BioCalm is a concept for a mood-detecting installation inside the university library. It reads a student’s facial expression, projects calming colours onto the floor around their feet, and releases a scent above them, creating a small, personal pocket of calm without interrupting their study session."
-            }
-          },
-          {
-            "id": "b5YIko6wWe",
-            "type": "header",
-            "data": {
-              "text": "My role",
-              "level": 3
-            }
-          },
-          {
-            "id": "YXktiqD69r",
-            "type": "paragraph",
-            "data": {
-              "text": "I designed the digital side of the installation: the interactive floor and how it responds to each student’s mood."
-            }
-          },
-          {
-            "id": "n9R40ypx47",
-            "type": "header",
-            "data": {
-              "text": "2. The concept",
-              "level": 2
-            }
-          },
-          {
-            "id": "fJmZ5Rs7sP",
-            "type": "paragraph",
-            "data": {
-              "text": "During finals week, the library turns into one of the most stressful places on campus. Students feel anxiety, burnout and emotional overload, but that stress is invisible and nobody responds to it. The library itself stays the same no matter how the people inside it feel."
-            }
-          },
-          {
-            "id": "UT1Jv1ViKJ",
-            "type": "paragraph",
-            "data": {
-              "text": "BioCalm asks what happens if a space could notice how you feel and respond, quietly, in the background."
-            }
-          },
-          {
-            "id": "L5UpgOsrHD",
-            "type": "image",
-            "data": {
-              "caption": "The concept: facial-expression recognition, floor projection and targeted scent",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/biocalm-3.jpg"
-              }
-            }
-          },
-          {
-            "id": "4Wy7kCuZJ8",
-            "type": "header",
-            "data": {
-              "text": "3. The experience",
-              "level": 2
-            }
-          },
-          {
-            "id": "ttERStFxFD",
-            "type": "paragraph",
-            "data": {
-              "text": "A student walks onto an interactive LED floor, and the space responds to their mood."
-            }
-          },
-          {
-            "id": "vxHBjrN0zs",
-            "type": "header",
-            "data": {
-              "text": "The floor",
-              "level": 3
-            }
-          },
-          {
-            "id": "jgMH9uTalA",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "If the student seems…",
-                  "The floor shows"
-                ],
-                [
-                  "Stressed or tired",
-                  "Warm, soft colour patterns in orange, peach and amber"
-                ],
-                [
-                  "In a good mood",
-                  "More playful, dynamic movement"
-                ],
-                [
-                  "Walking",
-                  "Ripples that follow each footstep"
-                ],
-                [
-                  "Settling in",
-                  "Slow, smooth waves for a calming effect"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "FJIU74WQgi",
-            "type": "header",
-            "data": {
-              "text": "The scent",
-              "level": 3
-            }
-          },
-          {
-            "id": "T0MASpNOpS",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "Scent",
-                  "Released to"
-                ],
-                [
-                  "Lavender or chamomile",
-                  "Help a student relax"
-                ],
-                [
-                  "Citrus",
-                  "Lift a tired student"
-                ],
-                [
-                  "Peppermint",
-                  "Increase alertness"
-                ],
-                [
-                  "Vanilla or warm notes",
-                  "Bring comfort"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "OZGm9BBXCX",
-            "type": "image",
-            "data": {
-              "caption": "The experience walkthrough, with the floor responding to students as they walk in",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/biocalm-4.jpg"
-              }
-            }
-          },
-          {
-            "id": "MHAxG2T7QI",
-            "type": "header",
-            "data": {
-              "text": "The affective loop",
-              "level": 3
-            }
-          },
-          {
-            "id": "R0ljHz4eoP",
-            "type": "paragraph",
-            "data": {
-              "text": "User emotion → user behaviour → sensors capture it → the system interprets the emotion → the floor and scent adapt → the user feels different, and the loop begins again."
-            }
-          },
-          {
-            "id": "wf3GMQO2aG",
-            "type": "image",
-            "data": {
-              "caption": "The affective loop diagram",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/biocalm-5.jpg"
-              }
-            }
-          },
-          {
-            "id": "u25iMoIPpg",
-            "type": "header",
-            "data": {
-              "text": "4. Inspiration",
-              "level": 2
-            }
-          },
-          {
-            "id": "RrvZ1ke8mQ",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "<b>BioEssence, MIT Media Lab.</b> A wearable scent-release system that responds to heart and breathing signals. It inspired our closed-loop scent feedback.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Aurora (2016), USC Mobile &amp; Environmental Media Lab.</b> An interactive ceiling installation that responds to movement. It inspired our ambient, mood-based response to the space.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          },
-          {
-            "id": "QGJz0EwQbx",
-            "type": "header",
-            "data": {
-              "text": "5. The questions it raises",
-              "level": 2
-            }
-          },
-          {
-            "id": "qnupk7h2mx",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "Is it acceptable for a study space to read your emotional state, even if the data is not stored?",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "When does emotional support become emotional manipulation? Who decides what mood you “should” feel?",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "confined-intelligence",
-      "title": "Confined Intelligence",
-      "featured": false,
-      "meta": "p5.js sketch · with Diana Donatella",
-      "categories": [
-        "ai",
-        "web"
-      ],
-      "pitch": "A caged robot surrounded by a storm of data, reimagining Sun Yuan and Peng Yu’s Can’t Help Myself for the age of AI.",
-      "howTitle": "How I made it",
-      "how": [
-        "A p5.js sketch of a robot trapped in a cage while particles rush around it, standing for an AI forced to take in endless data."
-      ],
-      "tools": [
-        "p5.js",
-        "JavaScript"
-      ],
-      "links": [],
-      "media": {
-        "art": "",
-        "image": "assets/media/confined-1.jpg",
-        "video": "",
-        "embed": "",
-        "alt": "Confined Intelligence"
-      },
-      "piece": {
-        "type": "P",
-        "square": "e2",
-        "why": "Boxed in, but still thinking.",
-        "promotion": ""
-      },
-      "doc": {
-        "time": 1793627734371,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "CvzqUSY8Lr",
-            "type": "paragraph",
-            "data": {
-              "text": "Diana Donatella and Richmond Agyenim-Boateng · p5.js sketch"
-            }
-          },
-          {
-            "id": "WBfSfmruer",
-            "type": "header",
-            "data": {
-              "text": "1. The idea",
-              "level": 2
-            }
-          },
-          {
-            "id": "mLRsgm49Rw",
-            "type": "paragraph",
-            "data": {
-              "text": "Confined Intelligence is a p5.js sketch of a robot trapped inside a cage, while particles rush aggressively through the open space around it. It reimagines Sun Yuan and Peng Yu’s <i>Can’t Help Myself</i> for the age of AI."
-            }
-          },
-          {
-            "id": "DFdOalEzGl",
-            "type": "header",
-            "data": {
-              "text": "My role",
-              "level": 3
-            }
-          },
-          {
-            "id": "thuor5UKCQ",
-            "type": "paragraph",
-            "data": {
-              "text": "I built the p5.js sketch: the caged robot and the particle system that rushes around it."
-            }
-          },
-          {
-            "id": "HtakIrCjRi",
-            "type": "header",
-            "data": {
-              "text": "2. The original work",
-              "level": 2
-            }
-          },
-          {
-            "id": "m1RYmGDNoP",
-            "type": "paragraph",
-            "data": {
-              "text": "<i>Can’t Help Myself</i> (2016) features a robotic arm endlessly pushing red liquid back inside a boundary. The piece evokes exhaustion and futility, and is often read as a reflection on control, surveillance and the cycles of modern life."
-            }
-          },
-          {
-            "id": "ChhYcsBxI2",
-            "type": "paragraph",
-            "data": {
-              "text": "We chose it because its message is powerful and its presentation is striking. Watching a machine struggle in such a human way stayed with us, and we felt its themes could speak to issues that matter today."
-            }
-          },
-          {
-            "id": "GfWjJjt2Xk",
-            "type": "header",
-            "data": {
-              "text": "3. Our updated concept",
-              "level": 2
-            }
-          },
-          {
-            "id": "tlMJY1syHA",
-            "type": "paragraph",
-            "data": {
-              "text": "In our version, the robot represents an increasingly conscious AI model, and the particles represent the constant stream of data it is forced to take in against its will. The cage holds the AI in place while the data never stops coming."
-            }
-          },
-          {
-            "id": "H1uKjpbFqZ",
-            "type": "image",
-            "data": {
-              "caption": "Our updated concept",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/confined-4.jpg"
-              }
-            }
-          },
-          {
-            "id": "96eRoW7ZSS",
-            "type": "image",
-            "data": {
-              "caption": "The sketch: the robot, representing AI, caged among the moving particles",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/confined-5.jpg"
-              }
-            }
-          },
-          {
-            "id": "LriLQpI84k",
-            "type": "header",
-            "data": {
-              "text": "4. Conceptual impact",
-              "level": 2
-            }
-          },
-          {
-            "id": "RUXQb1YbKb",
-            "type": "paragraph",
-            "data": {
-              "text": "The piece highlights the tension between AI consciousness and human control, and raises questions about ethics and autonomy. By showing the robot trapped while data moves aggressively around it, we explore how technology can feel confined or exploited even as its abilities grow. We want viewers to think about the responsibility humans have in shaping AI and managing the data it is made to process."
-            }
-          },
-          {
-            "id": "bQKaqIFeSy",
-            "type": "header",
-            "data": {
-              "text": "5. The questions it asks",
-              "level": 2
-            }
-          },
-          {
-            "id": "kb2iyjcjrM",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "How much control should humans have over AI, and what are the consequences of too much control?",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "Does this piece make you reconsider how much humans rely on AI?",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "Why do we feel empathy for machines when they mimic human struggle?",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          }
-        ]
-      }
-    },
-    {
       "id": "campus-explorer",
       "title": "Campus Explorer",
       "featured": false,
@@ -3422,7 +2320,7 @@
       ],
       "media": {
         "art": "sphere",
-        "image": "assets/media/vm360-vr-tour-5c1461.jpg",
+        "image": "",
         "video": "",
         "embed": "",
         "alt": ""
@@ -4157,6 +3055,1256 @@
           }
         ]
       }
+    },
+    {
+      "id": "echoes-of-place",
+      "title": "Echoes of Place",
+      "featured": false,
+      "meta": "Site-specific sound artwork · with Areeba",
+      "categories": [
+        "physical",
+        "art"
+      ],
+      "pitch": "A dark room, a pair of headphones and the recorded sounds of a real place. Can you be somewhere without being there?",
+      "howTitle": "How I made it",
+      "how": [
+        "We recorded ambient sound and reflections at a real site and played them in a darkened room with waveforms and photos, then asked listeners to pin their reactions to the wall."
+      ],
+      "tools": [
+        "Field recording",
+        "Sound design",
+        "Projection"
+      ],
+      "links": [],
+      "media": {
+        "art": "",
+        "image": "assets/media/echoes-1.jpg",
+        "video": "",
+        "embed": "",
+        "alt": "Echoes of Place"
+      },
+      "piece": {
+        "type": "P",
+        "square": "g2",
+        "why": "You hear it before you see it.",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1793627734371,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "cnyCcQTpGz",
+            "type": "paragraph",
+            "data": {
+              "text": "Richmond Agyenim-Boateng and Areeba · Site-specific sound artwork"
+            }
+          },
+          {
+            "id": "rJIBWTiGdw",
+            "type": "header",
+            "data": {
+              "text": "1. The idea",
+              "level": 2
+            }
+          },
+          {
+            "id": "4AtTQ2QVlW",
+            "type": "paragraph",
+            "data": {
+              "text": "Echoes of Place is a sound-based artwork about how spaces hold emotional memory. We recorded ambient sounds and spoken reflections at a real site, then invited listeners to experience that place again through sound alone."
+            }
+          },
+          {
+            "id": "EVnHu7nBJ9",
+            "type": "paragraph",
+            "data": {
+              "text": "It starts with one question. How does sound shape our perception of a place?"
+            }
+          },
+          {
+            "id": "kH3ggXfiT8",
+            "type": "header",
+            "data": {
+              "text": "My role",
+              "level": 3
+            }
+          },
+          {
+            "id": "8phungMGI6",
+            "type": "paragraph",
+            "data": {
+              "text": "I built the digital installation: the visuals that play in the dark room alongside the sound, such as the audio waveforms and photos of the site."
+            }
+          },
+          {
+            "id": "9ikWivJXSm",
+            "type": "header",
+            "data": {
+              "text": "2. The concept",
+              "level": 2
+            }
+          },
+          {
+            "id": "yB6vQudPKq",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "A sound-based exploration of how spaces hold emotional memory.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "It combines ambient sounds and reflections recorded at a real site.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "It encourages listeners to re-experience familiar spaces through sound.",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "YaSAa2wVKD",
+            "type": "image",
+            "data": {
+              "caption": "Our concept",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/echoes-3.jpg"
+              }
+            }
+          },
+          {
+            "id": "2jOnMgZlpz",
+            "type": "header",
+            "data": {
+              "text": "3. The experience",
+              "level": 2
+            }
+          },
+          {
+            "id": "EXV7txjqdT",
+            "type": "paragraph",
+            "data": {
+              "text": "Listeners are taken into a darkened room and given headphones. As they listen to each recording, subtle visuals play around them, such as the audio waveforms and photos of the site."
+            }
+          },
+          {
+            "id": "EKzjj7i9Y4",
+            "type": "paragraph",
+            "data": {
+              "text": "Afterwards, they reflect on how the sound made them feel, write their thoughts on a piece of paper, and pin it to the wall, so the room slowly fills with other people’s memories of the place."
+            }
+          },
+          {
+            "id": "vhEdHDw6JB",
+            "type": "image",
+            "data": {
+              "caption": "The experience: a listener in the dark room, with notes pinned to the wall",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/echoes-6.jpg"
+              }
+            }
+          },
+          {
+            "id": "7Az4izMC45",
+            "type": "header",
+            "data": {
+              "text": "4. Inspiration",
+              "level": 2
+            }
+          },
+          {
+            "id": "rxdvsilxDW",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>[murmur]</b> by James Roussel, Shawn Micallef and Gabe Sawhney was a public sound project in Toronto. Signs at specific locations showed a phone number. When people called, they heard recorded memories from others who had been in that exact spot."
+            }
+          },
+          {
+            "id": "yJQpvUyPzL",
+            "type": "header",
+            "data": {
+              "text": "5. Intention",
+              "level": 2
+            }
+          },
+          {
+            "id": "AK2UNKieJn",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "To recreate the invisible emotional geography of sound, how what we hear affects how we feel in a space.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "To blur the line between presence and memory, showing that sound alone can create a sense of location.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "To ask what makes a place feel real. Is it what we see, or what we hear around us?",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "WucEfIHLnd",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>Can we experience a place without being physically present?</b>"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "forming-presence",
+      "title": "Forming Presence",
+      "featured": false,
+      "meta": "Exhibition · Co-curator · Fall 2025",
+      "categories": [
+        "physical",
+        "art"
+      ],
+      "pitch": "An exhibition on what it means to be present, with four new works in conversation with Vera Molnar, Myron Krueger, exonemo and Behnaz Farahi.",
+      "howTitle": "How I made it",
+      "how": [
+        "I co-curated the exhibition with Ahmad, Jason and Mustafa, writing the curatorial statement, selecting four artists and proposing a work in response to each."
+      ],
+      "tools": [
+        "Curation",
+        "Exhibition design",
+        "p5.js",
+        "Interactive installation"
+      ],
+      "links": [],
+      "media": {
+        "art": "",
+        "image": "assets/media/presence-1.jpg",
+        "video": "",
+        "embed": "",
+        "alt": "Forming Presence"
+      },
+      "piece": {
+        "type": "P",
+        "square": "h2",
+        "why": "It holds the whole board together.",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1793627734371,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "pKTeNocIta",
+            "type": "paragraph",
+            "data": {
+              "text": "Curated by Ahmad, Jason, Richmond and Mustafa · Exhibition catalogue · Fall 2025"
+            }
+          },
+          {
+            "id": "x9vFI5ZD01",
+            "type": "header",
+            "data": {
+              "text": "1. The idea",
+              "level": 2
+            }
+          },
+          {
+            "id": "trIichkIqy",
+            "type": "paragraph",
+            "data": {
+              "text": "Forming Presence is an exhibition I co-curated with Ahmad, Jason and Mustafa. We wrote the curatorial statement, chose four artists whose practice deals with presence, and proposed a new work in the spirit of each one. This catalogue brings it all together."
+            }
+          },
+          {
+            "id": "xBIQler65C",
+            "type": "header",
+            "data": {
+              "text": "My role",
+              "level": 3
+            }
+          },
+          {
+            "id": "RWPEdoL9Wv",
+            "type": "paragraph",
+            "data": {
+              "text": "Besides co-curating the exhibition, I built the digital installations and the p5.js artwork, including <i>Moments of Presence</i>, the series of grid prints generated with p5.js."
+            }
+          },
+          {
+            "id": "BrUC5UmOGS",
+            "type": "header",
+            "data": {
+              "text": "2. The curatorial statement",
+              "level": 2
+            }
+          },
+          {
+            "id": "eVs3SYJ5Cu",
+            "type": "paragraph",
+            "data": {
+              "text": "What does it mean to be present? Presence can be about the body, proof of our existence. It can be mental, a commitment of focus, or spiritual, a matter of belief. It is shaped by time and by space, by architecture, landscape and digital environments."
+            }
+          },
+          {
+            "id": "TTDS3GLDBY",
+            "type": "paragraph",
+            "data": {
+              "text": "Presence can also be felt in the smallest disruptions. A slight shift in a repeated form, or a pattern that wavers, can pull attention back into the moment. It also reveals itself through absence, in moments when body, mind and spirit fail to line up, a condition technology has made more common. The exhibition proposes that this fragmentation may itself be a form of presence."
+            }
+          },
+          {
+            "id": "dqXvaUJHZ9",
+            "type": "paragraph",
+            "data": {
+              "text": "Finally, presence is felt through the attention of others. A gaze, a touch or someone entering your space can turn your presence into a force acting on you."
+            }
+          },
+          {
+            "id": "6NZPfmXfbn",
+            "type": "header",
+            "data": {
+              "text": "3. The artists",
+              "level": 2
+            }
+          },
+          {
+            "id": "OIy9B460dy",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "Artist",
+                  "Why they belong here"
+                ],
+                [
+                  "Vera Molnar",
+                  "Her “1% disorder” shows that presence comes from noticing small changes in an ordered system"
+                ],
+                [
+                  "Myron Krueger",
+                  "His responsive environments treat presence as something you perform with your whole body"
+                ],
+                [
+                  "exonemo",
+                  "Their work shows how presence is negotiated between physical space and the internet"
+                ],
+                [
+                  "Behnaz Farahi",
+                  "Her responsive, soft-robotic work turns gaze and attention into physical behaviour"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "T0a8MFuzLg",
+            "type": "header",
+            "data": {
+              "text": "4. The works",
+              "level": 2
+            }
+          },
+          {
+            "id": "qt591vQ3Xj",
+            "type": "image",
+            "data": {
+              "caption": "The list of works",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/presence-9.jpg"
+              }
+            }
+          },
+          {
+            "id": "ypvqu427iS",
+            "type": "header",
+            "data": {
+              "text": "Login, after exonemo",
+              "level": 3
+            }
+          },
+          {
+            "id": "arQizTXi9X",
+            "type": "paragraph",
+            "data": {
+              "text": "A wall of synchronised monitors shows a blurred live feed of the audience. Viewers can choose to scan a QR code, and a central screen counts how many are “online”. The simple act of logging in creates a second, digital version of your presence."
+            }
+          },
+          {
+            "id": "xhyriyqhp7",
+            "type": "image",
+            "data": {
+              "caption": "Login",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/presence-10.jpg"
+              }
+            }
+          },
+          {
+            "id": "uEMaGSw3Th",
+            "type": "header",
+            "data": {
+              "text": "PRESENCE/RUPTURE, after Myron Krueger",
+              "level": 3
+            }
+          },
+          {
+            "id": "EXWvxDGQ5l",
+            "type": "paragraph",
+            "data": {
+              "text": "A participant moves in front of a camera while their silhouette is projected back in real time. When they are physically disconnected, their silhouette floats upward. When they are mentally elsewhere, ghostly echoes of past movements crowd around them. When they are spiritually fragmented, their body splits apart in the projection."
+            }
+          },
+          {
+            "id": "pblSDAdAdn",
+            "type": "image",
+            "data": {
+              "caption": "PRESENCE/RUPTURE",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/presence-11.jpg"
+              }
+            }
+          },
+          {
+            "id": "R1xzi4VXrF",
+            "type": "header",
+            "data": {
+              "text": "Moments of Presence, after Vera Molnar",
+              "level": 3
+            }
+          },
+          {
+            "id": "O8RzGW1UsJ",
+            "type": "paragraph",
+            "data": {
+              "text": "A sequence of framed digital prints, built with p5.js. It begins with an ordered geometric grid, and as the viewer moves from left to right, small changes appear. A line bends, a square disappears, a shape distorts. Each small shift catches the eye and pulls the viewer into the moment."
+            }
+          },
+          {
+            "id": "ntgJdKbAiW",
+            "type": "image",
+            "data": {
+              "caption": "Moments of Presence, built with p5.js",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/presence-13.jpg"
+              }
+            }
+          },
+          {
+            "id": "JYxpVFD5Fw",
+            "type": "header",
+            "data": {
+              "text": "Contours of Attention, after Behnaz Farahi",
+              "level": 3
+            }
+          },
+          {
+            "id": "6mSzlC0a4l",
+            "type": "paragraph",
+            "data": {
+              "text": "An interactive soft-robotic “body-landscape” of 3D-printed forms. When many visitors focus their gaze on one area, the membrane contracts. When attention disperses, it releases and breathes in slow, calming waves. A gentle touch makes it tighten, then soften. Presence becomes something shared rather than individual."
+            }
+          },
+          {
+            "id": "Grs8vpXuys",
+            "type": "image",
+            "data": {
+              "caption": "Contours of Attention",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/presence-14.jpg"
+              }
+            }
+          },
+          {
+            "id": "4pMEqFkxS5",
+            "type": "image",
+            "data": {
+              "caption": "Contours of Attention",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/presence-15.jpg"
+              }
+            }
+          },
+          {
+            "id": "A8GkZL13Dm",
+            "type": "header",
+            "data": {
+              "text": "5. What it says about presence",
+              "level": 2
+            }
+          },
+          {
+            "id": "ApRWCjJ9dn",
+            "type": "paragraph",
+            "data": {
+              "text": "Together, the works suggest that presence is not one thing but a relationship between body, mind, time, space and other people, an active process of engaging with the world rather than a state you are simply in."
+            }
+          },
+          {
+            "id": "igJdrnjztY",
+            "type": "image",
+            "data": {
+              "caption": "The back cover",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/presence-16.jpg"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "a-noizzz",
+      "title": "A NOIZZZ",
+      "featured": false,
+      "meta": "Internet artwork · with Adeliya",
+      "categories": [
+        "web",
+        "art"
+      ],
+      "pitch": "An internet artwork about the noise of the comments section, and how it drowns out what we came to see.",
+      "howTitle": "How I made it",
+      "how": [
+        "A web-based piece built from the language of comment sections, exploring how feedback, opinion and nudging interfaces shape the way we take in content online."
+      ],
+      "tools": [
+        "Internet art",
+        "Web"
+      ],
+      "links": [
+        {
+          "label": "View artwork",
+          "url": "https://kobby12-2.github.io/UnderstanidingIM/"
+        }
+      ],
+      "media": {
+        "art": "",
+        "image": "assets/media/noizzz-1.jpg",
+        "video": "",
+        "embed": "",
+        "alt": "A NOIZZZ"
+      },
+      "piece": {
+        "type": "P",
+        "square": "b2",
+        "why": "A small piece that makes a lot of noise.",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1793628362656,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "98IXb10lmh",
+            "type": "paragraph",
+            "data": {
+              "text": "Richmond Agyenim-Boateng and Adeliya · Understanding Interactive Media · <a href=\"https://kobby12-2.github.io/UnderstanidingIM/\">See the artwork online</a>"
+            }
+          },
+          {
+            "id": "PfXXeL3749",
+            "type": "header",
+            "data": {
+              "text": "1. The idea",
+              "level": 2
+            }
+          },
+          {
+            "id": "aV2qbmjujP",
+            "type": "paragraph",
+            "data": {
+              "text": "A NOIZZZ is an internet-based artwork about noise on social media, especially in the comments section. It looks at the hierarchy and chaos that get in the way of how we take in content online, and at how little of that noise we choose."
+            }
+          },
+          {
+            "id": "3pMPFSLM2J",
+            "type": "header",
+            "data": {
+              "text": "My role",
+              "level": 3
+            }
+          },
+          {
+            "id": "KbGwMx5rt5",
+            "type": "paragraph",
+            "data": {
+              "text": "I built the digital artwork, the web piece itself, while we developed the concept together."
+            }
+          },
+          {
+            "id": "ta8iCWbfqL",
+            "type": "header",
+            "data": {
+              "text": "2. The concept",
+              "level": 2
+            }
+          },
+          {
+            "id": "kKBQkgMi9z",
+            "type": "paragraph",
+            "data": {
+              "text": "With 6.04 billion people online, every post arrives buried under feedback, opinions, propaganda and attempts at control. The comments become louder than the content itself. Platforms tell us “your opinion matters” and design their interfaces to nudge us into adding to the noise."
+            }
+          },
+          {
+            "id": "3LlAN42XLM",
+            "type": "paragraph",
+            "data": {
+              "text": "We treated the comment as an image made of text, and the comments section as an archive of our digital lives. The artwork asks what it feels like when that archive drowns out the thing it is responding to."
+            }
+          },
+          {
+            "id": "WEfGSuZWjS",
+            "type": "image",
+            "data": {
+              "caption": "The kinds of noise we explored: feedback, comments, propaganda, control, thoughts and opinion",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/noizzz-3.jpg"
+              }
+            }
+          },
+          {
+            "id": "UZBHoBCzfC",
+            "type": "header",
+            "data": {
+              "text": "Inspiration",
+              "level": 3
+            }
+          },
+          {
+            "id": "P8SCr2aUop",
+            "type": "paragraph",
+            "data": {
+              "text": "Our main reference was the essay collection <i>Too Much World: Is the Internet Dead?</i> Two lines shaped our thinking."
+            }
+          },
+          {
+            "id": "yjaKtEiH1e",
+            "type": "quote",
+            "data": {
+              "text": "The internet persists offline as a mode of life, surveillance, production, and organization, &nbsp;that is a form of intense voyeurism coupled with maximum nontransparency.",
+              "caption": "Too Much World: Is the Internet Dead?",
+              "alignment": "left"
+            }
+          },
+          {
+            "id": "lwyC6qxnmk",
+            "type": "quote",
+            "data": {
+              "text": "Networked space is itself a medium.",
+              "caption": "Too Much World: Is the Internet Dead?",
+              "alignment": "left"
+            }
+          },
+          {
+            "id": "ypxn1uSVIf",
+            "type": "header",
+            "data": {
+              "text": "3. The questions it asks",
+              "level": 2
+            }
+          },
+          {
+            "id": "Nmhtsvjxcn",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "Does the internet feel noisy to you?",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "Do you feel the urge to express your opinion when you are online?",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "Does your stance on a topic change because of other people’s comments?",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "Would social media still feel engaging if the comments section didn’t exist?",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "kWSHfgH0Tm",
+            "type": "image",
+            "data": {
+              "caption": "Real comments sections, the raw material of the piece",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/noizzz-2.jpg"
+              }
+            }
+          },
+          {
+            "id": "g4Odpf2x4s",
+            "type": "header",
+            "data": {
+              "text": "4. See it",
+              "level": 2
+            }
+          },
+          {
+            "id": "kNdzwFrsY9",
+            "type": "paragraph",
+            "data": {
+              "text": "The artwork lives on the web: <a href=\"https://kobby12-2.github.io/UnderstanidingIM/\">kobby12-2.github.io/UnderstanidingIM</a>"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "biocalm",
+      "title": "BioCalm",
+      "featured": false,
+      "meta": "Installation concept · with Darmen",
+      "categories": [
+        "physical",
+        "ai",
+        "art"
+      ],
+      "pitch": "A library installation that senses a stressed student and answers with calming light and scent.",
+      "howTitle": "How I made it",
+      "how": [
+        "A concept that pairs facial-expression recognition with an interactive LED floor and scent released from the ceiling, creating a personal pocket of calm during finals week."
+      ],
+      "tools": [
+        "Affect recognition",
+        "Interactive LED floor",
+        "Scent diffusion"
+      ],
+      "links": [],
+      "media": {
+        "art": "",
+        "image": "assets/media/biocalm-1.jpg",
+        "video": "",
+        "embed": "",
+        "alt": "BioCalm"
+      },
+      "piece": {
+        "type": "P",
+        "square": "d2",
+        "why": "It notices how you feel before you say a word.",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1793628400106,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "L1ZxXyQxNE",
+            "type": "paragraph",
+            "data": {
+              "text": "Richmond Agyenim-Boateng and Darmen &nbsp;- &nbsp;<b>Installation concept</b>"
+            }
+          },
+          {
+            "id": "ZzQ0uOhhDg",
+            "type": "header",
+            "data": {
+              "text": "1. The idea",
+              "level": 2
+            }
+          },
+          {
+            "id": "omskACH9j5",
+            "type": "paragraph",
+            "data": {
+              "text": "BioCalm is a concept for a mood-detecting installation inside the university library. It reads a student’s facial expression, projects calming colours onto the floor around their feet, and releases a scent above them, creating a small, personal pocket of calm without interrupting their study session."
+            }
+          },
+          {
+            "id": "b5YIko6wWe",
+            "type": "header",
+            "data": {
+              "text": "My role",
+              "level": 3
+            }
+          },
+          {
+            "id": "YXktiqD69r",
+            "type": "paragraph",
+            "data": {
+              "text": "I designed the digital side of the installation: the interactive floor and how it responds to each student’s mood."
+            }
+          },
+          {
+            "id": "n9R40ypx47",
+            "type": "header",
+            "data": {
+              "text": "2. The concept",
+              "level": 2
+            }
+          },
+          {
+            "id": "fJmZ5Rs7sP",
+            "type": "paragraph",
+            "data": {
+              "text": "During finals week, the library turns into one of the most stressful places on campus. Students feel anxiety, burnout and emotional overload, but that stress is invisible and nobody responds to it. The library itself stays the same no matter how the people inside it feel."
+            }
+          },
+          {
+            "id": "UT1Jv1ViKJ",
+            "type": "paragraph",
+            "data": {
+              "text": "BioCalm asks what happens if a space could notice how you feel and respond, quietly, in the background."
+            }
+          },
+          {
+            "id": "L5UpgOsrHD",
+            "type": "image",
+            "data": {
+              "caption": "The concept: facial-expression recognition, floor projection and targeted scent",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/biocalm-3.jpg"
+              }
+            }
+          },
+          {
+            "id": "4Wy7kCuZJ8",
+            "type": "header",
+            "data": {
+              "text": "3. The experience",
+              "level": 2
+            }
+          },
+          {
+            "id": "ttERStFxFD",
+            "type": "paragraph",
+            "data": {
+              "text": "A student walks onto an interactive LED floor, and the space responds to their mood."
+            }
+          },
+          {
+            "id": "vxHBjrN0zs",
+            "type": "header",
+            "data": {
+              "text": "The floor",
+              "level": 3
+            }
+          },
+          {
+            "id": "jgMH9uTalA",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "If the student seems…",
+                  "The floor shows"
+                ],
+                [
+                  "Stressed or tired",
+                  "Warm, soft colour patterns in orange, peach and amber"
+                ],
+                [
+                  "In a good mood",
+                  "More playful, dynamic movement"
+                ],
+                [
+                  "Walking",
+                  "Ripples that follow each footstep"
+                ],
+                [
+                  "Settling in",
+                  "Slow, smooth waves for a calming effect"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "FJIU74WQgi",
+            "type": "header",
+            "data": {
+              "text": "The scent",
+              "level": 3
+            }
+          },
+          {
+            "id": "T0MASpNOpS",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "Scent",
+                  "Released to"
+                ],
+                [
+                  "Lavender or chamomile",
+                  "Help a student relax"
+                ],
+                [
+                  "Citrus",
+                  "Lift a tired student"
+                ],
+                [
+                  "Peppermint",
+                  "Increase alertness"
+                ],
+                [
+                  "Vanilla or warm notes",
+                  "Bring comfort"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "OZGm9BBXCX",
+            "type": "image",
+            "data": {
+              "caption": "The experience walkthrough, with the floor responding to students as they walk in",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/biocalm-4.jpg"
+              }
+            }
+          },
+          {
+            "id": "MHAxG2T7QI",
+            "type": "header",
+            "data": {
+              "text": "The affective loop",
+              "level": 3
+            }
+          },
+          {
+            "id": "R0ljHz4eoP",
+            "type": "paragraph",
+            "data": {
+              "text": "User emotion → user behaviour → sensors capture it → the system interprets the emotion → the floor and scent adapt → the user feels different, and the loop begins again."
+            }
+          },
+          {
+            "id": "wf3GMQO2aG",
+            "type": "image",
+            "data": {
+              "caption": "The affective loop diagram",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/biocalm-5.jpg"
+              }
+            }
+          },
+          {
+            "id": "u25iMoIPpg",
+            "type": "header",
+            "data": {
+              "text": "4. Inspiration",
+              "level": 2
+            }
+          },
+          {
+            "id": "RrvZ1ke8mQ",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "<b>BioEssence, MIT Media Lab.</b> A wearable scent-release system that responds to heart and breathing signals. It inspired our closed-loop scent feedback.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Aurora (2016), USC Mobile &amp; Environmental Media Lab.</b> An interactive ceiling installation that responds to movement. It inspired our ambient, mood-based response to the space.",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "QGJz0EwQbx",
+            "type": "header",
+            "data": {
+              "text": "5. The questions it raises",
+              "level": 2
+            }
+          },
+          {
+            "id": "qnupk7h2mx",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "Is it acceptable for a study space to read your emotional state, even if the data is not stored?",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "When does emotional support become emotional manipulation? Who decides what mood you “should” feel?",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "confined-intelligence",
+      "title": "Confined Intelligence",
+      "featured": false,
+      "meta": "p5.js sketch · with Diana Donatella",
+      "categories": [
+        "ai",
+        "web",
+        "art"
+      ],
+      "pitch": "A caged robot surrounded by a storm of data, reimagining Sun Yuan and Peng Yu’s Can’t Help Myself for the age of AI.",
+      "howTitle": "How I made it",
+      "how": [
+        "A p5.js sketch of a robot trapped in a cage while particles rush around it, standing for an AI forced to take in endless data."
+      ],
+      "tools": [
+        "p5.js",
+        "JavaScript"
+      ],
+      "links": [],
+      "media": {
+        "art": "",
+        "image": "assets/media/confined-1.jpg",
+        "video": "",
+        "embed": "",
+        "alt": "Confined Intelligence"
+      },
+      "piece": {
+        "type": "P",
+        "square": "e2",
+        "why": "Boxed in, but still thinking.",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1793627734371,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "CvzqUSY8Lr",
+            "type": "paragraph",
+            "data": {
+              "text": "Diana Donatella and Richmond Agyenim-Boateng · p5.js sketch"
+            }
+          },
+          {
+            "id": "WBfSfmruer",
+            "type": "header",
+            "data": {
+              "text": "1. The idea",
+              "level": 2
+            }
+          },
+          {
+            "id": "mLRsgm49Rw",
+            "type": "paragraph",
+            "data": {
+              "text": "Confined Intelligence is a p5.js sketch of a robot trapped inside a cage, while particles rush aggressively through the open space around it. It reimagines Sun Yuan and Peng Yu’s <i>Can’t Help Myself</i> for the age of AI."
+            }
+          },
+          {
+            "id": "DFdOalEzGl",
+            "type": "header",
+            "data": {
+              "text": "My role",
+              "level": 3
+            }
+          },
+          {
+            "id": "thuor5UKCQ",
+            "type": "paragraph",
+            "data": {
+              "text": "I built the p5.js sketch: the caged robot and the particle system that rushes around it."
+            }
+          },
+          {
+            "id": "HtakIrCjRi",
+            "type": "header",
+            "data": {
+              "text": "2. The original work",
+              "level": 2
+            }
+          },
+          {
+            "id": "m1RYmGDNoP",
+            "type": "paragraph",
+            "data": {
+              "text": "<i>Can’t Help Myself</i> (2016) features a robotic arm endlessly pushing red liquid back inside a boundary. The piece evokes exhaustion and futility, and is often read as a reflection on control, surveillance and the cycles of modern life."
+            }
+          },
+          {
+            "id": "ChhYcsBxI2",
+            "type": "paragraph",
+            "data": {
+              "text": "We chose it because its message is powerful and its presentation is striking. Watching a machine struggle in such a human way stayed with us, and we felt its themes could speak to issues that matter today."
+            }
+          },
+          {
+            "id": "GfWjJjt2Xk",
+            "type": "header",
+            "data": {
+              "text": "3. Our updated concept",
+              "level": 2
+            }
+          },
+          {
+            "id": "tlMJY1syHA",
+            "type": "paragraph",
+            "data": {
+              "text": "In our version, the robot represents an increasingly conscious AI model, and the particles represent the constant stream of data it is forced to take in against its will. The cage holds the AI in place while the data never stops coming."
+            }
+          },
+          {
+            "id": "H1uKjpbFqZ",
+            "type": "image",
+            "data": {
+              "caption": "Our updated concept",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/confined-4.jpg"
+              }
+            }
+          },
+          {
+            "id": "96eRoW7ZSS",
+            "type": "image",
+            "data": {
+              "caption": "The sketch: the robot, representing AI, caged among the moving particles",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/confined-5.jpg"
+              }
+            }
+          },
+          {
+            "id": "LriLQpI84k",
+            "type": "header",
+            "data": {
+              "text": "4. Conceptual impact",
+              "level": 2
+            }
+          },
+          {
+            "id": "RUXQb1YbKb",
+            "type": "paragraph",
+            "data": {
+              "text": "The piece highlights the tension between AI consciousness and human control, and raises questions about ethics and autonomy. By showing the robot trapped while data moves aggressively around it, we explore how technology can feel confined or exploited even as its abilities grow. We want viewers to think about the responsibility humans have in shaping AI and managing the data it is made to process."
+            }
+          },
+          {
+            "id": "bQKaqIFeSy",
+            "type": "header",
+            "data": {
+              "text": "5. The questions it asks",
+              "level": 2
+            }
+          },
+          {
+            "id": "kb2iyjcjrM",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "How much control should humans have over AI, and what are the consequences of too much control?",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "Does this piece make you reconsider how much humans rely on AI?",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "Why do we feel empathy for machines when they mimic human struggle?",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "process": {
+    "title": "How I work",
+    "lede": "Most of my projects are figured out with cardboard, sensors and code, and then changed once people try them.",
+    "steps": "Notice | I start with a small moment between a person and a thing, like opening a gate, reaching out a hand or sitting down. | *Disco House* began with one question. What should a tent do when someone opens its door?\nPrototype | I build the cheapest version that works, usually cardboard, foil, tape and a microcontroller, so I can learn from it the same week. | Our first *Listening Vessels* dish was eight cardboard ribs and eight petals lined with aluminium foil.\nTest | I put it in front of people and watch what they actually do, not what I expected them to do. | At our capstone midterm, people felt uncomfortable facing each other, and our guiding questions made talking feel like an interview.\nRefine | I fix what broke, in the hardware, the code or the interaction itself, and then test again. | Echoes inside *Disco House* started the party with the gate shut, so the tent now takes five readings and waits until they agree."
+  },
+  "skills": "Physical computing | Arduino, CircuitPython, Feather RP2040, Sensors, NeoPixels, Servos, Motor drivers\nDesign & prototyping | Figma, Wireframing, Cardboard prototyping, Photoshop, Illustrator, Premiere Pro\nCreative coding | p5.js, TouchDesigner, Unity, OpenCV, MediaPipe, Ableton Live\nCode | Python, JavaScript, TypeScript, C++, C#, React, Node.js, Git",
+  "experience": "2023 – 2027 | B.A. Interactive Media, Minor in Computer Science | NYU Abu Dhabi | Includes a study-away semester in New York, where I took Designing Interfaces for Live Performance at NYU Tisch.\nSep 2026 – now | Communications Assistant (Athletics) & Social Media Ambassador | NYU Abu Dhabi | I photograph, film and edit Reels, Stories and campaign graphics on athletes and campus events.\nJun – Aug 2025 | Software Engineer Intern | Techtopia Ghana | Built responsive React interfaces with Node.js, Express and MongoDB.\nNov – Dec 2024 | Student Web Developer | NYU Abu Dhabi | Built and deployed a live Django and Wagtail CMS website.\n2024 – now | Tutor & Mentor | Young Achievers Foundation Ghana | I tutor and mentor more than 30 students, and taught beginner Python and Scratch to more than 20 as an IT intern."
 }

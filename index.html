@@ -2,126 +2,96 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Richmond Agyenim-Boateng</title>
-  <meta name="description" content="Richmond Agyenim-Boateng is an artist and technologist working across installation, physical computing, VR and AI." />
-  <meta name="theme-color" content="#f1e9da" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#16130f" media="(prefers-color-scheme: dark)" />
-  <meta property="og:title" content="Richmond Agyenim-Boateng · Artist and technologist" />
-  <meta property="og:description" content="Every project is a piece on the board. Pick one up." />
+  <meta name="description" content="Richmond Agyenim-Boateng designs and builds interactive things that notice people." />
+  <meta name="theme-color" content="#f4ece3" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b0d16" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content="Richmond Agyenim-Boateng · Product and interaction designer" />
+  <meta property="og:description" content="A desk that notices you. Open anything on it." />
   <meta property="og:type" content="website" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f1e9da'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%231c1914'%3ERa%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312141f'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23ff6a3d'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23ff6a3d' stroke-opacity='.4' stroke-width='3'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
   <script>try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
-  <link rel="stylesheet" href="css/style.css?v=20261109c" />
+  <link rel="stylesheet" href="css/os.css?v=20261209" />
 </head>
 <body>
-  <a class="skip" href="#work">Skip to work</a>
+  <!-- Everything on this desk (words, projects, links) comes from content.json. -->
 
-  <header class="top">
-    <a class="brand" href="#top" aria-label="Back to top"><i>R</i>a</a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#board">The board</a>
-      <a href="#contact">Contact</a>
-      <button class="theme-toggle" type="button" aria-label="Switch light or dark mode" title="Light / dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+  <!-- ====================================================== boot screen -->
+  <div class="boot" id="boot" hidden>
+    <span class="boot-dot" aria-hidden="true"></span>
+    <p class="boot-line mono" id="boot-line">waking up…</p>
+    <p class="boot-skip mono">click to skip</p>
+  </div>
+
+  <!-- ========================================================= menu bar -->
+  <header class="menubar">
+    <button class="mb-brand" type="button" data-open="about" aria-label="About Richmond">
+      <span class="dot" aria-hidden="true"></span><b id="mb-name">Richmond</b>
+    </button>
+    <span class="mb-app" id="mb-app" aria-live="polite">Desk</span>
+    <nav class="mb-right" aria-label="Contact and settings">
+      <a class="mb-icon hide-sm" id="mb-mail" href="#" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></a>
+      <a class="mb-icon hide-sm" id="mb-github" href="#" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.4-4-2-6-2.4m12 4.4v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.8 2.8 5.8 3.1 5.8 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+      <a class="mb-icon hide-sm" id="mb-linkedin" href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+      <button class="mb-pill" type="button" data-open="simple">Simple view</button>
+      <span class="mb-sensor mono hide-sm" title="The desk's proximity sensor"><i aria-hidden="true"></i><span id="mb-cm">–</span></span>
+      <button class="mb-icon theme-toggle" type="button" aria-label="Switch light or dark mode" title="Light / dark"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+      <time class="mb-clock" id="mb-clock"></time>
     </nav>
   </header>
 
-  <main id="top">
-    <!-- ============================================================ HERO -->
-    <section class="hero wrap" aria-labelledby="name">
-      <p class="kicker mono"><span id="roles"></span><span class="where" id="places"></span></p>
+  <!-- ============================================================ desk -->
+  <main class="desk" id="desk">
+    <canvas class="sensor" id="sensor" aria-hidden="true"></canvas>
 
-      <h1 id="name" class="name">
-        <span class="first" data-split id="first-name"></span>
-        <span class="last" id="last-name"></span>
-      </h1>
-
-      <div class="hero-foot">
-        <figure class="quote" id="quote">
-          <blockquote><p id="quote-text"></p></blockquote>
-          <figcaption class="mono" id="quote-author"></figcaption>
-        </figure>
-        <p class="disciplines mono" id="disciplines"></p>
+    <section class="hello" aria-labelledby="hello-name">
+      <p class="hello-roles mono" id="hello-roles"></p>
+      <h1 class="hello-name" id="hello-name"></h1>
+      <p class="hello-line" id="hello-line"></p>
+      <p class="hello-hint mono" id="hello-hint">Open anything on the desk. It notices you.</p>
+      <div class="hello-actions">
+        <button class="btn" type="button" data-open="projects">See my work</button>
+        <button class="btn ghost" type="button" data-open="simple">Simple view</button>
       </div>
     </section>
 
-    <!-- =========================================================== ABOUT -->
-    <section class="about wrap" id="about" aria-labelledby="about-title">
-      <header class="section-head">
-        <p class="num mono">01</p>
-        <h2 id="about-title"></h2>
-      </header>
-      <div class="about-grid">
-        <div class="about-text" id="about-text"></div>
-        <aside class="about-exploring" id="about-exploring-wrap">
-          <p class="mono about-label" id="about-exploring-title"></p>
-          <ul id="about-exploring"></ul>
-        </aside>
-      </div>
-    </section>
+    <aside class="sticky" id="sticky" hidden>
+      <p class="sticky-title" id="sticky-title"></p>
+      <ul id="sticky-list"></ul>
+    </aside>
 
-    <!-- ============================================================ WORK -->
-    <section class="work wrap" id="work" aria-labelledby="work-title">
-      <header class="section-head">
-        <p class="num mono">02</p>
-        <h2 id="work-title"></h2>
-        <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
-      </header>
-      <div id="featured"></div>
-      <div class="grid" id="grid"></div>
-    </section>
-
-    <!-- =========================================================== BOARD -->
-    <section class="play wrap" id="board" aria-labelledby="board-title">
-      <header class="section-head">
-        <p class="num mono">03</p>
-        <h2 id="board-title"><span id="board-heading"></span><br /><em id="board-sub"></em></h2>
-      </header>
-
-      <div class="play-grid">
-        <div class="board-frame">
-          <div class="board" id="chess" role="group" aria-label="Chess board of projects">
-            <div class="squares" aria-hidden="true"></div>
-            <div class="pieces"></div>
-          </div>
-          <div class="files mono" aria-hidden="true"><span>a</span><span>b</span><span>c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span></div>
-        </div>
-
-        <aside class="panel" id="panel" aria-live="polite">
-          <div class="panel-body" id="panel-body"></div>
-          <div class="panel-foot">
-            <button class="btn small" type="button" id="auto">Make a move for me</button>
-            <button class="btn small ghost" type="button" id="reset">Reset board</button>
-          </div>
-          <p class="log mono" id="log">No moves yet.</p>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ========================================================= CONTACT -->
-    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
-      <p class="num mono">04</p>
-      <h2 id="contact-title"></h2>
-      <p class="lede" id="contact-text"></p>
-      <a class="mail" id="contact-email" href="#"></a>
-      <ul class="socials" id="contact-links"></ul>
-    </section>
+    <ul class="icons" id="icons" aria-label="Desktop"></ul>
   </main>
 
-  <footer class="foot wrap">
-    <p class="mono">© <span id="year">2026</span> <span id="foot-name"></span></p>
-    <p class="mono" id="foot-line"></p>
-  </footer>
+  <div class="windows" id="windows"></div>
 
-  <noscript><p class="wrap">This portfolio needs JavaScript to show its projects.</p></noscript>
+  <nav class="dock" id="dock" aria-label="Dock"></nav>
 
-  <script src="js/art.js?v=20261109c"></script>
-  <script src="js/common.js?v=20261109c"></script>
-  <script src="js/main.js?v=20261109c"></script>
+  <!-- ===================================================== simple view -->
+  <section class="simple" id="simple" hidden aria-label="Simple view">
+    <div class="simple-bar">
+      <button class="link" type="button" data-close-simple>← Back to the desk</button>
+      <a class="btn small" id="simple-cv" href="#" target="_blank" rel="noopener">Download résumé (PDF)</a>
+    </div>
+    <article class="simple-page" id="simple-page"></article>
+  </section>
+
+  <dialog class="lightbox" id="lightbox">
+    <form method="dialog"><button class="lightbox-close" aria-label="Close">×</button></form>
+    <img alt="" id="lightbox-img" />
+    <p class="mono" id="lightbox-cap"></p>
+  </dialog>
+
+  <noscript><p class="noscript">This desk needs JavaScript. My résumé is at <a href="assets/Richmond-Agyenim-Boateng-Resume.pdf">assets/Richmond-Agyenim-Boateng-Resume.pdf</a>.</p></noscript>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" defer></script>
+  <script src="js/art.js?v=20261209"></script>
+  <script src="js/common.js?v=20261209"></script>
+  <script src="js/doc.js?v=20261209"></script>
+  <script src="js/os.js?v=20261209"></script>
 </body>
 </html>

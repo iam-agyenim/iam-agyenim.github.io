@@ -66,7 +66,7 @@ window.PF = (() => {
     const paint = () => {
       const dark = current() === 'dark';
       btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-      if (root.dataset.theme) document.querySelectorAll('meta[name="theme-color"]').forEach((m) => { m.content = dark ? '#16130f' : '#f1e9da'; });
+      if (root.dataset.theme) document.querySelectorAll('meta[name="theme-color"]').forEach((m) => { m.content = dark ? '#0b0d16' : '#f4ece3'; });
     };
     btn.addEventListener('click', () => {
       root.dataset.theme = current() === 'dark' ? 'light' : 'dark';

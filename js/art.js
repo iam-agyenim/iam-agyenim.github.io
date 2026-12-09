@@ -19,9 +19,9 @@ window.ART = {
   harp: {
     label: 'Invisible strings (Air Harp)',
     svg: `<svg class="art strings" viewBox="0 0 400 260" aria-hidden="true">
-      <line x1="80" y1="30" x2="80" y2="210" /><line x1="140" y1="30" x2="140" y2="210" /><line x1="200" y1="30" x2="200" y2="210" /><line x1="260" y1="30" x2="260" y2="210" /><line x1="320" y1="30" x2="320" y2="210" />
-      <circle class="hand" cx="214" cy="118" r="10" />
-      <text x="72" y="238" class="art-label">C</text><text x="132" y="238" class="art-label">D</text><text x="192" y="238" class="art-label">E</text><text x="252" y="238" class="art-label">G</text><text x="312" y="238" class="art-label">A</text>
+      <line x1="60" y1="30" x2="60" y2="210" /><line x1="107" y1="30" x2="107" y2="210" /><line x1="153" y1="30" x2="153" y2="210" /><line x1="200" y1="30" x2="200" y2="210" /><line x1="247" y1="30" x2="247" y2="210" /><line x1="293" y1="30" x2="293" y2="210" /><line x1="340" y1="30" x2="340" y2="210" />
+      <circle class="hand" cx="212" cy="118" r="10" />
+      <text x="55" y="238" class="art-label">C</text><text x="102" y="238" class="art-label">D</text><text x="148" y="238" class="art-label">E</text><text x="195" y="238" class="art-label">F</text><text x="242" y="238" class="art-label">G</text><text x="288" y="238" class="art-label">A</text><text x="335" y="238" class="art-label">B</text>
     </svg>`,
   },
   finger: {
@@ -100,6 +100,17 @@ window.ART = {
       <rect class="card" x="232" y="76" width="130" height="84" rx="8" />
       <rect class="card c2" x="244" y="92" width="130" height="84" rx="8" />
       <text x="268" y="142" class="art-big">Q?</text>
+    </svg>`,
+  },
+  dish: {
+    label: 'Two parabolic dishes (Listening Vessels)',
+    svg: `<svg class="art art-dish" viewBox="0 0 400 260" aria-hidden="true">
+      <path class="dish" d="M70 50 Q130 130 70 210" />
+      <path class="dish" d="M330 50 Q270 130 330 210" />
+      <line x1="70" y1="210" x2="70" y2="236" /><line x1="330" y1="210" x2="330" y2="236" />
+      <circle class="focal" cx="104" cy="130" r="7" /><circle class="focal" cx="296" cy="130" r="7" />
+      <path class="wave" d="M116 130 L284 130" />
+      <text x="138" y="112" class="art-label">a whisper across the room</text>
     </svg>`,
   },
   board: {
