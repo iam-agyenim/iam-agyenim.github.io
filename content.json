@@ -37,6 +37,10 @@
   },
   "categories": [
     {
+      "id": "cs",
+      "label": "CS & Engineering"
+    },
+    {
       "id": "physical",
       "label": "Physical & installation"
     },
@@ -596,6 +600,721 @@
       }
     },
     {
+      "id": "graphloc",
+      "title": "Graphloc",
+      "featured": false,
+      "meta": "2026 · Research · AI for code",
+      "categories": [
+        "cs",
+        "ai"
+      ],
+      "pitch": "Does a map of how code connects help an AI find the file a bug fix needs? I tested it on 300 real GitHub issues.",
+      "howTitle": "What I found",
+      "how": [
+        "I built a graph of each repository from its syntax tree (imports, calls, tests) and used personalized PageRank to re-rank text-search results. On 90 held-out issues the graph gave no significant gain. Matching file names, functions and stack-trace lines written in the issue did: Acc@5 rose from 63% to 76% (p = 0.003)."
+      ],
+      "tools": [
+        "Python",
+        "NetworkX",
+        "AST",
+        "BM25",
+        "PageRank",
+        "pandas",
+        "pytest"
+      ],
+      "links": [
+        {
+          "label": "Code and results",
+          "url": "https://github.com/iam-agyenim/graphloc"
+        }
+      ],
+      "media": {
+        "art": "pipeline",
+        "image": "assets/media/cs-graphloc-graph.png",
+        "video": "",
+        "embed": "",
+        "alt": "Graph of the files linked to the file a real Flask bug fix changed"
+      },
+      "piece": {
+        "type": "",
+        "square": "",
+        "why": "",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1796860800000,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "xBM1pBmZci",
+            "type": "header",
+            "data": {
+              "text": "1. The question",
+              "level": 2
+            }
+          },
+          {
+            "id": "NqsxKgosaI",
+            "type": "paragraph",
+            "data": {
+              "text": "When an AI coding agent gets a bug report, its first job is to find which file to change. If it picks the wrong one, everything after that is wasted. Most tools rank files by how much their text looks like the bug report. That can miss files that are <b>connected</b> to the bug instead: the helper a function calls, the module it imports, the test that covers it."
+            }
+          },
+          {
+            "id": "2f1u0hOyhG",
+            "type": "paragraph",
+            "data": {
+              "text": "So I asked: does adding those connections, as a graph over the repository, help find the right file?"
+            }
+          },
+          {
+            "id": "v7vYUSpTnt",
+            "type": "header",
+            "data": {
+              "text": "2. Method",
+              "level": 2
+            }
+          },
+          {
+            "id": "seV4C8NyzC",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Data: SWE-bench Lite, 300 real issues from 12 open-source Python projects.",
+                "Every issue is checked against the code exactly as it was before the fix, read straight from git, so no later code can leak in.",
+                "Python's <code>ast</code> module extracts imports, definitions and calls. Each file becomes a node, with weighted edges for imports, calls, tests and shared folders.",
+                "Baselines: BM25 with a code-aware tokenizer, and a mention matcher for paths, symbols and stack traces in the issue.",
+                "Graph methods: text results seed a personalized PageRank walk, and the two scores are blended.",
+                "Honest evaluation: issues are sorted by date. All tuning uses the oldest 70%, and results are reported on the newest 30% only, with bootstrap confidence intervals and paired significance tests."
+              ]
+            }
+          },
+          {
+            "id": "ND3VNII1Ip",
+            "type": "header",
+            "data": {
+              "text": "3. Results",
+              "level": 2
+            }
+          },
+          {
+            "id": "t5_tIx9DH_",
+            "type": "image",
+            "data": {
+              "file": {
+                "url": "assets/media/cs-graphloc-results.png"
+              },
+              "caption": "Held-out results (n = 90) with 95% confidence intervals.",
+              "withBorder": false,
+              "stretched": false,
+              "withBackground": false
+            }
+          },
+          {
+            "id": "NLWD_uiL3E",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "content": [
+                [
+                  "Method",
+                  "Acc@1",
+                  "Acc@5",
+                  "MRR"
+                ],
+                [
+                  "BM25",
+                  "0.422",
+                  "0.633",
+                  "0.529"
+                ],
+                [
+                  "BM25 + graph",
+                  "0.411",
+                  "0.656",
+                  "0.524"
+                ],
+                [
+                  "BM25 + mentions",
+                  "<b>0.489</b>",
+                  "<b>0.756</b>",
+                  "<b>0.612</b>"
+                ],
+                [
+                  "BM25 + mentions + graph",
+                  "0.478",
+                  "0.756",
+                  "0.607"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "lhXztLbAn7",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>The graph did not help.</b> A small gain on the tuning data disappeared on the held-out issues. When tuning was free to choose, it gave the graph only 5% of the weight.",
+                "<b>Names in the issue text were the strongest signal.</b> Adding them raised Acc@5 by 12 points (95% CI +4 to +20; 12 wins, 1 loss, sign test p = 0.003).",
+                "<b>Why the graph can hurt:</b> in one sympy issue the bug showed up in the vector module, but the fix was in the pretty printer. The graph walk spread out from the symptom and pushed the real file further down.",
+                "A random split made BM25 look better (Acc@5 0.70 vs 0.63), which is why I report the time split."
+              ]
+            }
+          },
+          {
+            "id": "y6qmPkUoHQ",
+            "type": "header",
+            "data": {
+              "text": "4. Limitations and next steps",
+              "level": 2
+            }
+          },
+          {
+            "id": "IjRiG6HDAD",
+            "type": "paragraph",
+            "data": {
+              "text": "300 issues, all single-file fixes, mostly from django and sympy. Static call resolution misses dynamic code, and 90 test issues leave wide error bars, so a small graph effect could still exist. Next I am testing whether the graph is better at finding the tests a fix affects (RQ2), followed by a tagged error analysis (RQ3). Every number here is produced by a script in the repo, with 28 unit tests."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "aircraft-belt-defects",
+      "title": "Aircraft Belt Defect Prediction",
+      "featured": false,
+      "meta": "2026 · Machine learning · AI agents",
+      "categories": [
+        "cs",
+        "ai"
+      ],
+      "pitch": "Predicting which aircraft maintenance checks will find a bad belt, then turning that into a plan a human approves.",
+      "howTitle": "How I made it",
+      "how": [
+        "From 10,000 maintenance records on a fleet of Boeing 787s, a blend of LightGBM, CatBoost and logistic regression reaches F1 0.75 in cross-validation and 0.70 when trained on the past and tested on the future. Checking the top 5% of screenings by risk catches about 89% of defects. AI agents then draft work orders, which are created only after a person signs off."
+      ],
+      "tools": [
+        "Python",
+        "LightGBM",
+        "CatBoost",
+        "scikit-learn",
+        "Streamlit",
+        "OpenAI API",
+        "pytest"
+      ],
+      "links": [
+        {
+          "label": "Live dashboard",
+          "url": "https://gal-belt-dashboard.streamlit.app"
+        },
+        {
+          "label": "Code and results",
+          "url": "https://github.com/iam-agyenim/aircraft-belt-defect-prediction"
+        }
+      ],
+      "media": {
+        "art": "pipeline",
+        "image": "assets/media/cs-belt-dashboard.jpg",
+        "video": "",
+        "embed": "",
+        "alt": "Fleet dashboard ranking aircraft by defect risk"
+      },
+      "piece": {
+        "type": "",
+        "square": "",
+        "why": "",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1796860800000,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "MP5IaXq52V",
+            "type": "header",
+            "data": {
+              "text": "1. The problem",
+              "level": 2
+            }
+          },
+          {
+            "id": "PAh3edU1x_",
+            "type": "paragraph",
+            "data": {
+              "text": "Aircraft engines use drive belts that are checked at regular screenings. Defects are rare, about 2.7% of screenings, but expensive. Built with my team for <b>AI for Smart Maintenance</b>, a challenge convened by the UAE Ministry of Industry and Advanced Technology, where we represented NYU Abu Dhabi."
+            }
+          },
+          {
+            "id": "HYndnIvPws",
+            "type": "paragraph",
+            "data": {
+              "text": "Because defects are so rare, a model that always says \"no defect\" is 97% accurate and useless. So F1 is the main score."
+            }
+          },
+          {
+            "id": "y_AEG26JJ6",
+            "type": "header",
+            "data": {
+              "text": "2. The model",
+              "level": 2
+            }
+          },
+          {
+            "id": "4M6N2shqVj",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Features: tension error, a calibration load (days × uses since the tool was last calibrated), temperature above ambient, operating load, and station, tool and supplier as categories.",
+                "Messy entries were cleaned (for example \"tool 5\" and \"TOOL-05\" become Tool-05), with flags for missing values.",
+                "Technician ID and month were left out because they made validation worse. The model was learning who and when instead of why.",
+                "Final model: an equal blend of LightGBM, CatBoost and logistic regression, averaged over three seeds."
+              ]
+            }
+          },
+          {
+            "id": "1j3HbiICfk",
+            "type": "image",
+            "data": {
+              "file": {
+                "url": "assets/media/cs-belt-models.png"
+              },
+              "caption": "Every model family on shuffled cross-validation and on a train-on-the-past, test-on-the-future split.",
+              "withBorder": false,
+              "stretched": false,
+              "withBackground": false
+            }
+          },
+          {
+            "id": "TDRO5gVp8x",
+            "type": "paragraph",
+            "data": {
+              "text": "Single tree models looked good on shuffled data but fell apart on the time split (CatBoost dropped from 0.729 to 0.537). The blend was the best on both."
+            }
+          },
+          {
+            "id": "C7vxa6L3IB",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "content": [
+                [
+                  "Validation",
+                  "F1",
+                  "Precision",
+                  "Recall"
+                ],
+                [
+                  "Shuffled, 5-fold × 3",
+                  "<b>0.751</b>",
+                  "0.745",
+                  "0.758"
+                ],
+                [
+                  "Oldest 8,000 → newest 2,000",
+                  "<b>0.702</b>",
+                  "0.687",
+                  "0.719"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "YwKmpzIxhi",
+            "type": "header",
+            "data": {
+              "text": "3. What the data says",
+              "level": 2
+            }
+          },
+          {
+            "id": "qH4COvovNp",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Overdue tool calibration is the main driver: 18.9% defect rate with an overdue tool, 1.6% with a fresh one.",
+                "Belts more than 6% off target tension are 11% of screenings but 68% of defects.",
+                "Heat doubles the risk: 4.2% above 35 °C, against 1.9% otherwise.",
+                "One supplier looked worse, but with a calibrated tool both are the same. The real cause was the tool."
+              ]
+            }
+          },
+          {
+            "id": "QcCEfWF_BN",
+            "type": "header",
+            "data": {
+              "text": "4. Agents with a human in charge",
+              "level": 2
+            }
+          },
+          {
+            "id": "9cOZiiEKV1",
+            "type": "image",
+            "data": {
+              "file": {
+                "url": "assets/media/cs-belt-workflow.jpg"
+              },
+              "caption": "The workflow page replays a real run: security agent, model, AI agents, then human approval.",
+              "withBorder": false,
+              "stretched": false,
+              "withBackground": false
+            }
+          },
+          {
+            "id": "HSXiTIS1uL",
+            "type": "paragraph",
+            "data": {
+              "text": "AI agents turn the predictions into a maintenance plan. I designed it so they can’t do damage:"
+            }
+          },
+          {
+            "id": "2iy7oSpcok",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "A security agent quarantines any data that looks like instructions (prompt injection) before a model sees it.",
+                "Every number an agent writes is checked against the model output and calculators.",
+                "Agents only have read-only tools. Work orders are created by code, and only after a person approves.",
+                "Cost caps on tool rounds, runs and tokens. A full run costs about $0.02."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai-news-intelligence",
+      "title": "AI News Intelligence",
+      "featured": false,
+      "meta": "2026 · Full-stack NLP · Evaluation",
+      "categories": [
+        "cs",
+        "ai",
+        "web"
+      ],
+      "pitch": "A news-analysis app, plus an honest test of whether its models still work on real, current news.",
+      "howTitle": "How I made it",
+      "how": [
+        "A FastAPI server cleans each article, finds people and places, scores sentiment, sorts it into a category, groups topics, summarises and makes it searchable, behind a React dashboard. The classifiers score 98–99% on the classic BBC dataset but 73–77% on live 2026 BBC headlines, and no off-the-shelf sentiment model beat a simple \"always neutral\" baseline on financial news."
+      ],
+      "tools": [
+        "Python",
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "spaCy",
+        "scikit-learn",
+        "PyTorch",
+        "NLTK"
+      ],
+      "links": [
+        {
+          "label": "Code and results",
+          "url": "https://github.com/iam-agyenim/ai-news-intelligence"
+        }
+      ],
+      "media": {
+        "art": "cards",
+        "image": "assets/media/cs-news-dashboard.jpg",
+        "video": "",
+        "embed": "",
+        "alt": "The News Intelligence dashboard"
+      },
+      "piece": {
+        "type": "",
+        "square": "",
+        "why": "",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1796860800000,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "aOVidHTYUv",
+            "type": "header",
+            "data": {
+              "text": "1. What it does",
+              "level": 2
+            }
+          },
+          {
+            "id": "AV8Ok9kjd1",
+            "type": "paragraph",
+            "data": {
+              "text": "You give it news articles (a CSV file, the BBC News dataset or live RSS feeds). It runs every article through a full NLP pipeline and shows the results in a dashboard you can filter, search and retrain from."
+            }
+          },
+          {
+            "id": "7iNoGBSbVY",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "content": [
+                [
+                  "Step",
+                  "How"
+                ],
+                [
+                  "Cleaning",
+                  "HTML and URL removal, stopwords, lemmatisation (NLTK)"
+                ],
+                [
+                  "Entities and parts of speech",
+                  "spaCy"
+                ],
+                [
+                  "Sentiment",
+                  "TextBlob, VADER and DistilBERT, plus a majority vote"
+                ],
+                [
+                  "Category",
+                  "TF-IDF with Logistic Regression, Naive Bayes or a linear SVM"
+                ],
+                [
+                  "Topics",
+                  "NMF or LDA"
+                ],
+                [
+                  "Summary",
+                  "TextRank, or DistilBART"
+                ],
+                [
+                  "Search",
+                  "Latent semantic analysis or sentence embeddings"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "71BI9darMR",
+            "type": "header",
+            "data": {
+              "text": "2. Do the models actually work?",
+              "level": 2
+            }
+          },
+          {
+            "id": "wCQnob7wB4",
+            "type": "paragraph",
+            "data": {
+              "text": "Building the app was the easy part. I wanted to know whether its numbers mean anything, so I tested each model."
+            }
+          },
+          {
+            "id": "dgMXobu98i",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>News categories.</b> On the 2,225-article BBC dataset, all three classifiers reach 98–99% on a held-out split. The dataset has 98 duplicate articles, so I re-ran everything without them. The scores barely moved, so the result is not leakage."
+            }
+          },
+          {
+            "id": "pjBouiRQpc",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>Sentiment.</b> On 2,264 financial news sentences that every human annotator agreed on, the three sentiment models agree with each other on only 26–46% of sentences, and none of them beats always answering \"neutral\" (61.4%). DistilBERT, trained on movie reviews, called \"Operating profit rose to EUR 13.1 mn\" negative."
+            }
+          },
+          {
+            "id": "kkFM5Y19kT",
+            "type": "image",
+            "data": {
+              "file": {
+                "url": "assets/media/cs-news-sentiment.png"
+              },
+              "caption": "Accuracy and macro F1 for each sentiment model against human labels.",
+              "withBorder": false,
+              "stretched": false,
+              "withBackground": false
+            }
+          },
+          {
+            "id": "pgMcWovtKE",
+            "type": "header",
+            "data": {
+              "text": "3. A drift test on live news",
+              "level": 2
+            }
+          },
+          {
+            "id": "nZlgz52aGG",
+            "type": "paragraph",
+            "data": {
+              "text": "I added live RSS ingestion, which made a new test possible: do classifiers trained on BBC articles from 2004–05 still work on BBC headlines from December 2026?"
+            }
+          },
+          {
+            "id": "hZNWkKr4U7",
+            "type": "image",
+            "data": {
+              "file": {
+                "url": "assets/media/cs-news-drift.png"
+              },
+              "caption": "Old articles, old articles cut to headline length, and live headlines.",
+              "withBorder": false,
+              "stretched": false,
+              "withBackground": false
+            }
+          },
+          {
+            "id": "lIockSJ5ID",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Full 2004–05 articles: 98.7–99.1%.",
+                "The same articles cut to about 26 words: 94–97%.",
+                "Live 2026 headlines: 73–77%.",
+                "So shorter text explains only a few points. Most of the drop comes from 20 years of new names, topics and vocabulary. Sport stays easy (63 of 67 correct); business is hardest."
+              ]
+            }
+          },
+          {
+            "id": "3A74Tfmd4L",
+            "type": "header",
+            "data": {
+              "text": "4. What I learned",
+              "level": 2
+            }
+          },
+          {
+            "id": "N3tFeUt7h6",
+            "type": "paragraph",
+            "data": {
+              "text": "A model that scores 99% on a benchmark can still be wrong a quarter of the time on today’s data, and general sentiment tools don’t transfer to finance. The next step is a model fine-tuned on in-domain text, such as FinBERT. Until then, the dashboard’s sentiment charts should be read as rough signals."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "wisp",
+      "title": "Wisp",
+      "featured": false,
+      "meta": "2026 · Founder · AI coding agent",
+      "categories": [
+        "cs",
+        "ai",
+        "web"
+      ],
+      "pitch": "A coding agent that lives in Slack, WhatsApp and iMessage. Ask for a change in a message, get a pull request back.",
+      "howTitle": "What I’m building",
+      "how": [
+        "I’m building Wisp, a startup in pre-launch. Anyone on a team, developer or not, describes a change in a chat message. Wisp reads the codebase, plans the change, writes it and opens a pull request, then reports back in the same thread. Nothing merges without a person approving it."
+      ],
+      "tools": [
+        "TypeScript",
+        "Node.js",
+        "LLM agents",
+        "GitHub API",
+        "Slack API",
+        "WhatsApp Business API"
+      ],
+      "links": [],
+      "media": {
+        "art": "pipeline",
+        "image": "",
+        "video": "",
+        "embed": "",
+        "alt": ""
+      },
+      "piece": {
+        "type": "",
+        "square": "",
+        "why": "",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1796860800000,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "mV6_GeBIBd",
+            "type": "header",
+            "data": {
+              "text": "1. The idea",
+              "level": 2
+            }
+          },
+          {
+            "id": "5GISdmzEtg",
+            "type": "paragraph",
+            "data": {
+              "text": "Teams talk about what to change in Slack threads and group chats, but the change itself happens in an IDE that only developers open. A product manager who spots a typo on a Friday night has to file a ticket and wait."
+            }
+          },
+          {
+            "id": "hKHChlbUTP",
+            "type": "paragraph",
+            "data": {
+              "text": "Wisp closes that gap: <b>the place where people already talk about a change becomes the place where it starts.</b>"
+            }
+          },
+          {
+            "id": "2VIIN07kvA",
+            "type": "header",
+            "data": {
+              "text": "2. How it works",
+              "level": 2
+            }
+          },
+          {
+            "id": "G20PPIMz2Y",
+            "type": "list",
+            "data": {
+              "style": "ordered",
+              "items": [
+                "Someone mentions Wisp in a message: \"change the homepage headline\", or \"the users endpoint fails when email is empty; fix it and add a test\".",
+                "Wisp works out what is being asked and pulls in the relevant parts of the codebase.",
+                "It plans the change, writes the code and checks it.",
+                "It opens a pull request with a clear description and replies in the thread with the link.",
+                "A person reviews and approves. Wisp never merges on its own."
+              ]
+            }
+          },
+          {
+            "id": "3BmYiP_D6c",
+            "type": "header",
+            "data": {
+              "text": "3. Design choices",
+              "level": 2
+            }
+          },
+          {
+            "id": "0k5ZcUYNom",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>One pipeline for every chat app.</b> Slack, WhatsApp and iMessage each format and thread messages differently. Wisp converts them to one format before the agent sees them, and back again for the reply.",
+                "<b>Mandatory human approval.</b> The agent proposes; people decide. This is the same principle as my aircraft maintenance project.",
+                "<b>Reviewable output.</b> A pull request is the unit of work, so every change goes through the review and tests a team already uses."
+              ]
+            }
+          },
+          {
+            "id": "G00Mr86DgK",
+            "type": "header",
+            "data": {
+              "text": "4. Status",
+              "level": 2
+            }
+          },
+          {
+            "id": "VVo0Vl0Zs7",
+            "type": "paragraph",
+            "data": {
+              "text": "Pre-launch. The code is private for now. My research on <b>Graphloc</b>, on how an agent finds the right file to change, comes directly from this work."
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "air-harp",
       "title": "Air Harp",
       "featured": false,
@@ -1140,19 +1859,22 @@
       "featured": false,
       "meta": "Creative Robotics & Technology · Computer vision",
       "categories": [
+        "cs",
         "ai",
         "physical"
       ],
       "pitch": "A robotic arm that follows your hand, with no controller.",
       "howTitle": "How I made it",
       "how": [
-        "A camera finds 21 points on a hand with MediaPipe and OpenCV. Gestures send a UFACTORY xArm to set positions, or the arm follows the wrist in real time."
+        "A camera finds 21 points on a hand with MediaPipe and OpenCV, and a 7-joint UFACTORY xArm follows. Built with a team of three, then rebuilt simulation-first: a safety layer with joint and speed limits and an e-stop, One Euro filtering to remove jitter, gesture recognition with hysteresis so it doesn’t flicker, clutch control, and 56 tests running in CI."
       ],
       "tools": [
         "Python",
         "OpenCV",
         "MediaPipe",
-        "xArm API"
+        "xArm API",
+        "xArm SDK",
+        "pytest"
       ],
       "links": [
         {
@@ -2629,6 +3351,7 @@
       "featured": false,
       "meta": "AI · Web",
       "categories": [
+        "cs",
         "ai",
         "web"
       ],
