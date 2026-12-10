@@ -288,7 +288,6 @@
     const { site, contact } = D;
     const about = D.about || {};
     const study = lines(D.experience).map(cells).find(([, role]) => /^b\.?a\.?|^b\.?s\.?|degree|bachelor/i.test(role || ''));
-    const exploring = lines(about.exploring);
     const initials = `${site.firstName[0] || ''}${(site.lastName || '')[0] || ''}`;
     body.innerHTML = `
       <div class="pad about">
@@ -307,7 +306,6 @@
           ${(site.disciplines || []).length ? `<div><dt>I work in</dt><dd>${site.disciplines.map(esc).join(' · ')}</dd></div>` : ''}
           <div><dt>Open to</dt><dd>${esc(contact.text || '')}</dd></div>
         </dl>
-        ${exploring.length ? `<h4 class="kicker">${esc(about.exploringTitle || 'Now exploring')}</h4><ul class="arrows">${exploring.map((q) => `<li>${esc(q)}</li>`).join('')}</ul>` : ''}
         <div class="row-btns">
           <button class="btn" type="button" data-open="projects">Projects</button>
           <button class="btn ghost" type="button" data-open="experience">Experience</button>
