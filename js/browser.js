@@ -66,7 +66,7 @@ window.ProjectBrowser = (() => {
       grid.innerHTML = list().map((p) => `
         <li>
           <button type="button" class="pw-card" data-pw-show="${esc(p.id)}" aria-current="${current && current.id === p.id}">
-            <span class="pw-thumb">${picture(p)}${inProgress(p) ? '<em class="pw-flag">In progress</em>' : ''}</span>
+            <span class="pw-thumb">${picture(p)}${inProgress(p) ? '<em class="pw-flag">In progress</em>' : p.featured ? '<em class="pw-flag">Featured</em>' : ''}</span>
             <span class="pw-label mono">${esc(p.label || '')}</span>
             <b class="pw-title">${esc(p.title)}</b>
             <span class="pw-pitch">${rich(p.pitch || '')}</span>

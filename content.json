@@ -1935,7 +1935,7 @@
     {
       "id": "disco-house",
       "title": "Disco House",
-      "featured": false,
+      "featured": true,
       "meta": "2026 · Desert Media Art · Installation",
       "categories": [
         "physical"
