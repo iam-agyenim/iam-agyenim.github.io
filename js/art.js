@@ -113,6 +113,18 @@ window.ART = {
       <text x="138" y="112" class="art-label">a whisper across the room</text>
     </svg>`,
   },
+  mirage: {
+    label: 'Footsteps to an oasis (Mirage of the Self)',
+    svg: `<svg class="art art-mirage" viewBox="0 0 400 260" aria-hidden="true">
+      <ellipse cx="62" cy="196" rx="13" ry="8" /><ellipse cx="112" cy="172" rx="13" ry="8" />
+      <ellipse cx="162" cy="196" rx="13" ry="8" /><ellipse cx="212" cy="172" rx="13" ry="8" />
+      <ellipse class="art-ball" cx="262" cy="196" rx="13" ry="8" />
+      <ellipse cx="335" cy="150" rx="42" ry="16" />
+      <path class="wave" d="M305 150 Q320 142 335 150 T365 150" />
+      <path d="M335 134 L335 86 M335 92 Q312 84 300 98 M335 92 Q358 84 370 98" />
+      <text x="40" y="238" class="art-label">each step goes dark → the oasis</text>
+    </svg>`,
+  },
   board: {
     label: 'Chess squares (generic)',
     svg: `<svg class="art generic" viewBox="0 0 400 260" aria-hidden="true">

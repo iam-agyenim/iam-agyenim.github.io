@@ -794,6 +794,7 @@
         <h1>${esc(site.firstName)} ${esc(site.lastName)}</h1>
         <p class="s-intro">${rich(rv.intro || site.intro || '')}</p>
         ${study ? `<p class="s-study"><span class="mono">Studying</span> ${esc(study)}</p>` : ''}
+        ${rv.interests ? `<p class="s-study"><span class="mono">Interested in</span> ${esc(rv.interests)}</p>` : ''}
         ${(rv.areas || []).length ? `<ul class="s-areas" aria-label="Areas I work in">${rv.areas.map((a) => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
         <div class="s-actions">
           <button type="button" class="btn" data-scroll-to="s-work">See my projects ↓</button>

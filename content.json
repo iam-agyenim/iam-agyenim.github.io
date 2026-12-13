@@ -82,9 +82,1860 @@
   },
   "projects": [
     {
+      "id": "listening-vessels",
+      "title": "Listening Vessels",
+      "featured": false,
+      "meta": "Capstone · in progress · with a groupmate",
+      "categories": [
+        "physical"
+      ],
+      "pitch": "Two parabolic dishes facing each other across a room, so two strangers sitting far apart can hear one another.",
+      "howTitle": "How I’m making it",
+      "how": [
+        "I built our first dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil, and tested it by playing music at its focal point."
+      ],
+      "tools": [
+        "Cardboard",
+        "Aluminium foil",
+        "CNC (next)",
+        "Fibreglass (next)"
+      ],
+      "links": [],
+      "media": {
+        "art": "dish",
+        "image": "",
+        "video": "",
+        "embed": "",
+        "alt": ""
+      },
+      "piece": null,
+      "doc": {
+        "time": 1795651200000,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "mywXQ0rn4P",
+            "type": "paragraph",
+            "data": {
+              "text": "Richmond Agyenim-Boateng, with a groupmate · Capstone · <b>in progress</b>"
+            }
+          },
+          {
+            "id": "lyApVduHHi",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Your groupmate’s name, if they are happy to be named."
+            }
+          },
+          {
+            "id": "sRF3hHge6N",
+            "type": "header",
+            "data": {
+              "text": "About the project",
+              "level": 2
+            }
+          },
+          {
+            "id": "RGZG3LntO0",
+            "type": "paragraph",
+            "data": {
+              "text": "The project is inspired by the Listening Vessels at the Exploratorium in San Francisco. A whisper aimed into one dish bounces off its curve, travels across the room and is gathered by the other dish, right at the listener’s ear."
+            }
+          },
+          {
+            "id": "Kc1v2XYF1q",
+            "type": "paragraph",
+            "data": {
+              "text": "But the idea goes beyond hearing. My groupmate and I are interested in how listening to a stranger’s experiences might help a person reflect on their own."
+            }
+          },
+          {
+            "id": "dhW1OtKlNh",
+            "type": "header",
+            "data": {
+              "text": "How it works",
+              "level": 2
+            }
+          },
+          {
+            "id": "cvww2bgh7j",
+            "type": "paragraph",
+            "data": {
+              "text": "Two parabolic dishes face each other across an open space. A person sits at each one. When one person speaks into their dish, the curve sends the sound across the room, and the other dish gathers it right at the listener’s ear. So two strangers sitting far apart can hear each other clearly."
+            }
+          },
+          {
+            "id": "yDcQdekf3J",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Photos of the cardboard dish prototype and the midterm setup. A simple diagram of the two dishes and the sound path would help a lot here."
+            }
+          },
+          {
+            "id": "drXHygBsjG",
+            "type": "header",
+            "data": {
+              "text": "My contribution",
+              "level": 2
+            }
+          },
+          {
+            "id": "tQGjpi9lzY",
+            "type": "paragraph",
+            "data": {
+              "text": "I co-developed the concept with my groupmate. I designed and built our first prototype dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil. When I played music near its focal point, I could hear the shape directing the sound."
+            }
+          },
+          {
+            "id": "T61HTiWDdh",
+            "type": "header",
+            "data": {
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "Of5DTvulDv",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Prototype:</b> cardboard ribs and petal-shaped sections lined with aluminium foil",
+                "<b>Next:</b> a full-size rib cut on the CNC machine, and fibreglass for one segment",
+                "<b>Exploring:</b> a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down"
+              ]
+            }
+          },
+          {
+            "id": "7IXY4Q8yfN",
+            "type": "header",
+            "data": {
+              "text": "Challenges and what I learned",
+              "level": 2
+            }
+          },
+          {
+            "id": "znun4ez4MT",
+            "type": "paragraph",
+            "data": {
+              "text": "Carrying sound turned out to be the easy part. People felt uncomfortable facing each other, and our guiding questions made the conversations feel like interviews. The real problem is making people comfortable enough to listen."
+            }
+          },
+          {
+            "id": "5aPNFlZoqX",
+            "type": "paragraph",
+            "data": {
+              "text": "On Professor Shiloh’s advice, I wrote to a psychology professor to learn more about how strangers open up to each other."
+            }
+          },
+          {
+            "id": "Cwipd8RDAI",
+            "type": "header",
+            "data": {
+              "text": "Updates",
+              "level": 2
+            }
+          },
+          {
+            "id": "lV550HvzX0",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Midterm:</b> built and tested the first cardboard dish, and got our first critique.",
+                "<b>Now:</b> preparing the CNC rib and fibreglass test, and learning how strangers open up to each other."
+              ]
+            }
+          },
+          {
+            "id": "xLWA48KQ0H",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Add a dated line here each time something changes (newest at the top)."
+            }
+          },
+          {
+            "id": "iDiHBh2vAu",
+            "type": "header",
+            "data": {
+              "text": "Next steps",
+              "level": 2
+            }
+          },
+          {
+            "id": "0PzmDYBFxU",
+            "type": "paragraph",
+            "data": {
+              "text": "We will cut a full-size rib on the CNC machine and try fibreglass on one segment. We are also exploring a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down."
+            }
+          },
+          {
+            "id": "YIUujsVpOl",
+            "type": "paragraph",
+            "data": {
+              "text": "We have not tested the full installation with people yet. That is the next big step."
+            }
+          }
+        ]
+      },
+      "label": "Interactive installation"
+    },
+    {
+      "id": "mirage-of-the-self",
+      "title": "Mirage of the Self",
+      "featured": false,
+      "meta": "Interactive desert installation · Team project",
+      "label": "Interactive installation",
+      "categories": [
+        "physical",
+        "art"
+      ],
+      "pitch": "A path of footsteps that go dark as you walk toward a glowing oasis, ending at a pool where you meet your own reflection.",
+      "howTitle": "How it works",
+      "how": [
+        "Visitors walk along a path of 3D-printed footsteps. Each step goes dark under their foot, and the oasis ahead dims as they get closer, like a mirage. At the end, a lit pool shows them their own reflection while a voice speaks reflective prompts."
+      ],
+      "tools": [
+        "Feather RP2040 Prop-Maker",
+        "CircuitPython",
+        "Piezo sensors",
+        "HC-SR04 ultrasonic",
+        "NeoPixel strips",
+        "3D printing"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/iam-agyenim/Mirage-of-the-Self-"
+        }
+      ],
+      "media": {
+        "art": "mirage",
+        "image": "",
+        "video": "",
+        "embed": "",
+        "alt": ""
+      },
+      "piece": {
+        "type": "",
+        "square": "",
+        "why": "",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1797148800000,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "RiiCfCEJqk",
+            "type": "paragraph",
+            "data": {
+              "text": "Richmond Agyenim-Boateng, with a team · Interactive desert installation"
+            }
+          },
+          {
+            "id": "Pr1ass7WzF",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Your teammates’ names, the course, and when and where it was shown."
+            }
+          },
+          {
+            "id": "y6wqcGLFYA",
+            "type": "header",
+            "data": {
+              "text": "About the project",
+              "level": 2
+            }
+          },
+          {
+            "id": "KOGbDyvGmo",
+            "type": "paragraph",
+            "data": {
+              "text": "In the desert, a mirage is water that seems to be there but disappears when you get close. We used that idea, together with the myth of Narcissus, who fell in love with his own reflection in a pool."
+            }
+          },
+          {
+            "id": "Tnx1G1WPpi",
+            "type": "paragraph",
+            "data": {
+              "text": "We wanted visitors to walk toward something they want, watch it fade as they get closer, and find themselves at the end instead."
+            }
+          },
+          {
+            "id": "rm7ffUx9I8",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: A sentence or two in your own words on why you wanted to make this."
+            }
+          },
+          {
+            "id": "gqmA0WQTZj",
+            "type": "header",
+            "data": {
+              "text": "How it works",
+              "level": 2
+            }
+          },
+          {
+            "id": "wiVcQRVN1O",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "content": [
+                [
+                  "Where you are",
+                  "What happens"
+                ],
+                [
+                  "Walking the path",
+                  "Each 3D-printed footstep glows with a moving rainbow. When you step on it, that light goes dark, and it comes back a few seconds later."
+                ],
+                [
+                  "Getting close to the oasis",
+                  "An ultrasonic sensor notices a person within about 1 m. The sound plays once, and the yellow-green oasis light turns off, leaving only the blue “water” flowing."
+                ],
+                [
+                  "At the pool",
+                  "A lit pool shows you your own reflection, with spoken prompts that ask you to reflect."
+                ],
+                [
+                  "After the sound ends",
+                  "All the lights and the speaker rest for 45 seconds, then wait for the next visitor."
+                ]
+              ]
+            }
+          },
+          {
+            "id": "PGO8Lt5Vs8",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Photos or a video of the path, the footsteps and the oasis. A simple top-down sketch of the layout would also help."
+            }
+          },
+          {
+            "id": "WKNvZzxTKT",
+            "type": "header",
+            "data": {
+              "text": "My contribution",
+              "level": 2
+            }
+          },
+          {
+            "id": "a80UdmHqH5",
+            "type": "paragraph",
+            "data": {
+              "text": "This was a team project. The code for the two boards, the footsteps and the oasis, is in my GitHub repository."
+            }
+          },
+          {
+            "id": "25sXv7xSYR",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Say exactly what you did (for example the electronics and code) and what your teammates did."
+            }
+          },
+          {
+            "id": "0NGTxFQhXe",
+            "type": "header",
+            "data": {
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "SXxkqJimTp",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Footsteps:</b> an Adafruit Feather RP2040 Prop-Maker reads five piezo sensors, one under each step, and drives a NeoPixel strip for each step",
+                "<b>Oasis:</b> a second Feather RP2040 Prop-Maker with a Prop-Maker FeatherWing, two ultrasonic sensors, two long NeoPixel strips and a speaker playing an MP3",
+                "<b>Code:</b> CircuitPython",
+                "<b>Fabrication:</b> 3D-printed footsteps"
+              ]
+            }
+          },
+          {
+            "id": "1ZJO4nasKW",
+            "type": "header",
+            "data": {
+              "text": "Challenges and what I learned",
+              "level": 2
+            }
+          },
+          {
+            "id": "v60diZmmTm",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>Telling a footstep from noise.</b> A piezo sensor picks up more than feet. When the LED strips change brightness, the power spike can look like a step. The code measures each sensor’s resting level when it starts, follows slow drift, and ignores the sensors for a moment whenever a light changes."
+            }
+          },
+          {
+            "id": "hvz2PTCNC7",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>Sound and sensors getting in each other’s way.</b> On the oasis board, the audio and the ultrasonic sensors could clash. The code times the sensor echoes directly on normal pins, and only turns the audio on while the sound is playing."
+            }
+          },
+          {
+            "id": "QIgoacx1JX",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Check these two challenges match what really happened, and add what you learned from showing it to visitors."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "robotic-arm",
+      "title": "Hand-Controlled Robotic Arm",
+      "featured": false,
+      "meta": "Creative Robotics & Technology · Computer vision",
+      "categories": [
+        "cs",
+        "ai",
+        "physical"
+      ],
+      "pitch": "A robotic arm that follows your hand, with no controller.",
+      "howTitle": "How I made it",
+      "how": [
+        "A camera finds 21 points on a hand with MediaPipe and OpenCV, and a 7-joint UFACTORY xArm follows. Built with a team of three, then rebuilt simulation-first: a safety layer with joint and speed limits and an e-stop, One Euro filtering to remove jitter, gesture recognition with hysteresis so it doesn’t flicker, clutch control, and 56 tests running in CI."
+      ],
+      "tools": [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "xArm API",
+        "xArm SDK",
+        "pytest"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/iam-agyenim/Hand-Gesture---Controlled-Robotic-Arm"
+        }
+      ],
+      "media": {
+        "art": "hand",
+        "image": "",
+        "video": "",
+        "embed": "",
+        "alt": ""
+      },
+      "piece": {
+        "type": "Q",
+        "square": "e5",
+        "why": "It goes anywhere your hand goes.",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1793621942804,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "V1pomO2ZQy",
+            "type": "paragraph",
+            "data": {
+              "text": "Richmond Agyenim-Boateng, with Pavly Hamin and Dhyey · Creative Robotics &amp; Technology ·&nbsp;"
+            }
+          },
+          {
+            "id": "mX7abK7yOS",
+            "type": "embed",
+            "data": {
+              "url": "https://youtube.com/shorts/ZnMwG0VvUew?feature=share",
+              "caption": ""
+            }
+          },
+          {
+            "id": "nOAmz2rgpt",
+            "type": "header",
+            "data": {
+              "text": "About the project",
+              "level": 2
+            }
+          },
+          {
+            "id": "fSM8G40RXY",
+            "type": "paragraph",
+            "data": {
+              "text": "This project lets you control an industrial robotic arm with your bare hand. A webcam watches your hand, and the arm moves with it. There is no joystick, no controller and nothing to wear."
+            }
+          },
+          {
+            "id": "FehkotQzfc",
+            "type": "paragraph",
+            "data": {
+              "text": "Industrial robots are usually programmed with code or steered with a pendant full of buttons. That puts a layer of technology between the person and the machine."
+            }
+          },
+          {
+            "id": "MJyITsMrjd",
+            "type": "paragraph",
+            "data": {
+              "text": "I wanted the arm to read the body directly. The hand is something everyone already knows how to use, so steering a robot with it feels natural from the first second. The question became how much a camera can understand from a hand alone, whether it is open or closed, where the wrist is and how far it has turned."
+            }
+          },
+          {
+            "id": "edrKYJfglP",
+            "type": "header",
+            "data": {
+              "text": "How it works",
+              "level": 2
+            }
+          },
+          {
+            "id": "leyCd5jh75",
+            "type": "paragraph",
+            "data": {
+              "text": "Open your hand and the arm follows your wrist around the room. Close your hand into a fist and the arm swings to a set position, left or right depending on which hand you closed."
+            }
+          },
+          {
+            "id": "AGvsZtadMZ",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "What I do",
+                  "What the arm does"
+                ],
+                [
+                  "Show an open hand and move it",
+                  "The arm follows the wrist in real time"
+                ],
+                [
+                  "Close my left hand",
+                  "The arm turns to −180°"
+                ],
+                [
+                  "Close my right hand",
+                  "The arm turns to +180°"
+                ],
+                [
+                  "Rotate my open hand",
+                  "The arm’s wrist joint rotates to match"
+                ],
+                [
+                  "Press Q",
+                  "Stops tracking and disconnects the arm"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "84W6nnNoSr",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>An open hand steers, and a closed hand gives a command.</b>"
+            }
+          },
+          {
+            "id": "MUU6LVlQtz",
+            "type": "image",
+            "data": {
+              "caption": "The 21 points MediaPipe finds on a hand, and the ones my code uses",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/robotic-arm-hand-points.png"
+              }
+            }
+          },
+          {
+            "id": "eQotuVTbhO",
+            "type": "header",
+            "data": {
+              "text": "How the hand becomes movement",
+              "level": 3
+            }
+          },
+          {
+            "id": "mvl1OBxnNh",
+            "type": "list",
+            "data": {
+              "style": "ordered",
+              "meta": {
+                "counterType": "numeric"
+              },
+              "items": [
+                {
+                  "content": "<b>Find the wrist.</b> The wrist point’s position in the camera image is scaled to a 1024 × 720 workspace.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Turn position into angles.</b> The distance from the centre of the image becomes joint angles for the arm.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Check open or closed.</b> If at least three fingertips are below their middle joints, the hand counts as closed.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Measure rotation.</b> The angle of the line between the index and pinky knuckles gives how far the hand has turned.",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "2ttSTHMW0w",
+            "type": "header",
+            "data": {
+              "text": "My contribution",
+              "level": 2
+            }
+          },
+          {
+            "id": "i1NAJvNlo6",
+            "type": "paragraph",
+            "data": {
+              "text": "This was a team project with Pavly Hamin and Dhyey. My part was the mapping, the code that turns where your hand is in the camera image into angles the robotic arm can move to."
+            }
+          },
+          {
+            "id": "4gvnTFFbLE",
+            "type": "paragraph",
+            "data": {
+              "text": "After the course, I rebuilt the project in my own repository so it is safer to run on a real arm. That version is described below."
+            }
+          },
+          {
+            "id": "3jW3pcDoZZ",
+            "type": "header",
+            "data": {
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "3SXK486rG2",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Language:</b> Python",
+                "<b>Hand tracking:</b> OpenCV reads the webcam, and MediaPipe Hands finds 21 points on each hand in every frame",
+                "<b>Robot:</b> a UFACTORY xArm with 7 joints, controlled over the network with the xArm Python SDK",
+                "<b>Testing:</b> pytest, with 56 tests that run on every push with GitHub Actions"
+              ]
+            }
+          },
+          {
+            "id": "QuvI3oq2J3",
+            "type": "header",
+            "data": {
+              "text": "Challenges and what I learned",
+              "level": 2
+            }
+          },
+          {
+            "id": "ZhLFaNcuA0",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>Turning pixels into joint angles.</b> The camera only knows where the wrist is in pixels, and the arm only understands joint angles. This is the code I wrote to connect the two:"
+            }
+          },
+          {
+            "id": "aR1TKIpc2U",
+            "type": "code",
+            "data": {
+              "language": "python",
+              "filename": "gesture.py",
+              "code": "def map_coordinates_to_angles(x, y, width, height):\n    x_normalized = (x - width / 2) / (width / 2) * 100\n    y_normalized = (y - height / 2) / (height / 2) * 100\n    min_angle_deg_x, max_angle_deg_x = -360, 360\n    min_angle_deg_y, max_angle_deg_y = -100, 100\n    x_angle = np.interp(x_normalized, [-1, 1], [min_angle_deg_x, max_angle_deg_x]) * DEGREES_TO_RADIANS\n    y_angle = np.interp(y_normalized, [-1, 1], [min_angle_deg_y, max_angle_deg_y]) * DEGREES_TO_RADIANS\n    return x_angle, y_angle"
+            }
+          },
+          {
+            "id": "T1agM2yKPR",
+            "type": "paragraph",
+            "data": {
+              "text": "This is the mapping I built. The camera only knows where the wrist is in pixels, and the arm only understands joint angles. The function measures how far the wrist is from the centre of the image, scales that distance, and converts it into radians for the arm’s joints. Without it, the arm would have no way to follow a hand."
+            }
+          },
+          {
+            "id": "vqDxF7OKO1",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>Making it safe and steady.</b> In the first version, small shakes of the hand made the arm jitter, and a real industrial arm can hurt someone if it moves suddenly. In my rebuild I changed a few things:"
+            }
+          },
+          {
+            "id": "sGeVVLViN9",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "It runs on a simulated arm by default. The real arm only moves with a special flag and a typed confirmation.",
+                "Every command passes through joint limits, speed and acceleration caps and a rate limit, with stop and emergency-stop buttons.",
+                "A One Euro filter smooths the hand points, and the gesture check uses hysteresis, so the arm stops flickering between open and closed.",
+                "<b>Clutch control:</b> an open palm engages, and a fist releases. The arm follows how your hand moves from that point, so it never jumps to where your hand is. Two hands in view means stop."
+              ]
+            }
+          },
+          {
+            "id": "rYcaBXo4ZA",
+            "type": "paragraph",
+            "data": {
+              "text": "The biggest lesson for me: with a robot, the interaction is not only about what feels natural. It also has to be safe when the tracking makes a mistake."
+            }
+          },
+          {
+            "id": "dhmO9HtwMd",
+            "type": "header",
+            "data": {
+              "text": "Next steps",
+              "level": 2
+            }
+          },
+          {
+            "id": "SaDIJKnzsr",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Add the gripper,</b> so pinching your fingers opens and closes the arm’s hand.",
+                "<b>Use depth,</b> so moving your hand toward the camera moves the arm forward."
+              ]
+            }
+          }
+        ]
+      },
+      "label": "Robotics"
+    },
+    {
+      "id": "campus-explorer",
+      "title": "Campus Explorer",
+      "featured": false,
+      "meta": "VR & immersive",
+      "categories": [
+        "vr"
+      ],
+      "pitch": "A way to stand inside NYU Abu Dhabi before you arrive.",
+      "howTitle": "How I made it",
+      "how": [
+        "I mapped 360° photographs of campus locations into a Unity scene for Meta Quest, with hand-controller teleportation between locations. I added AI-generated narration, audio descriptions and text options so more people can use it."
+      ],
+      "tools": [
+        "Unity",
+        "C#",
+        "Meta Quest",
+        "360° photography"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/iam-agyenim/Virtual_Campus_Tour"
+        }
+      ],
+      "media": {
+        "art": "sphere",
+        "image": "",
+        "video": "",
+        "embed": "",
+        "alt": ""
+      },
+      "piece": {
+        "type": "B",
+        "square": "c7",
+        "why": "It moves on diagonals, the way you teleport between 360° scenes.",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1793618297013,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "34HUcaIpE4",
+            "type": "header",
+            "data": {
+              "text": "About the project",
+              "level": 2
+            }
+          },
+          {
+            "id": "LvtwIuBH7v",
+            "type": "paragraph",
+            "data": {
+              "text": "Campus Explorer is a virtual reality tour of the NYU Abu Dhabi campus for the Meta Quest headset. You put on the headset and find yourself standing inside real 360° photographs of the campus. From there you can look around in every direction, move from place to place with the hand controller, and listen to a voice that tells you about each location."
+            }
+          },
+          {
+            "id": "kLoSWxMYCv",
+            "type": "paragraph",
+            "data": {
+              "text": "Choosing a university often means choosing a place you have never seen. Many prospective students and their families can't visit a campus before they apply, because it is too far away or too expensive to travel there. They make one of the biggest decisions of their lives from photos and brochures."
+            }
+          },
+          {
+            "id": "ymBbHSO6kV",
+            "type": "paragraph",
+            "data": {
+              "text": "I also wanted the tour to work for as many people as possible. That is why every key location has a spoken description and text, so someone who can't see the scene well or can't hear the narration can still follow the tour."
+            }
+          },
+          {
+            "id": "iDOeE1hn87",
+            "type": "header",
+            "data": {
+              "text": "How it works",
+              "level": 2
+            }
+          },
+          {
+            "id": "NnngqdnEdv",
+            "type": "embed",
+            "data": {
+              "url": "https://youtu.be/f_FQeykDIjQ",
+              "caption": ""
+            }
+          },
+          {
+            "id": "nuSJ-1aXGF",
+            "type": "paragraph",
+            "data": {
+              "text": "Starting the tourThe app opens on a main menu with three choices."
+            }
+          },
+          {
+            "id": "RTXB6za5A4",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "content": [
+                [
+                  "Button",
+                  "What it does"
+                ],
+                [
+                  "Start Tour",
+                  "Begins the campus tour"
+                ],
+                [
+                  "Instructions",
+                  "Explains how to move and use the features"
+                ],
+                [
+                  "Exit",
+                  "Closes the app"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "ilgO5KuBmS",
+            "type": "paragraph",
+            "data": {
+              "text": "Every scene shows arrows for forward, backward, left and right. Pointing the right-hand controller at an arrow and clicking it teleports you to the next location in that direction, so you choose your own path through campus the way you would on a real walk."
+            }
+          },
+          {
+            "id": "tpyT-SIF3K",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "content": [
+                [
+                  "What I do",
+                  "What happens"
+                ],
+                [
+                  "Click the&nbsp;audio button&nbsp;at a key location",
+                  "An AI-generated voice describes that place"
+                ],
+                [
+                  "Read the&nbsp;text box",
+                  "The same information appears as text"
+                ],
+                [
+                  "Click&nbsp;Main Menu&nbsp;(bottom-right of every scene)",
+                  "Returns to the main menu"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "KaroMhNdC2",
+            "type": "paragraph",
+            "data": {
+              "text": "The arrows decide where you go, and the audio and text tell you where you are."
+            }
+          },
+          {
+            "id": "KmO4Vfq95N",
+            "type": "header",
+            "data": {
+              "text": "My contribution",
+              "level": 2
+            }
+          },
+          {
+            "id": "IspKzLwm2L",
+            "type": "paragraph",
+            "data": {
+              "text": "I photographed every location in the tour myself. I took 360° pictures of each place on campus, then registered them so each panorama lined up correctly as a full sphere. I brought each photo into Unity as its own scene and set the scenes up for the headset."
+            }
+          },
+          {
+            "id": "HkoV06mM7w",
+            "type": "paragraph",
+            "data": {
+              "text": "I also wrote the code that connects the scenes. I created an array that holds every scene in the tour, so each arrow knows which scene to load next. This allowed visitors move from one location to the next by clicking an arrow."
+            }
+          },
+          {
+            "id": "l7bUJ2sy5Z",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Was this a solo or group project? If others helped (narration, UI, testing), say who did what."
+            }
+          },
+          {
+            "id": "YuDEbrPk4E",
+            "type": "header",
+            "data": {
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "doO0Vb6Zmr",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Engine:</b> Unity 2022.3.14f1, with scripts in C#",
+                "<b>Headset:</b> Meta Quest 2, Quest Pro and Quest 3",
+                "<b>Images:</b> 360° panoramic photos of key campus locations, taken by me",
+                "<b>Movement:</b> teleport scripts that link each scene to its neighbours through arrows",
+                "<b>Narration:</b> AI-generated voice descriptions for important places, with matching text boxes"
+              ]
+            }
+          },
+          {
+            "id": "2mXXXKQ4Ff",
+            "type": "paragraph",
+            "data": {
+              "text": "Each location is its own 360° scene. The arrows in a scene point to the locations next to it, so the whole tour works like a map of connected places. Moving forward from one scene and then backward returns you to where you started, just like walking on campus."
+            }
+          },
+          {
+            "id": "lf842ncljR",
+            "type": "header",
+            "data": {
+              "text": "Challenges and what I learned",
+              "level": 2
+            },
+            "draft": true
+          },
+          {
+            "id": "Hvc05peqzm",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: One or two real problems you hit (for example lining up the 360° photos, or making the arrows feel natural) and how you solved them."
+            }
+          },
+          {
+            "id": "XCp8Hjx1UL",
+            "type": "header",
+            "data": {
+              "text": "Next steps",
+              "level": 2
+            }
+          },
+          {
+            "id": "ajEI9OXrPm",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "Add more campus locations&nbsp;to the tour.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "Make it work in a web browser,&nbsp;so people without a headset can explore it too.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "Test the tour with prospective students,&nbsp;to see which places they want to visit most.",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "label": "VR & immersive"
+    },
+    {
+      "id": "air-harp",
+      "title": "Air Harp",
+      "featured": false,
+      "meta": "Wearable instrument · Physical computing",
+      "categories": [
+        "physical"
+      ],
+      "pitch": "A guitar-shaped instrument with no strings. You play it by moving your hand through empty air.",
+      "howTitle": "How I made it",
+      "how": [
+        "A laser-cut, guitar-shaped body hangs from a neck strap. Seven ultrasonic sensors run along its neck, and each one has four distance zones, so moving a hand through the air in front of them plays 28 notes live through Ableton Live."
+      ],
+      "tools": [
+        "Arduino Uno",
+        "HC-SR04 ultrasonic sensors",
+        "Ableton Live",
+        "Laser cutting"
+      ],
+      "links": [],
+      "media": {
+        "art": "harp",
+        "image": "assets/media/air-harp-stage.jpg",
+        "video": "",
+        "embed": "",
+        "alt": "Richmond performing with the Air Harp on stage, with coloured visuals on the screen behind him"
+      },
+      "piece": {
+        "type": "N",
+        "square": "g6",
+        "why": "It leaps over things you cannot touch.",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1793607803244,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "Sp2NncgUbh",
+            "type": "header",
+            "data": {
+              "text": "About the project",
+              "level": 2
+            }
+          },
+          {
+            "id": "vPJ-kGQq7Q",
+            "type": "paragraph",
+            "data": {
+              "text": "The Air Harp is a musical instrument you play without touching anything. It has a laser-cut, guitar-shaped body, and seven ultrasonic sensors sit in a straight line along its neck. Each sensor is one note, and the distance of my hand from it chooses the octave. Instead of plucking a string, I reach into an invisible zone in the air."
+            }
+          },
+          {
+            "id": "KyECzBb0iI",
+            "type": "paragraph",
+            "data": {
+              "text": "The idea started with the laser harp, especially the performances of Jean-Michel Jarre, where the audience can see every beam of light. I liked that, but I wanted something stranger. Lasers show the audience exactly where the notes are. Ultrasonic sensors hide them. The music comes from a space that looks empty, and the only thing the audience sees is my hand moving through it."
+            }
+          },
+          {
+            "id": "8nHDj1lbLi",
+            "type": "header",
+            "data": {
+              "text": "How it works",
+              "level": 2
+            }
+          },
+          {
+            "id": "16HmrWxPDQ",
+            "type": "embed",
+            "data": {
+              "url": "https://youtu.be/O54t6hdv6xA",
+              "caption": ""
+            }
+          },
+          {
+            "id": "ZKesGqLQ3a",
+            "type": "image",
+            "data": {
+              "file": {
+                "url": "assets/media/air-harp-body.jpg"
+              },
+              "caption": "The guitar-shaped body, with the sensors along its neck",
+              "withBorder": false,
+              "stretched": false,
+              "withBackground": false
+            }
+          },
+          {
+            "id": "2JJYTGpF9o",
+            "type": "paragraph",
+            "data": {
+              "text": "The instrument hangs from a strap around my neck, so I can hold it in front of my body and perform with it like a real instrument. The sound plays through Ableton Live, so the same movements can sound like a harp, a synth or any other instrument."
+            }
+          },
+          {
+            "id": "7hNZW8ym-h",
+            "type": "paragraph",
+            "data": {
+              "text": "Interaction 1: the hand and the notesThe seven sensors give the seven notes of the scale, from the bottom of the neck to the top."
+            }
+          },
+          {
+            "id": "60gkUCVySp",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "Sensor",
+                  "1",
+                  "2",
+                  "3",
+                  "4",
+                  "5",
+                  "6",
+                  "7"
+                ],
+                [
+                  "Note",
+                  "C",
+                  "D",
+                  "E",
+                  "F",
+                  "G",
+                  "A",
+                  "B"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "4nCyoM021w",
+            "type": "paragraph",
+            "data": {
+              "text": "Interaction 2: the hand and the octavesEach sensor maps the distance of my hand to four octaves of its note. Moving my hand closer or further away in front of one sensor plays the same note higher or lower. In front of sensor 1, for example:"
+            }
+          },
+          {
+            "id": "Jp1lkr6LDl",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "Hand distance",
+                  "Note played"
+                ],
+                [
+                  "Zone 1",
+                  "C3"
+                ],
+                [
+                  "Zone 2",
+                  "C4"
+                ],
+                [
+                  "Zone 3",
+                  "C5"
+                ],
+                [
+                  "Zone 4",
+                  "C6"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "YS6rEO2kx8",
+            "type": "paragraph",
+            "data": {
+              "text": "Moving up and down the neck changes the note, and moving in and out changes the octave. With seven sensors and four octaves each, the Air Harp can play 28 notes with one hand."
+            }
+          },
+          {
+            "id": "K3J23lXroO",
+            "type": "image",
+            "data": {
+              "file": {
+                "url": "assets/media/air-harp-system.png"
+              },
+              "caption": "The setup: the instrument sends its sensor readings to an Arduino, and Ableton Live on the computer plays the notes",
+              "withBorder": false,
+              "stretched": false,
+              "withBackground": false
+            }
+          },
+          {
+            "id": "4iG8sJ8MlW",
+            "type": "header",
+            "data": {
+              "text": "My contribution",
+              "level": 2
+            }
+          },
+          {
+            "id": "r9QRxzf6Mh",
+            "type": "paragraph",
+            "data": {
+              "text": "I came up with the idea and designed the laser-cut, guitar-shaped body and how you play it: which sensor plays which note, and how the distance of your hand picks the octave. I also worked out the wiring for the seven sensors and how the code reads them."
+            }
+          },
+          {
+            "id": "HBK49hfsp9",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Was the Air Harp a solo project? If anyone helped, say who did what. Is the guitar image the real instrument or the design file? Update the next steps if the screen visuals are now decided."
+            }
+          },
+          {
+            "id": "CNQDCTa1EI",
+            "type": "header",
+            "data": {
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "2fJT9WwLUO",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "<b>Board.</b> Arduino Uno.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Sensors.</b> 7 HC-SR04 ultrasonic distance sensors.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Sound.</b> Ableton Live on a laptop.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Body.</b> A laser-cut, guitar-shaped body with the seven sensors in one straight line along the neck, worn on a neck strap, so the audience can clearly see my hand moving up and down.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Visual feedback.</b> LED lights or screen visuals that react every time a note plays.",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "Qg0VUjnjYf",
+            "type": "header",
+            "data": {
+              "text": "Wiring",
+              "level": 3
+            }
+          },
+          {
+            "id": "etSz5aLmjh",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "Part",
+                  "Wire / pad",
+                  "Connects to"
+                ],
+                [
+                  "Sensor 1 (C)",
+                  "TRIG",
+                  "D2"
+                ],
+                [
+                  "",
+                  "ECHO",
+                  "D3"
+                ],
+                [
+                  "Sensor 2 (D)",
+                  "TRIG",
+                  "D4"
+                ],
+                [
+                  "",
+                  "ECHO",
+                  "D5"
+                ],
+                [
+                  "Sensor 3 (E)",
+                  "TRIG",
+                  "D6"
+                ],
+                [
+                  "",
+                  "ECHO",
+                  "D7"
+                ],
+                [
+                  "Sensor 4 (F)",
+                  "TRIG",
+                  "D8"
+                ],
+                [
+                  "",
+                  "ECHO",
+                  "D9"
+                ],
+                [
+                  "Sensor 5 (G)",
+                  "TRIG",
+                  "D10"
+                ],
+                [
+                  "",
+                  "ECHO",
+                  "D11"
+                ],
+                [
+                  "Sensor 6 (A)",
+                  "TRIG",
+                  "D12"
+                ],
+                [
+                  "",
+                  "ECHO",
+                  "D13"
+                ],
+                [
+                  "Sensor 7 (B)",
+                  "TRIG",
+                  "A0"
+                ],
+                [
+                  "",
+                  "ECHO",
+                  "A1"
+                ],
+                [
+                  "All 7 sensors",
+                  "VCC",
+                  "5V"
+                ],
+                [
+                  "",
+                  "GND",
+                  "GND"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "GDu2lD9JJ6",
+            "type": "paragraph",
+            "data": {
+              "text": "Why there is no voltage divider:&nbsp;The Uno uses 5 V logic, the same as the HC-SR04, so each ECHO pin connects directly to the board."
+            }
+          },
+          {
+            "id": "wXYdnXDHOF",
+            "type": "header",
+            "data": {
+              "text": "Challenges and what I learned",
+              "level": 2
+            }
+          },
+          {
+            "id": "hJbNjQvkMY",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>The sensors could hear each other.</b> If two sensors ping at the same time, one can catch the other’s echo and play the wrong note. So the code reads the seven sensors one at a time instead of all together."
+            }
+          },
+          {
+            "id": "pGi3VkKvyY",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>The audience can’t see the strings.</b> Lasers show the audience exactly where the notes are, but ultrasonic sensors hide them. That is what makes the instrument strange and interesting, but it also makes a performance hard to follow. My answer is light and visuals that react the moment a note plays, so the hidden instrument becomes readable without becoming visible."
+            }
+          },
+          {
+            "id": "PhkeSvEGsv",
+            "type": "header",
+            "data": {
+              "text": "Next steps",
+              "level": 2
+            }
+          },
+          {
+            "id": "-rG2DV19QT",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "Choose the audience feedback.&nbsp;LED lights, screen visuals or both.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "Test the strap and frame while performing,&nbsp;to check that the sensors stay steady when I move.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "Tune the distance zones&nbsp;of each sensor so the octaves change cleanly and don't overlap.",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "label": "Physical computing"
+    },
+    {
+      "id": "voice-car",
+      "title": "Voice-Controlled Robotic Car",
+      "featured": false,
+      "meta": "Physical computing · Web",
+      "categories": [
+        "physical",
+        "web"
+      ],
+      "pitch": "Speak in the browser and a car moves in the room.",
+      "howTitle": "How I made it",
+      "how": [
+        "p5.js speech recognition turns each spoken command into a single character, sent over Web Serial to an Arduino that drives the motors. Ultrasonic sensors on the front and back reverse the car when it gets near a wall, so a misheard command can’t cause a crash."
+      ],
+      "tools": [
+        "p5.js",
+        "Speech recognition",
+        "Web Serial",
+        "Arduino",
+        "Motor shield",
+        "Ultrasonic sensors"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/iam-agyenim/Voice-controlled-robotic-car"
+        }
+      ],
+      "media": {
+        "art": "car",
+        "image": "assets/media/voice-car-intro-9246dc.jpg",
+        "video": "",
+        "embed": "",
+        "alt": ""
+      },
+      "piece": {
+        "type": "R",
+        "square": "a1",
+        "why": "Straight lines, on command, and it stops before the wall.",
+        "promotion": ""
+      },
+      "doc": {
+        "time": 1793620546754,
+        "version": "2.31.7",
+        "blocks": [
+          {
+            "id": "wrIhv5O0YP",
+            "type": "paragraph",
+            "data": {
+              "text": "Richmond Agyenim-Boateng · <a href=\"https://github.com/iam-agyenim/Voice-controlled-robotic-car\">See the code on GitHub</a>"
+            }
+          },
+          {
+            "id": "t6b7uhfCMv",
+            "type": "header",
+            "data": {
+              "text": "1. The idea",
+              "level": 2
+            }
+          },
+          {
+            "id": "ZNIyenQmJL",
+            "type": "paragraph",
+            "data": {
+              "text": "This is a four-wheeled robot car you drive with your voice. You open a web page, press Start Car, and speak. Say “forward” and the car rolls ahead. Say “left” and it turns. Say “stop” and it stops."
+            }
+          },
+          {
+            "id": "mxCW1yShaB",
+            "type": "paragraph",
+            "data": {
+              "text": "The car also looks out for itself. Ultrasonic sensors on the front and back measure how close it is to a wall, and LEDs warn you before it hits anything."
+            }
+          },
+          {
+            "id": "8LIYB5cmez",
+            "type": "image",
+            "data": {
+              "caption": "The car connected to the web app. The status bar shows “Connected” and the last command, “s” for stop.",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/voice-car-photo.jpg"
+              }
+            }
+          },
+          {
+            "id": "Ad9DIN2HJp",
+            "type": "header",
+            "data": {
+              "text": "2. The concept",
+              "level": 2
+            }
+          },
+          {
+            "id": "9KmrdQBBSy",
+            "type": "paragraph",
+            "data": {
+              "text": "Most remote-control cars put a controller in your hands. I wanted to take the controller away and see what it feels like when a machine listens to you instead."
+            }
+          },
+          {
+            "id": "1Yz1BLhbAl",
+            "type": "paragraph",
+            "data": {
+              "text": "Talking to a machine is natural, but speech is also messy. People don’t say the same word every time. One person says “go”, another says “move forward”, and someone else just says “ahead”. So the car understands many ways of saying the same thing, and it uses its own sensors to stay safe even when the person speaking makes a mistake."
+            }
+          },
+          {
+            "id": "GlO7IizXBr",
+            "type": "header",
+            "data": {
+              "text": "3. The interaction",
+              "level": 2
+            }
+          },
+          {
+            "id": "9yieiOl4eo",
+            "type": "header",
+            "data": {
+              "text": "Voice commands",
+              "level": 3
+            }
+          },
+          {
+            "id": "wxhpgBSTFv",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "Say",
+                  "The car"
+                ],
+                [
+                  "“Forward”, “Go”, “Move forward”, “Ahead”",
+                  "Drives forward"
+                ],
+                [
+                  "“Backward”, “Back”, “Reverse”, “Go back”",
+                  "Drives backward"
+                ],
+                [
+                  "“Left”, “Turn left”, “Go left”",
+                  "Turns left about 90°"
+                ],
+                [
+                  "“Right”, “Turn right”, “Go right”",
+                  "Turns right about 90°"
+                ],
+                [
+                  "“Stop”, “Halt”, “Brake”, “Pause”",
+                  "Stops"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "0Qr1mdWSxh",
+            "type": "header",
+            "data": {
+              "text": "Keyboard backup",
+              "level": 3
+            }
+          },
+          {
+            "id": "zGJY9HVmnu",
+            "type": "paragraph",
+            "data": {
+              "text": "If the room is too noisy for voice, the arrow keys drive the car and the space bar stops it. Pressing C connects the web page to the car."
+            }
+          },
+          {
+            "id": "kQI2pv6htf",
+            "type": "header",
+            "data": {
+              "text": "Safety lights",
+              "level": 3
+            }
+          },
+          {
+            "id": "N2TZsbITg4",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "Distance to a wall",
+                  "What happens"
+                ],
+                [
+                  "More than 10 cm",
+                  "Green LED on. The car drives normally."
+                ],
+                [
+                  "2 to 10 cm",
+                  "Red LED blinks as a warning."
+                ],
+                [
+                  "2 cm or less",
+                  "Red LED stays on. If you ask the car to drive into the wall, it moves the other way instead."
+                ]
+              ]
+            }
+          },
+          {
+            "id": "u2CjEO6KcS",
+            "type": "image",
+            "data": {
+              "caption": "The start screen of the web app",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/voice-car-intro.jpg"
+              }
+            }
+          },
+          {
+            "id": "9ZdWBMhtrn",
+            "type": "image",
+            "data": {
+              "caption": "A short guide teaches each command before you start",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/voice-car-guide.jpg"
+              }
+            }
+          },
+          {
+            "id": "SNbah7OhnI",
+            "type": "image",
+            "data": {
+              "caption": "The control screen, showing the connection, the last command and whether it is listening",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/voice-car-control.jpg"
+              }
+            }
+          },
+          {
+            "id": "HRDH4DPQQa",
+            "type": "header",
+            "data": {
+              "text": "4. Technical implementation",
+              "level": 2
+            }
+          },
+          {
+            "id": "ghSgsFabSc",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "<b>Web app.</b> p5.js with the browser’s Speech Recognition API. The app matches what you said against a list of words for each command.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Connection.</b> The Web Serial API sends one letter per command to the Arduino at 9600 baud. <code>f</code> is forward, <code>b</code> backward, <code>l</code> left, <code>r</code> right and <code>s</code> stop.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Car.</b> An Arduino with an Adafruit Motor Shield drives four DC motors, one per wheel.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Sensors.</b> Two HC-SR04 ultrasonic sensors, one on the front and one on the back.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Feedback.</b> A green LED and a red LED show whether the path is clear.",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          },
+          {
+            "id": "9MnhL2PeRa",
+            "type": "header",
+            "data": {
+              "text": "Wiring",
+              "level": 3
+            }
+          },
+          {
+            "id": "LopUj1TM0k",
+            "type": "table",
+            "data": {
+              "withHeadings": true,
+              "stretched": false,
+              "content": [
+                [
+                  "Part",
+                  "Connects to"
+                ],
+                [
+                  "Back right motor",
+                  "Motor Shield M1"
+                ],
+                [
+                  "Front right motor",
+                  "Motor Shield M2"
+                ],
+                [
+                  "Front left motor",
+                  "Motor Shield M3"
+                ],
+                [
+                  "Back left motor",
+                  "Motor Shield M4"
+                ],
+                [
+                  "Front sensor TRIG / ECHO",
+                  "D8 / D9"
+                ],
+                [
+                  "Back sensor TRIG / ECHO",
+                  "D6 / D7"
+                ],
+                [
+                  "Green LED",
+                  "A0"
+                ],
+                [
+                  "Red LED",
+                  "A1"
+                ]
+              ]
+            }
+          },
+          {
+            "id": "vG3GaEpfc3",
+            "type": "image",
+            "data": {
+              "caption": "My hand-drawn wiring diagram. The Motor Shield sits on the Arduino Uno, with one ultrasonic sensor at each end, the four motors on M1–M4 and the two LEDs on A0 and A1.",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/voice-car-schematic.jpg"
+              }
+            }
+          },
+          {
+            "id": "vAM1PvJxks",
+            "type": "header",
+            "data": {
+              "text": "Code I’m really proud of",
+              "level": 3
+            }
+          },
+          {
+            "id": "g2VPsllK2s",
+            "type": "paragraph",
+            "data": {
+              "text": "This is the car’s safety check. Before it obeys a command, it checks the sensor in the direction it is about to move. If a wall is too close, it does the opposite of what it was told, so a wrong word can’t crash the car."
+            }
+          },
+          {
+            "id": "4KSoBiJJEN",
+            "type": "code",
+            "data": {
+              "language": "cpp",
+              "filename": "Voice-controlled.ino",
+              "code": "void commandForward() {\n  if (front_blocked) {\n    Serial.println(\"FRONT BLOCKED → Moving backward instead\");\n    moveBackward();\n    return;\n  }\n  moveForward();\n}\n\nvoid commandBackward() {\n  if (back_blocked) {\n    Serial.println(\"BACK BLOCKED → Moving forward instead\");\n    moveForward();\n    return;\n  }\n  moveBackward();\n}"
+            }
+          },
+          {
+            "id": "PQpau2VSQj",
+            "type": "header",
+            "data": {
+              "text": "5. Next steps",
+              "level": 2
+            }
+          },
+          {
+            "id": "VxMl3ZwjXz",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "meta": {},
+              "items": [
+                {
+                  "content": "<b>Make Auto mode drive the car.</b> The web app already has an Auto mode command, but the car doesn’t act on it yet.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Turn by angle, not by time.</b> Turns last one second, so the angle changes with the battery level. A compass sensor would make every turn exactly 90°.",
+                  "meta": {},
+                  "items": []
+                },
+                {
+                  "content": "<b>Go wireless</b> with Bluetooth, so the car isn’t tied to the laptop by a cable.",
+                  "meta": {},
+                  "items": []
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "label": "Physical computing"
+    },
+    {
       "id": "disco-house",
       "title": "Disco House",
-      "featured": true,
+      "featured": false,
       "meta": "2026 · Desert Media Art · Installation",
       "categories": [
         "physical"
@@ -1317,1357 +3168,6 @@
       "label": "AI agent"
     },
     {
-      "id": "air-harp",
-      "title": "Air Harp",
-      "featured": false,
-      "meta": "Prototype · Physical computing",
-      "categories": [
-        "physical"
-      ],
-      "pitch": "An instrument with no strings you can touch.",
-      "howTitle": "How I made it",
-      "how": [
-        "Ultrasonic distance sensors read where a hand is in the air. Crossing an invisible string triggers a note in Ableton Live."
-      ],
-      "tools": [
-        "Arduino",
-        "Ultrasonic sensors",
-        "Ableton Live"
-      ],
-      "links": [],
-      "media": {
-        "art": "harp",
-        "image": "",
-        "video": "",
-        "embed": "",
-        "alt": ""
-      },
-      "piece": {
-        "type": "N",
-        "square": "g6",
-        "why": "It leaps over things you cannot touch.",
-        "promotion": ""
-      },
-      "doc": {
-        "time": 1793607803244,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "Sp2NncgUbh",
-            "type": "header",
-            "data": {
-              "text": "About the project",
-              "level": 2
-            }
-          },
-          {
-            "id": "vPJ-kGQq7Q",
-            "type": "paragraph",
-            "data": {
-              "text": "The Air Harp is a musical instrument you play without touching anything. Seven ultrasonic sensors sit in a straight vertical line inside a rectangular frame. Each sensor is one note, and the distance of my hand from it chooses the octave. Instead of plucking a string, I reach into an invisible zone in the air."
-            }
-          },
-          {
-            "id": "KyECzBb0iI",
-            "type": "paragraph",
-            "data": {
-              "text": "The idea started with the laser harp, especially the performances of Jean-Michel Jarre, where the audience can see every beam of light. I liked that, but I wanted something stranger. Lasers show the audience exactly where the notes are. Ultrasonic sensors hide them. The music comes from a space that looks empty, and the only thing the audience sees is my hand moving through it."
-            }
-          },
-          {
-            "id": "8nHDj1lbLi",
-            "type": "header",
-            "data": {
-              "text": "How it works",
-              "level": 2
-            }
-          },
-          {
-            "id": "16HmrWxPDQ",
-            "type": "embed",
-            "data": {
-              "url": "https://youtu.be/O54t6hdv6xA",
-              "caption": ""
-            }
-          },
-          {
-            "id": "2JJYTGpF9o",
-            "type": "paragraph",
-            "data": {
-              "text": "The frame hangs from a strap around my neck, so I can hold it in front of my body and perform with it like a real instrument. The sound plays through Ableton Live, so the same movements can sound like a harp, a synth or any other instrument."
-            }
-          },
-          {
-            "id": "7hNZW8ym-h",
-            "type": "paragraph",
-            "data": {
-              "text": "Interaction 1: the hand and the notesThe seven sensors give the seven notes of the scale, from the bottom of the frame to the top."
-            }
-          },
-          {
-            "id": "60gkUCVySp",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "Sensor",
-                  "1",
-                  "2",
-                  "3",
-                  "4",
-                  "5",
-                  "6",
-                  "7"
-                ],
-                [
-                  "Note",
-                  "C",
-                  "D",
-                  "E",
-                  "F",
-                  "G",
-                  "A",
-                  "B"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "4nCyoM021w",
-            "type": "paragraph",
-            "data": {
-              "text": "Interaction 2: the hand and the octavesEach sensor maps the distance of my hand to four octaves of its note. Moving my hand closer or further away in front of one sensor plays the same note higher or lower. In front of sensor 1, for example:"
-            }
-          },
-          {
-            "id": "Jp1lkr6LDl",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "Hand distance",
-                  "Note played"
-                ],
-                [
-                  "Zone 1",
-                  "C3"
-                ],
-                [
-                  "Zone 2",
-                  "C4"
-                ],
-                [
-                  "Zone 3",
-                  "C5"
-                ],
-                [
-                  "Zone 4",
-                  "C6"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "YS6rEO2kx8",
-            "type": "paragraph",
-            "data": {
-              "text": "Moving up and down the frame changes the note, and moving in and out changes the octave. With seven sensors and four octaves each, the Air Harp can play 28 notes with one hand."
-            }
-          },
-          {
-            "id": "K3J23lXroO",
-            "type": "image",
-            "data": {
-              "file": {
-                "url": "assets/media/air-harp-system.png"
-              },
-              "caption": "The setup: the instrument sends its sensor readings to an Arduino, and Ableton Live on the computer plays the notes",
-              "withBorder": false,
-              "stretched": false,
-              "withBackground": false
-            }
-          },
-          {
-            "id": "4iG8sJ8MlW",
-            "type": "header",
-            "data": {
-              "text": "My contribution",
-              "level": 2
-            }
-          },
-          {
-            "id": "r9QRxzf6Mh",
-            "type": "paragraph",
-            "data": {
-              "text": "I came up with the idea and designed how you play it: which sensor plays which note, and how the distance of your hand picks the octave. I also worked out the wiring for the seven sensors and how the code reads them."
-            }
-          },
-          {
-            "id": "qpjIwKR5hT",
-            "type": "paragraph",
-            "draft": true,
-            "data": {
-              "text": "TO ADD: Was the Air Harp a solo project? Is the frame finished, or still a prototype? Add a photo of the real instrument and say who helped, if anyone."
-            }
-          },
-          {
-            "id": "CNQDCTa1EI",
-            "type": "header",
-            "data": {
-              "text": "Tools and technologies",
-              "level": 2
-            }
-          },
-          {
-            "id": "2fJT9WwLUO",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "<b>Board.</b> Arduino Uno.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Sensors.</b> 7 HC-SR04 ultrasonic distance sensors.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Sound.</b> Ableton Live on a laptop.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Body.</b> A vertical box frame with the seven sensors in one straight line, worn on a neck strap, so the audience can clearly see my hand moving up and down.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Visual feedback.</b> LED lights or screen visuals that react every time a note plays.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          },
-          {
-            "id": "Qg0VUjnjYf",
-            "type": "header",
-            "data": {
-              "text": "Wiring",
-              "level": 3
-            }
-          },
-          {
-            "id": "etSz5aLmjh",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "Part",
-                  "Wire / pad",
-                  "Connects to"
-                ],
-                [
-                  "Sensor 1 (C)",
-                  "TRIG",
-                  "D2"
-                ],
-                [
-                  "",
-                  "ECHO",
-                  "D3"
-                ],
-                [
-                  "Sensor 2 (D)",
-                  "TRIG",
-                  "D4"
-                ],
-                [
-                  "",
-                  "ECHO",
-                  "D5"
-                ],
-                [
-                  "Sensor 3 (E)",
-                  "TRIG",
-                  "D6"
-                ],
-                [
-                  "",
-                  "ECHO",
-                  "D7"
-                ],
-                [
-                  "Sensor 4 (F)",
-                  "TRIG",
-                  "D8"
-                ],
-                [
-                  "",
-                  "ECHO",
-                  "D9"
-                ],
-                [
-                  "Sensor 5 (G)",
-                  "TRIG",
-                  "D10"
-                ],
-                [
-                  "",
-                  "ECHO",
-                  "D11"
-                ],
-                [
-                  "Sensor 6 (A)",
-                  "TRIG",
-                  "D12"
-                ],
-                [
-                  "",
-                  "ECHO",
-                  "D13"
-                ],
-                [
-                  "Sensor 7 (B)",
-                  "TRIG",
-                  "A0"
-                ],
-                [
-                  "",
-                  "ECHO",
-                  "A1"
-                ],
-                [
-                  "All 7 sensors",
-                  "VCC",
-                  "5V"
-                ],
-                [
-                  "",
-                  "GND",
-                  "GND"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "GDu2lD9JJ6",
-            "type": "paragraph",
-            "data": {
-              "text": "Why there is no voltage divider:&nbsp;The Uno uses 5 V logic, the same as the HC-SR04, so each ECHO pin connects directly to the board."
-            }
-          },
-          {
-            "id": "wXYdnXDHOF",
-            "type": "header",
-            "data": {
-              "text": "Challenges and what I learned",
-              "level": 2
-            }
-          },
-          {
-            "id": "hJbNjQvkMY",
-            "type": "paragraph",
-            "data": {
-              "text": "<b>The sensors could hear each other.</b> If two sensors ping at the same time, one can catch the other’s echo and play the wrong note. So the code reads the seven sensors one at a time instead of all together."
-            }
-          },
-          {
-            "id": "pGi3VkKvyY",
-            "type": "paragraph",
-            "data": {
-              "text": "<b>The audience can’t see the strings.</b> Lasers show the audience exactly where the notes are, but ultrasonic sensors hide them. That is what makes the instrument strange and interesting, but it also makes a performance hard to follow. My answer is light and visuals that react the moment a note plays, so the hidden instrument becomes readable without becoming visible."
-            }
-          },
-          {
-            "id": "PhkeSvEGsv",
-            "type": "header",
-            "data": {
-              "text": "Next steps",
-              "level": 2
-            }
-          },
-          {
-            "id": "-rG2DV19QT",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "Choose the audience feedback.&nbsp;LED lights, screen visuals or both.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "Test the strap and frame while performing,&nbsp;to check that the sensors stay steady when I move.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "Tune the distance zones&nbsp;of each sensor so the octaves change cleanly and don't overlap.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          }
-        ]
-      },
-      "label": "Physical computing"
-    },
-    {
-      "id": "listening-vessels",
-      "title": "Listening Vessels",
-      "featured": false,
-      "meta": "Capstone · in progress · with a groupmate",
-      "categories": [
-        "physical"
-      ],
-      "pitch": "Two parabolic dishes facing each other across a room, so two strangers sitting far apart can hear one another.",
-      "howTitle": "How I’m making it",
-      "how": [
-        "I built our first dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil, and tested it by playing music at its focal point."
-      ],
-      "tools": [
-        "Cardboard",
-        "Aluminium foil",
-        "CNC (next)",
-        "Fibreglass (next)"
-      ],
-      "links": [],
-      "media": {
-        "art": "dish",
-        "image": "",
-        "video": "",
-        "embed": "",
-        "alt": ""
-      },
-      "piece": null,
-      "doc": {
-        "time": 1795651200000,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "mywXQ0rn4P",
-            "type": "paragraph",
-            "data": {
-              "text": "Richmond Agyenim-Boateng, with a groupmate · Capstone · <b>in progress</b>"
-            }
-          },
-          {
-            "id": "lyApVduHHi",
-            "type": "paragraph",
-            "draft": true,
-            "data": {
-              "text": "TO ADD: Your groupmate’s name, if they are happy to be named."
-            }
-          },
-          {
-            "id": "sRF3hHge6N",
-            "type": "header",
-            "data": {
-              "text": "About the project",
-              "level": 2
-            }
-          },
-          {
-            "id": "RGZG3LntO0",
-            "type": "paragraph",
-            "data": {
-              "text": "The project is inspired by the Listening Vessels at the Exploratorium in San Francisco. A whisper aimed into one dish bounces off its curve, travels across the room and is gathered by the other dish, right at the listener’s ear."
-            }
-          },
-          {
-            "id": "Kc1v2XYF1q",
-            "type": "paragraph",
-            "data": {
-              "text": "But the idea goes beyond hearing. My groupmate and I are interested in how listening to a stranger’s experiences might help a person reflect on their own."
-            }
-          },
-          {
-            "id": "dhW1OtKlNh",
-            "type": "header",
-            "data": {
-              "text": "How it works",
-              "level": 2
-            }
-          },
-          {
-            "id": "cvww2bgh7j",
-            "type": "paragraph",
-            "data": {
-              "text": "Two parabolic dishes face each other across an open space. A person sits at each one. When one person speaks into their dish, the curve sends the sound across the room, and the other dish gathers it right at the listener’s ear. So two strangers sitting far apart can hear each other clearly."
-            }
-          },
-          {
-            "id": "yDcQdekf3J",
-            "type": "paragraph",
-            "draft": true,
-            "data": {
-              "text": "TO ADD: Photos of the cardboard dish prototype and the midterm setup. A simple diagram of the two dishes and the sound path would help a lot here."
-            }
-          },
-          {
-            "id": "drXHygBsjG",
-            "type": "header",
-            "data": {
-              "text": "My contribution",
-              "level": 2
-            }
-          },
-          {
-            "id": "tQGjpi9lzY",
-            "type": "paragraph",
-            "data": {
-              "text": "I co-developed the concept with my groupmate. I designed and built our first prototype dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil. When I played music near its focal point, I could hear the shape directing the sound."
-            }
-          },
-          {
-            "id": "T61HTiWDdh",
-            "type": "header",
-            "data": {
-              "text": "Tools and technologies",
-              "level": 2
-            }
-          },
-          {
-            "id": "Of5DTvulDv",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "items": [
-                "<b>Prototype:</b> cardboard ribs and petal-shaped sections lined with aluminium foil",
-                "<b>Next:</b> a full-size rib cut on the CNC machine, and fibreglass for one segment",
-                "<b>Exploring:</b> a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down"
-              ]
-            }
-          },
-          {
-            "id": "7IXY4Q8yfN",
-            "type": "header",
-            "data": {
-              "text": "Challenges and what I learned",
-              "level": 2
-            }
-          },
-          {
-            "id": "znun4ez4MT",
-            "type": "paragraph",
-            "data": {
-              "text": "Carrying sound turned out to be the easy part. People felt uncomfortable facing each other, and our guiding questions made the conversations feel like interviews. The real problem is making people comfortable enough to listen."
-            }
-          },
-          {
-            "id": "5aPNFlZoqX",
-            "type": "paragraph",
-            "data": {
-              "text": "On Professor Shiloh’s advice, I wrote to a psychology professor to learn more about how strangers open up to each other."
-            }
-          },
-          {
-            "id": "Cwipd8RDAI",
-            "type": "header",
-            "data": {
-              "text": "Updates",
-              "level": 2
-            }
-          },
-          {
-            "id": "lV550HvzX0",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "items": [
-                "<b>Midterm:</b> built and tested the first cardboard dish, and got our first critique.",
-                "<b>Now:</b> preparing the CNC rib and fibreglass test, and learning how strangers open up to each other."
-              ]
-            }
-          },
-          {
-            "id": "xLWA48KQ0H",
-            "type": "paragraph",
-            "draft": true,
-            "data": {
-              "text": "TO ADD: Add a dated line here each time something changes (newest at the top)."
-            }
-          },
-          {
-            "id": "iDiHBh2vAu",
-            "type": "header",
-            "data": {
-              "text": "Next steps",
-              "level": 2
-            }
-          },
-          {
-            "id": "0PzmDYBFxU",
-            "type": "paragraph",
-            "data": {
-              "text": "We will cut a full-size rib on the CNC machine and try fibreglass on one segment. We are also exploring a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down."
-            }
-          },
-          {
-            "id": "YIUujsVpOl",
-            "type": "paragraph",
-            "data": {
-              "text": "We have not tested the full installation with people yet. That is the next big step."
-            }
-          }
-        ]
-      },
-      "label": "Interactive installation"
-    },
-    {
-      "id": "robotic-arm",
-      "title": "Hand-Controlled Robotic Arm",
-      "featured": false,
-      "meta": "Creative Robotics & Technology · Computer vision",
-      "categories": [
-        "cs",
-        "ai",
-        "physical"
-      ],
-      "pitch": "A robotic arm that follows your hand, with no controller.",
-      "howTitle": "How I made it",
-      "how": [
-        "A camera finds 21 points on a hand with MediaPipe and OpenCV, and a 7-joint UFACTORY xArm follows. Built with a team of three, then rebuilt simulation-first: a safety layer with joint and speed limits and an e-stop, One Euro filtering to remove jitter, gesture recognition with hysteresis so it doesn’t flicker, clutch control, and 56 tests running in CI."
-      ],
-      "tools": [
-        "Python",
-        "OpenCV",
-        "MediaPipe",
-        "xArm API",
-        "xArm SDK",
-        "pytest"
-      ],
-      "links": [
-        {
-          "label": "Code",
-          "url": "https://github.com/iam-agyenim/Hand-Gesture---Controlled-Robotic-Arm"
-        }
-      ],
-      "media": {
-        "art": "hand",
-        "image": "",
-        "video": "",
-        "embed": "",
-        "alt": ""
-      },
-      "piece": {
-        "type": "Q",
-        "square": "e5",
-        "why": "It goes anywhere your hand goes.",
-        "promotion": ""
-      },
-      "doc": {
-        "time": 1793621942804,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "V1pomO2ZQy",
-            "type": "paragraph",
-            "data": {
-              "text": "Richmond Agyenim-Boateng, with Pavly Hamin and Dhyey · Creative Robotics &amp; Technology ·&nbsp;"
-            }
-          },
-          {
-            "id": "mX7abK7yOS",
-            "type": "embed",
-            "data": {
-              "url": "https://youtube.com/shorts/ZnMwG0VvUew?feature=share",
-              "caption": ""
-            }
-          },
-          {
-            "id": "nOAmz2rgpt",
-            "type": "header",
-            "data": {
-              "text": "About the project",
-              "level": 2
-            }
-          },
-          {
-            "id": "fSM8G40RXY",
-            "type": "paragraph",
-            "data": {
-              "text": "This project lets you control an industrial robotic arm with your bare hand. A webcam watches your hand, and the arm moves with it. There is no joystick, no controller and nothing to wear."
-            }
-          },
-          {
-            "id": "FehkotQzfc",
-            "type": "paragraph",
-            "data": {
-              "text": "Industrial robots are usually programmed with code or steered with a pendant full of buttons. That puts a layer of technology between the person and the machine."
-            }
-          },
-          {
-            "id": "MJyITsMrjd",
-            "type": "paragraph",
-            "data": {
-              "text": "I wanted the arm to read the body directly. The hand is something everyone already knows how to use, so steering a robot with it feels natural from the first second. The question became how much a camera can understand from a hand alone, whether it is open or closed, where the wrist is and how far it has turned."
-            }
-          },
-          {
-            "id": "edrKYJfglP",
-            "type": "header",
-            "data": {
-              "text": "How it works",
-              "level": 2
-            }
-          },
-          {
-            "id": "leyCd5jh75",
-            "type": "paragraph",
-            "data": {
-              "text": "Open your hand and the arm follows your wrist around the room. Close your hand into a fist and the arm swings to a set position, left or right depending on which hand you closed."
-            }
-          },
-          {
-            "id": "AGvsZtadMZ",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "What I do",
-                  "What the arm does"
-                ],
-                [
-                  "Show an open hand and move it",
-                  "The arm follows the wrist in real time"
-                ],
-                [
-                  "Close my left hand",
-                  "The arm turns to −180°"
-                ],
-                [
-                  "Close my right hand",
-                  "The arm turns to +180°"
-                ],
-                [
-                  "Rotate my open hand",
-                  "The arm’s wrist joint rotates to match"
-                ],
-                [
-                  "Press Q",
-                  "Stops tracking and disconnects the arm"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "84W6nnNoSr",
-            "type": "paragraph",
-            "data": {
-              "text": "<b>An open hand steers, and a closed hand gives a command.</b>"
-            }
-          },
-          {
-            "id": "MUU6LVlQtz",
-            "type": "image",
-            "data": {
-              "caption": "The 21 points MediaPipe finds on a hand, and the ones my code uses",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/robotic-arm-hand-points.png"
-              }
-            }
-          },
-          {
-            "id": "eQotuVTbhO",
-            "type": "header",
-            "data": {
-              "text": "How the hand becomes movement",
-              "level": 3
-            }
-          },
-          {
-            "id": "mvl1OBxnNh",
-            "type": "list",
-            "data": {
-              "style": "ordered",
-              "meta": {
-                "counterType": "numeric"
-              },
-              "items": [
-                {
-                  "content": "<b>Find the wrist.</b> The wrist point’s position in the camera image is scaled to a 1024 × 720 workspace.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Turn position into angles.</b> The distance from the centre of the image becomes joint angles for the arm.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Check open or closed.</b> If at least three fingertips are below their middle joints, the hand counts as closed.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Measure rotation.</b> The angle of the line between the index and pinky knuckles gives how far the hand has turned.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          },
-          {
-            "id": "2ttSTHMW0w",
-            "type": "header",
-            "data": {
-              "text": "My contribution",
-              "level": 2
-            }
-          },
-          {
-            "id": "i1NAJvNlo6",
-            "type": "paragraph",
-            "data": {
-              "text": "This was a team project with Pavly Hamin and Dhyey. My part was the mapping, the code that turns where your hand is in the camera image into angles the robotic arm can move to."
-            }
-          },
-          {
-            "id": "4gvnTFFbLE",
-            "type": "paragraph",
-            "data": {
-              "text": "After the course, I rebuilt the project in my own repository so it is safer to run on a real arm. That version is described below."
-            }
-          },
-          {
-            "id": "3jW3pcDoZZ",
-            "type": "header",
-            "data": {
-              "text": "Tools and technologies",
-              "level": 2
-            }
-          },
-          {
-            "id": "3SXK486rG2",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "items": [
-                "<b>Language:</b> Python",
-                "<b>Hand tracking:</b> OpenCV reads the webcam, and MediaPipe Hands finds 21 points on each hand in every frame",
-                "<b>Robot:</b> a UFACTORY xArm with 7 joints, controlled over the network with the xArm Python SDK",
-                "<b>Testing:</b> pytest, with 56 tests that run on every push with GitHub Actions"
-              ]
-            }
-          },
-          {
-            "id": "QuvI3oq2J3",
-            "type": "header",
-            "data": {
-              "text": "Challenges and what I learned",
-              "level": 2
-            }
-          },
-          {
-            "id": "ZhLFaNcuA0",
-            "type": "paragraph",
-            "data": {
-              "text": "<b>Turning pixels into joint angles.</b> The camera only knows where the wrist is in pixels, and the arm only understands joint angles. This is the code I wrote to connect the two:"
-            }
-          },
-          {
-            "id": "aR1TKIpc2U",
-            "type": "code",
-            "data": {
-              "language": "python",
-              "filename": "gesture.py",
-              "code": "def map_coordinates_to_angles(x, y, width, height):\n    x_normalized = (x - width / 2) / (width / 2) * 100\n    y_normalized = (y - height / 2) / (height / 2) * 100\n    min_angle_deg_x, max_angle_deg_x = -360, 360\n    min_angle_deg_y, max_angle_deg_y = -100, 100\n    x_angle = np.interp(x_normalized, [-1, 1], [min_angle_deg_x, max_angle_deg_x]) * DEGREES_TO_RADIANS\n    y_angle = np.interp(y_normalized, [-1, 1], [min_angle_deg_y, max_angle_deg_y]) * DEGREES_TO_RADIANS\n    return x_angle, y_angle"
-            }
-          },
-          {
-            "id": "T1agM2yKPR",
-            "type": "paragraph",
-            "data": {
-              "text": "This is the mapping I built. The camera only knows where the wrist is in pixels, and the arm only understands joint angles. The function measures how far the wrist is from the centre of the image, scales that distance, and converts it into radians for the arm’s joints. Without it, the arm would have no way to follow a hand."
-            }
-          },
-          {
-            "id": "vqDxF7OKO1",
-            "type": "paragraph",
-            "data": {
-              "text": "<b>Making it safe and steady.</b> In the first version, small shakes of the hand made the arm jitter, and a real industrial arm can hurt someone if it moves suddenly. In my rebuild I changed a few things:"
-            }
-          },
-          {
-            "id": "sGeVVLViN9",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "items": [
-                "It runs on a simulated arm by default. The real arm only moves with a special flag and a typed confirmation.",
-                "Every command passes through joint limits, speed and acceleration caps and a rate limit, with stop and emergency-stop buttons.",
-                "A One Euro filter smooths the hand points, and the gesture check uses hysteresis, so the arm stops flickering between open and closed.",
-                "<b>Clutch control:</b> an open palm engages, and a fist releases. The arm follows how your hand moves from that point, so it never jumps to where your hand is. Two hands in view means stop."
-              ]
-            }
-          },
-          {
-            "id": "rYcaBXo4ZA",
-            "type": "paragraph",
-            "data": {
-              "text": "The biggest lesson for me: with a robot, the interaction is not only about what feels natural. It also has to be safe when the tracking makes a mistake."
-            }
-          },
-          {
-            "id": "dhmO9HtwMd",
-            "type": "header",
-            "data": {
-              "text": "Next steps",
-              "level": 2
-            }
-          },
-          {
-            "id": "SaDIJKnzsr",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "items": [
-                "<b>Add the gripper,</b> so pinching your fingers opens and closes the arm’s hand.",
-                "<b>Use depth,</b> so moving your hand toward the camera moves the arm forward."
-              ]
-            }
-          }
-        ]
-      },
-      "label": "Robotics"
-    },
-    {
-      "id": "voice-car",
-      "title": "Voice-Controlled Robotic Car",
-      "featured": false,
-      "meta": "Physical computing · Web",
-      "categories": [
-        "physical",
-        "web"
-      ],
-      "pitch": "Speak in the browser and a car moves in the room.",
-      "howTitle": "How I made it",
-      "how": [
-        "p5.js speech recognition turns each spoken command into a single character, sent over serial to an Arduino that drives the motors. Ultrasonic sensors stop the car before it hits a wall."
-      ],
-      "tools": [
-        "p5.js",
-        "Arduino",
-        "Motor drivers",
-        "Ultrasonic sensors"
-      ],
-      "links": [
-        {
-          "label": "Code",
-          "url": "https://github.com/iam-agyenim/Voice-controlled-robotic-car"
-        }
-      ],
-      "media": {
-        "art": "car",
-        "image": "assets/media/voice-car-intro-9246dc.jpg",
-        "video": "",
-        "embed": "",
-        "alt": ""
-      },
-      "piece": {
-        "type": "R",
-        "square": "a1",
-        "why": "Straight lines, on command, and it stops before the wall.",
-        "promotion": ""
-      },
-      "doc": {
-        "time": 1793620546754,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "wrIhv5O0YP",
-            "type": "paragraph",
-            "data": {
-              "text": "Richmond Agyenim-Boateng · <a href=\"https://github.com/iam-agyenim/Voice-controlled-robotic-car\">See the code on GitHub</a>"
-            }
-          },
-          {
-            "id": "t6b7uhfCMv",
-            "type": "header",
-            "data": {
-              "text": "1. The idea",
-              "level": 2
-            }
-          },
-          {
-            "id": "ZNIyenQmJL",
-            "type": "paragraph",
-            "data": {
-              "text": "This is a four-wheeled robot car you drive with your voice. You open a web page, press Start Car, and speak. Say “forward” and the car rolls ahead. Say “left” and it turns. Say “stop” and it stops."
-            }
-          },
-          {
-            "id": "mxCW1yShaB",
-            "type": "paragraph",
-            "data": {
-              "text": "The car also looks out for itself. Ultrasonic sensors on the front and back measure how close it is to a wall, and LEDs warn you before it hits anything."
-            }
-          },
-          {
-            "id": "8LIYB5cmez",
-            "type": "image",
-            "data": {
-              "caption": "The car connected to the web app. The status bar shows “Connected” and the last command, “s” for stop.",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/voice-car-photo.jpg"
-              }
-            }
-          },
-          {
-            "id": "Ad9DIN2HJp",
-            "type": "header",
-            "data": {
-              "text": "2. The concept",
-              "level": 2
-            }
-          },
-          {
-            "id": "9KmrdQBBSy",
-            "type": "paragraph",
-            "data": {
-              "text": "Most remote-control cars put a controller in your hands. I wanted to take the controller away and see what it feels like when a machine listens to you instead."
-            }
-          },
-          {
-            "id": "1Yz1BLhbAl",
-            "type": "paragraph",
-            "data": {
-              "text": "Talking to a machine is natural, but speech is also messy. People don’t say the same word every time. One person says “go”, another says “move forward”, and someone else just says “ahead”. So the car understands many ways of saying the same thing, and it uses its own sensors to stay safe even when the person speaking makes a mistake."
-            }
-          },
-          {
-            "id": "GlO7IizXBr",
-            "type": "header",
-            "data": {
-              "text": "3. The interaction",
-              "level": 2
-            }
-          },
-          {
-            "id": "9yieiOl4eo",
-            "type": "header",
-            "data": {
-              "text": "Voice commands",
-              "level": 3
-            }
-          },
-          {
-            "id": "wxhpgBSTFv",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "Say",
-                  "The car"
-                ],
-                [
-                  "“Forward”, “Go”, “Move forward”, “Ahead”",
-                  "Drives forward"
-                ],
-                [
-                  "“Backward”, “Back”, “Reverse”, “Go back”",
-                  "Drives backward"
-                ],
-                [
-                  "“Left”, “Turn left”, “Go left”",
-                  "Turns left about 90°"
-                ],
-                [
-                  "“Right”, “Turn right”, “Go right”",
-                  "Turns right about 90°"
-                ],
-                [
-                  "“Stop”, “Halt”, “Brake”, “Pause”",
-                  "Stops"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "0Qr1mdWSxh",
-            "type": "header",
-            "data": {
-              "text": "Keyboard backup",
-              "level": 3
-            }
-          },
-          {
-            "id": "zGJY9HVmnu",
-            "type": "paragraph",
-            "data": {
-              "text": "If the room is too noisy for voice, the arrow keys drive the car and the space bar stops it. Pressing C connects the web page to the car."
-            }
-          },
-          {
-            "id": "kQI2pv6htf",
-            "type": "header",
-            "data": {
-              "text": "Safety lights",
-              "level": 3
-            }
-          },
-          {
-            "id": "N2TZsbITg4",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "Distance to a wall",
-                  "What happens"
-                ],
-                [
-                  "More than 10 cm",
-                  "Green LED on. The car drives normally."
-                ],
-                [
-                  "2 to 10 cm",
-                  "Red LED blinks as a warning."
-                ],
-                [
-                  "2 cm or less",
-                  "Red LED stays on. If you ask the car to drive into the wall, it moves the other way instead."
-                ]
-              ]
-            }
-          },
-          {
-            "id": "u2CjEO6KcS",
-            "type": "image",
-            "data": {
-              "caption": "The start screen of the web app",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/voice-car-intro.jpg"
-              }
-            }
-          },
-          {
-            "id": "9ZdWBMhtrn",
-            "type": "image",
-            "data": {
-              "caption": "A short guide teaches each command before you start",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/voice-car-guide.jpg"
-              }
-            }
-          },
-          {
-            "id": "SNbah7OhnI",
-            "type": "image",
-            "data": {
-              "caption": "The control screen, showing the connection, the last command and whether it is listening",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/voice-car-control.jpg"
-              }
-            }
-          },
-          {
-            "id": "HRDH4DPQQa",
-            "type": "header",
-            "data": {
-              "text": "4. Technical implementation",
-              "level": 2
-            }
-          },
-          {
-            "id": "ghSgsFabSc",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "<b>Web app.</b> p5.js with the browser’s Speech Recognition API. The app matches what you said against a list of words for each command.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Connection.</b> The Web Serial API sends one letter per command to the Arduino at 9600 baud. <code>f</code> is forward, <code>b</code> backward, <code>l</code> left, <code>r</code> right and <code>s</code> stop.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Car.</b> An Arduino with an Adafruit Motor Shield drives four DC motors, one per wheel.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Sensors.</b> Two HC-SR04 ultrasonic sensors, one on the front and one on the back.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Feedback.</b> A green LED and a red LED show whether the path is clear.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          },
-          {
-            "id": "9MnhL2PeRa",
-            "type": "header",
-            "data": {
-              "text": "Wiring",
-              "level": 3
-            }
-          },
-          {
-            "id": "LopUj1TM0k",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "stretched": false,
-              "content": [
-                [
-                  "Part",
-                  "Connects to"
-                ],
-                [
-                  "Back right motor",
-                  "Motor Shield M1"
-                ],
-                [
-                  "Front right motor",
-                  "Motor Shield M2"
-                ],
-                [
-                  "Front left motor",
-                  "Motor Shield M3"
-                ],
-                [
-                  "Back left motor",
-                  "Motor Shield M4"
-                ],
-                [
-                  "Front sensor TRIG / ECHO",
-                  "D8 / D9"
-                ],
-                [
-                  "Back sensor TRIG / ECHO",
-                  "D6 / D7"
-                ],
-                [
-                  "Green LED",
-                  "A0"
-                ],
-                [
-                  "Red LED",
-                  "A1"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "vG3GaEpfc3",
-            "type": "image",
-            "data": {
-              "caption": "My hand-drawn wiring diagram. The Motor Shield sits on the Arduino Uno, with one ultrasonic sensor at each end, the four motors on M1–M4 and the two LEDs on A0 and A1.",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/voice-car-schematic.jpg"
-              }
-            }
-          },
-          {
-            "id": "vAM1PvJxks",
-            "type": "header",
-            "data": {
-              "text": "Code I’m really proud of",
-              "level": 3
-            }
-          },
-          {
-            "id": "g2VPsllK2s",
-            "type": "paragraph",
-            "data": {
-              "text": "This is the car’s safety check. Before it obeys a command, it checks the sensor in the direction it is about to move. If a wall is too close, it does the opposite of what it was told, so a wrong word can’t crash the car."
-            }
-          },
-          {
-            "id": "4KSoBiJJEN",
-            "type": "code",
-            "data": {
-              "language": "cpp",
-              "filename": "Voice-controlled.ino",
-              "code": "void commandForward() {\n  if (front_blocked) {\n    Serial.println(\"FRONT BLOCKED → Moving backward instead\");\n    moveBackward();\n    return;\n  }\n  moveForward();\n}\n\nvoid commandBackward() {\n  if (back_blocked) {\n    Serial.println(\"BACK BLOCKED → Moving forward instead\");\n    moveForward();\n    return;\n  }\n  moveBackward();\n}"
-            }
-          },
-          {
-            "id": "PQpau2VSQj",
-            "type": "header",
-            "data": {
-              "text": "5. Next steps",
-              "level": 2
-            }
-          },
-          {
-            "id": "VxMl3ZwjXz",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "<b>Make Auto mode drive the car.</b> The web app already has an Auto mode command, but the car doesn’t act on it yet.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Turn by angle, not by time.</b> Turns last one second, so the angle changes with the battery level. A compass sensor would make every turn exactly 90°.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Go wireless</b> with Bluetooth, so the car isn’t tied to the laptop by a cable.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          }
-        ]
-      },
-      "label": "Physical computing"
-    },
-    {
       "id": "syllabus-plus",
       "title": "Syllabus+",
       "featured": false,
@@ -3094,277 +3594,6 @@
         ]
       },
       "label": "UX design"
-    },
-    {
-      "id": "campus-explorer",
-      "title": "Campus Explorer",
-      "featured": false,
-      "meta": "VR & immersive",
-      "categories": [
-        "vr"
-      ],
-      "pitch": "A way to stand inside NYU Abu Dhabi before you arrive.",
-      "howTitle": "How I made it",
-      "how": [
-        "I mapped 360° photographs of campus locations into a Unity scene for Meta Quest, with hand-controller teleportation between locations. I added AI-generated narration, audio descriptions and text options so more people can use it."
-      ],
-      "tools": [
-        "Unity",
-        "C#",
-        "Meta Quest",
-        "360° photography"
-      ],
-      "links": [
-        {
-          "label": "Code",
-          "url": "https://github.com/iam-agyenim/Virtual_Campus_Tour"
-        }
-      ],
-      "media": {
-        "art": "sphere",
-        "image": "",
-        "video": "",
-        "embed": "",
-        "alt": ""
-      },
-      "piece": {
-        "type": "B",
-        "square": "c7",
-        "why": "It moves on diagonals, the way you teleport between 360° scenes.",
-        "promotion": ""
-      },
-      "doc": {
-        "time": 1793618297013,
-        "version": "2.31.7",
-        "blocks": [
-          {
-            "id": "34HUcaIpE4",
-            "type": "header",
-            "data": {
-              "text": "About the project",
-              "level": 2
-            }
-          },
-          {
-            "id": "LvtwIuBH7v",
-            "type": "paragraph",
-            "data": {
-              "text": "Campus Explorer is a virtual reality tour of the NYU Abu Dhabi campus for the Meta Quest headset. You put on the headset and find yourself standing inside real 360° photographs of the campus. From there you can look around in every direction, move from place to place with the hand controller, and listen to a voice that tells you about each location."
-            }
-          },
-          {
-            "id": "kLoSWxMYCv",
-            "type": "paragraph",
-            "data": {
-              "text": "Choosing a university often means choosing a place you have never seen. Many prospective students and their families can't visit a campus before they apply, because it is too far away or too expensive to travel there. They make one of the biggest decisions of their lives from photos and brochures."
-            }
-          },
-          {
-            "id": "ymBbHSO6kV",
-            "type": "paragraph",
-            "data": {
-              "text": "I also wanted the tour to work for as many people as possible. That is why every key location has a spoken description and text, so someone who can't see the scene well or can't hear the narration can still follow the tour."
-            }
-          },
-          {
-            "id": "iDOeE1hn87",
-            "type": "header",
-            "data": {
-              "text": "How it works",
-              "level": 2
-            }
-          },
-          {
-            "id": "NnngqdnEdv",
-            "type": "embed",
-            "data": {
-              "url": "https://youtu.be/f_FQeykDIjQ",
-              "caption": ""
-            }
-          },
-          {
-            "id": "nuSJ-1aXGF",
-            "type": "paragraph",
-            "data": {
-              "text": "Starting the tourThe app opens on a main menu with three choices."
-            }
-          },
-          {
-            "id": "RTXB6za5A4",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "content": [
-                [
-                  "Button",
-                  "What it does"
-                ],
-                [
-                  "Start Tour",
-                  "Begins the campus tour"
-                ],
-                [
-                  "Instructions",
-                  "Explains how to move and use the features"
-                ],
-                [
-                  "Exit",
-                  "Closes the app"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "ilgO5KuBmS",
-            "type": "paragraph",
-            "data": {
-              "text": "Every scene shows arrows for forward, backward, left and right. Pointing the right-hand controller at an arrow and clicking it teleports you to the next location in that direction, so you choose your own path through campus the way you would on a real walk."
-            }
-          },
-          {
-            "id": "tpyT-SIF3K",
-            "type": "table",
-            "data": {
-              "withHeadings": true,
-              "content": [
-                [
-                  "What I do",
-                  "What happens"
-                ],
-                [
-                  "Click the&nbsp;audio button&nbsp;at a key location",
-                  "An AI-generated voice describes that place"
-                ],
-                [
-                  "Read the&nbsp;text box",
-                  "The same information appears as text"
-                ],
-                [
-                  "Click&nbsp;Main Menu&nbsp;(bottom-right of every scene)",
-                  "Returns to the main menu"
-                ]
-              ]
-            }
-          },
-          {
-            "id": "KaroMhNdC2",
-            "type": "paragraph",
-            "data": {
-              "text": "The arrows decide where you go, and the audio and text tell you where you are."
-            }
-          },
-          {
-            "id": "KmO4Vfq95N",
-            "type": "header",
-            "data": {
-              "text": "My contribution",
-              "level": 2
-            }
-          },
-          {
-            "id": "IspKzLwm2L",
-            "type": "paragraph",
-            "data": {
-              "text": "I photographed every location in the tour myself. I took 360° pictures of each place on campus, then registered them so each panorama lined up correctly as a full sphere. I brought each photo into Unity as its own scene and set the scenes up for the headset."
-            }
-          },
-          {
-            "id": "HkoV06mM7w",
-            "type": "paragraph",
-            "data": {
-              "text": "I also wrote the code that connects the scenes. I created an array that holds every scene in the tour, so each arrow knows which scene to load next. This allowed visitors move from one location to the next by clicking an arrow."
-            }
-          },
-          {
-            "id": "l7bUJ2sy5Z",
-            "type": "paragraph",
-            "draft": true,
-            "data": {
-              "text": "TO ADD: Was this a solo or group project? If others helped (narration, UI, testing), say who did what."
-            }
-          },
-          {
-            "id": "YuDEbrPk4E",
-            "type": "header",
-            "data": {
-              "text": "Tools and technologies",
-              "level": 2
-            }
-          },
-          {
-            "id": "doO0Vb6Zmr",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "items": [
-                "<b>Engine:</b> Unity 2022.3.14f1, with scripts in C#",
-                "<b>Headset:</b> Meta Quest 2, Quest Pro and Quest 3",
-                "<b>Images:</b> 360° panoramic photos of key campus locations, taken by me",
-                "<b>Movement:</b> teleport scripts that link each scene to its neighbours through arrows",
-                "<b>Narration:</b> AI-generated voice descriptions for important places, with matching text boxes"
-              ]
-            }
-          },
-          {
-            "id": "2mXXXKQ4Ff",
-            "type": "paragraph",
-            "data": {
-              "text": "Each location is its own 360° scene. The arrows in a scene point to the locations next to it, so the whole tour works like a map of connected places. Moving forward from one scene and then backward returns you to where you started, just like walking on campus."
-            }
-          },
-          {
-            "id": "lf842ncljR",
-            "type": "header",
-            "data": {
-              "text": "Challenges and what I learned",
-              "level": 2
-            },
-            "draft": true
-          },
-          {
-            "id": "Hvc05peqzm",
-            "type": "paragraph",
-            "draft": true,
-            "data": {
-              "text": "TO ADD: One or two real problems you hit (for example lining up the 360° photos, or making the arrows feel natural) and how you solved them."
-            }
-          },
-          {
-            "id": "XCp8Hjx1UL",
-            "type": "header",
-            "data": {
-              "text": "Next steps",
-              "level": 2
-            }
-          },
-          {
-            "id": "ajEI9OXrPm",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "Add more campus locations&nbsp;to the tour.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "Make it work in a web browser,&nbsp;so people without a headset can explore it too.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "Test the tour with prospective students,&nbsp;to see which places they want to visit most.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          }
-        ]
-      },
-      "label": "VR & immersive"
     },
     {
       "id": "learnai",
@@ -5082,12 +5311,13 @@
       "Interactive installations"
     ],
     "selected": [
-      "disco-house",
+      "listening-vessels",
+      "mirage-of-the-self",
       "robotic-arm",
-      "air-harp",
       "campus-explorer",
-      "echoes-of-place",
-      "listening-vessels"
-    ]
+      "air-harp",
+      "voice-car"
+    ],
+    "interests": "embodied and accessible interaction, human–robot interaction, and interfaces that reduce distance between people."
   }
 }
