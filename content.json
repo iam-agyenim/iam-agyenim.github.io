@@ -106,7 +106,7 @@
       ],
       "links": [
         {
-          "label": "Watch on Drive",
+          "label": "Watch the video",
           "url": "https://youtube.com/shorts/0RpyBh9s3mY?si=rkGEfgYJkMbAf1UZ"
         },
         {
@@ -132,21 +132,6 @@
         "version": "2.31.7",
         "blocks": [
           {
-            "id": "Wak_HhA_kK",
-            "type": "header",
-            "data": {
-              "text": "Disco House",
-              "level": 2
-            }
-          },
-          {
-            "id": "u9Rqkv7wcG",
-            "type": "paragraph",
-            "data": {
-              "text": "A small cardboard tent that throws a party the moment you open its gate."
-            }
-          },
-          {
             "id": "I8rAwbe3qG",
             "type": "paragraph",
             "data": {
@@ -154,18 +139,10 @@
             }
           },
           {
-            "id": "UkMggSk8aL",
-            "type": "embed",
-            "data": {
-              "url": "https://youtube.com/shorts/0RpyBh9s3mY?si=Y_I5LUuqxYBf3JUE",
-              "caption": ""
-            }
-          },
-          {
-            "id": "_MaQOoxD81",
+            "id": "1CY3k0LC0A",
             "type": "header",
             "data": {
-              "text": "1. The idea",
+              "text": "About the project",
               "level": 2
             }
           },
@@ -177,32 +154,10 @@
             }
           },
           {
-            "id": "gG9YaULBOn",
-            "type": "paragraph",
-            "data": {
-              "text": "The tent also responds to the room around it. In daylight, a strip of LEDs glows plain white like a lamp. When the room goes dark, the same strip switches to flowing rainbow colours, so the tent behaves differently by day and by night."
-            }
-          },
-          {
-            "id": "SWxL7_47bk",
-            "type": "header",
-            "data": {
-              "text": "2. The concept",
-              "level": 2
-            }
-          },
-          {
             "id": "hj6OaCxynu",
             "type": "paragraph",
             "data": {
               "text": "Disco House is about the moment a space comes alive because someone walks into it."
-            }
-          },
-          {
-            "id": "soLJZZINTQ",
-            "type": "paragraph",
-            "data": {
-              "text": "A closed house is still a home, but it is quiet. The orange glow is like a light left on inside, a sign that the place is waiting. Nothing happens until a person makes the choice to open the gate. That small act of opening is what starts the party. The music, the lights and the moving disco ball depend on someone showing up."
             }
           },
           {
@@ -213,18 +168,19 @@
             }
           },
           {
-            "id": "79KeyRz7kE",
-            "type": "paragraph",
+            "id": "23J0Lv2Imy",
+            "type": "header",
             "data": {
-              "text": "The photocell adds a second layer. A house lives through the day, not just through visits. In daylight the strip glows white and plain, like a working lamp. At night it turns into flowing colour, because night is when a party feels most like a party. The tent pays attention to the person at the gate and to the time of day around it."
+              "text": "How it works",
+              "level": 2
             }
           },
           {
-            "id": "j5dwcB-7sQ",
-            "type": "header",
+            "id": "UkMggSk8aL",
+            "type": "embed",
             "data": {
-              "text": "3. The interaction",
-              "level": 2
+              "url": "https://youtube.com/shorts/0RpyBh9s3mY?si=Y_I5LUuqxYBf3JUE",
+              "caption": ""
             }
           },
           {
@@ -317,25 +273,86 @@
             }
           },
           {
-            "id": "ulUJL6K0oU",
+            "id": "bQy5iAn9XH",
             "type": "header",
             "data": {
-              "text": "4. Technical implementation",
+              "text": "My contribution",
               "level": 2
             }
           },
           {
-            "id": "yhrFChsgAy",
+            "id": "HO4eKUoRyw",
             "type": "paragraph",
             "data": {
-              "text": "Board:&nbsp;Adafruit Feather RP2040 Prop-Maker running CircuitPython 10Power:&nbsp;A 3.7 V LiPo battery plugs into the Feather's JST connector, with an on/off switch. The sensor, ring and strip are powered from the&nbsp;BAT&nbsp;pin, because the USB pin has no power when the board runs on battery.Body:&nbsp;A cardboard tent with moon and star cut-outs that let the light shine through."
+              "text": "This was my own project for Desert Media Art. I built the cardboard tent, wired all the electronics, wrote the CircuitPython code and tested each part until the tent worked on battery."
             }
           },
           {
-            "id": "ymfWV-0V0z",
+            "id": "R6Sny6rQ3t",
             "type": "paragraph",
+            "draft": true,
             "data": {
-              "text": "Wiring"
+              "text": "TO ADD: Check this is right. If anyone helped (for example with the song or the tent), say who and what they did."
+            }
+          },
+          {
+            "id": "CGCla8Ldkk",
+            "type": "gallery",
+            "data": {
+              "images": [
+                {
+                  "url": "assets/media/disco-house-build.jpg",
+                  "caption": "The servo and disco ball mounted inside the tent"
+                },
+                {
+                  "url": "assets/media/disco-house-wiring.jpg",
+                  "caption": "Wiring the Feather, ring and sensors"
+                }
+              ],
+              "caption": "Building it"
+            }
+          },
+          {
+            "id": "5GE35XKUSF",
+            "type": "header",
+            "data": {
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "NKlUvZr6Bm",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Board:</b> Adafruit Feather RP2040 Prop-Maker running CircuitPython 10",
+                "<b>Sensing:</b> HC-SR04 ultrasonic sensor for the gate, a photocell for the room light",
+                "<b>Output:</b> a 12-LED NeoPixel ring, an 8-LED RGBW strip, a servo for the disco ball, and a speaker on the Prop-Maker’s built-in amplifier",
+                "<b>Power:</b> a 3.7 V LiPo battery with an on/off switch. The sensor, ring and strip run from the BAT pin, because the USB pin has no power on battery",
+                "<b>Body:</b> a cardboard tent with moon and star cut-outs that let the light shine through"
+              ]
+            }
+          },
+          {
+            "id": "KMHlsIuItX",
+            "type": "image",
+            "data": {
+              "caption": "",
+              "withBorder": false,
+              "withBackground": false,
+              "stretched": false,
+              "file": {
+                "url": "assets/media/disco-house-schematic-8aaff9.png"
+              }
+            }
+          },
+          {
+            "id": "f7s7vpwi7z",
+            "type": "header",
+            "data": {
+              "text": "Wiring",
+              "level": 3
             }
           },
           {
@@ -461,53 +478,10 @@
             }
           },
           {
-            "id": "nkb4wF9Hhz",
-            "type": "paragraph",
-            "data": {
-              "text": "Schematics:"
-            }
-          },
-          {
-            "id": "KMHlsIuItX",
-            "type": "image",
-            "data": {
-              "caption": "",
-              "withBorder": false,
-              "withBackground": false,
-              "stretched": false,
-              "file": {
-                "url": "assets/media/disco-house-schematic-8aaff9.png"
-              }
-            }
-          },
-          {
-            "id": "goka6dnzoB",
-            "type": "paragraph",
-            "data": {
-              "text": "Code I'm really proud of&nbsp;"
-            }
-          },
-          {
-            "id": "Dbr64rYfEg",
-            "type": "code",
-            "data": {
-              "language": "javascript",
-              "filename": "code.py",
-              "code": "repeat forever:\n    distance = read ultrasonic sensor\n    if distance > 15 cm:          # gate open\n        play party patterns on ring, swing servo, loop song\n    else:                         # gate closed\n        orange glow on ring, park servo in middle, stop music\n\n    light = read photocell\n    if room is bright:  strip = full white\n    else:               strip = flowing colours"
-            }
-          },
-          {
-            "id": "ytYdYHpp2O",
-            "type": "paragraph",
-            "data": {
-              "text": "This is the part of the code I’m most proud of. My ultrasonic sensor kept giving random readings because its pings bounced around inside the small tent, so I wrote this to calm it down. It takes the middle of the last five good readings, and it only opens or closes the party after five readings in a row agree. After this change, the tent stopped flickering and only reacted when someone really opened the gate."
-            }
-          },
-          {
-            "id": "WhyYtJ-9cW",
+            "id": "32y2RxvXVO",
             "type": "header",
             "data": {
-              "text": "5. Problems I hit and how I fixed them",
+              "text": "Challenges and what I learned",
               "level": 2
             }
           },
@@ -547,6 +521,29 @@
             }
           },
           {
+            "id": "goka6dnzoB",
+            "type": "paragraph",
+            "data": {
+              "text": "Code I'm really proud of&nbsp;"
+            }
+          },
+          {
+            "id": "Dbr64rYfEg",
+            "type": "code",
+            "data": {
+              "language": "javascript",
+              "filename": "code.py",
+              "code": "repeat forever:\n    distance = read ultrasonic sensor\n    if distance > 15 cm:          # gate open\n        play party patterns on ring, swing servo, loop song\n    else:                         # gate closed\n        orange glow on ring, park servo in middle, stop music\n\n    light = read photocell\n    if room is bright:  strip = full white\n    else:               strip = flowing colours"
+            }
+          },
+          {
+            "id": "ytYdYHpp2O",
+            "type": "paragraph",
+            "data": {
+              "text": "This is the part of the code I’m most proud of. My ultrasonic sensor kept giving random readings because its pings bounced around inside the small tent, so I wrote this to calm it down. It takes the middle of the last five good readings, and it only opens or closes the party after five readings in a row agree. After this change, the tent stopped flickering and only reacted when someone really opened the gate."
+            }
+          },
+          {
             "id": "Jd___pryc8",
             "type": "paragraph",
             "data": {
@@ -554,10 +551,10 @@
             }
           },
           {
-            "id": "vDMS5Hu68M",
+            "id": "uVlmoYh3So",
             "type": "header",
             "data": {
-              "text": "6. Next steps",
+              "text": "Next steps",
               "level": 2
             }
           },
@@ -597,7 +594,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Interactive installation"
     },
     {
       "id": "graphloc",
@@ -779,7 +777,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Research · AI"
     },
     {
       "id": "aircraft-belt-defects",
@@ -984,7 +983,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Machine learning"
     },
     {
       "id": "ai-news-intelligence",
@@ -1189,7 +1189,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "NLP · Full stack"
     },
     {
       "id": "wisp",
@@ -1312,7 +1313,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "AI agent"
     },
     {
       "id": "air-harp",
@@ -1351,33 +1353,10 @@
         "version": "2.31.7",
         "blocks": [
           {
-            "id": "5iXvuy9i2V",
+            "id": "Sp2NncgUbh",
             "type": "header",
             "data": {
-              "text": "Air Harp",
-              "level": 2
-            }
-          },
-          {
-            "id": "CUwauvUuuB",
-            "type": "paragraph",
-            "data": {
-              "text": "An instrument you play in empty air. There are no strings, only invisible notes you reach with your hand."
-            }
-          },
-          {
-            "id": "16HmrWxPDQ",
-            "type": "embed",
-            "data": {
-              "url": "https://youtu.be/O54t6hdv6xA",
-              "caption": ""
-            }
-          },
-          {
-            "id": "JGBQk7w7eh",
-            "type": "header",
-            "data": {
-              "text": "1. The idea",
+              "text": "About the project",
               "level": 2
             }
           },
@@ -1389,35 +1368,6 @@
             }
           },
           {
-            "id": "2JJYTGpF9o",
-            "type": "paragraph",
-            "data": {
-              "text": "The frame hangs from a strap around my neck, so I can hold it in front of my body and perform with it like a real instrument. The sound plays through Ableton Live, so the same movements can sound like a harp, a synth or any other instrument."
-            }
-          },
-          {
-            "id": "17TODmmWm_",
-            "type": "header",
-            "data": {
-              "text": "2. The concept",
-              "level": 2
-            }
-          },
-          {
-            "id": "0tAtvesW_A",
-            "type": "paragraph",
-            "data": {
-              "text": "The Air Harp changes the relationship between the body and sound."
-            }
-          },
-          {
-            "id": "FykSzmOJik",
-            "type": "paragraph",
-            "data": {
-              "text": "Most instruments ask you to press a key or touch a string. This one asks you to play empty space. The strings are still there, but you can't see them. I know where each note is because of how my hand moves and what my body remembers, not because of anything I can see. Playing it becomes about movement and memory more than sight."
-            }
-          },
-          {
             "id": "KyECzBb0iI",
             "type": "paragraph",
             "data": {
@@ -1425,18 +1375,26 @@
             }
           },
           {
-            "id": "dCGb5eYk5b",
-            "type": "paragraph",
+            "id": "8nHDj1lbLi",
+            "type": "header",
             "data": {
-              "text": "That creates the main design challenge. If the strings are invisible, how does the audience follow the performance? I'm answering that with light and visuals that react the moment a note plays, so the hidden instrument becomes readable without becoming visible."
+              "text": "How it works",
+              "level": 2
             }
           },
           {
-            "id": "-SiQPy5cKg",
-            "type": "header",
+            "id": "16HmrWxPDQ",
+            "type": "embed",
             "data": {
-              "text": "3. The interaction",
-              "level": 2
+              "url": "https://youtu.be/O54t6hdv6xA",
+              "caption": ""
+            }
+          },
+          {
+            "id": "2JJYTGpF9o",
+            "type": "paragraph",
+            "data": {
+              "text": "The frame hangs from a strap around my neck, so I can hold it in front of my body and perform with it like a real instrument. The sound plays through Ableton Live, so the same movements can sound like a harp, a synth or any other instrument."
             }
           },
           {
@@ -1521,17 +1479,46 @@
             }
           },
           {
-            "id": "YxeZFWonAr",
-            "type": "paragraph",
+            "id": "K3J23lXroO",
+            "type": "image",
             "data": {
-              "text": "Which sensor I reach decides the note, and how far my hand is decides the octave."
+              "file": {
+                "url": "assets/media/air-harp-system.png"
+              },
+              "caption": "The setup: the instrument sends its sensor readings to an Arduino, and Ableton Live on the computer plays the notes",
+              "withBorder": false,
+              "stretched": false,
+              "withBackground": false
             }
           },
           {
-            "id": "Sx_5JOqkO1",
+            "id": "4iG8sJ8MlW",
             "type": "header",
             "data": {
-              "text": "4. Technical implementation",
+              "text": "My contribution",
+              "level": 2
+            }
+          },
+          {
+            "id": "r9QRxzf6Mh",
+            "type": "paragraph",
+            "data": {
+              "text": "I came up with the idea and designed how you play it: which sensor plays which note, and how the distance of your hand picks the octave. I also worked out the wiring for the seven sensors and how the code reads them."
+            }
+          },
+          {
+            "id": "qpjIwKR5hT",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Was the Air Harp a solo project? Is the frame finished, or still a prototype? Add a photo of the real instrument and say who helped, if anyone."
+            }
+          },
+          {
+            "id": "CNQDCTa1EI",
+            "type": "header",
+            "data": {
+              "text": "Tools and technologies",
               "level": 2
             }
           },
@@ -1571,10 +1558,11 @@
             }
           },
           {
-            "id": "p-pBx6DrrL",
-            "type": "paragraph",
+            "id": "Qg0VUjnjYf",
+            "type": "header",
             "data": {
-              "text": "Wiring"
+              "text": "Wiring",
+              "level": 3
             }
           },
           {
@@ -1680,17 +1668,32 @@
             }
           },
           {
-            "id": "Hu2UVVft_t",
-            "type": "paragraph",
+            "id": "wXYdnXDHOF",
+            "type": "header",
             "data": {
-              "text": "Why the sensors ping one at a time:&nbsp;If two sensors ping together, they can hear each other's echoes and play the wrong note, so the code reads them in turn."
+              "text": "Challenges and what I learned",
+              "level": 2
             }
           },
           {
-            "id": "Iq36Vyne30",
+            "id": "hJbNjQvkMY",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>The sensors could hear each other.</b> If two sensors ping at the same time, one can catch the other’s echo and play the wrong note. So the code reads the seven sensors one at a time instead of all together."
+            }
+          },
+          {
+            "id": "pGi3VkKvyY",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>The audience can’t see the strings.</b> Lasers show the audience exactly where the notes are, but ultrasonic sensors hide them. That is what makes the instrument strange and interesting, but it also makes a performance hard to follow. My answer is light and visuals that react the moment a note plays, so the hidden instrument becomes readable without becoming visible."
+            }
+          },
+          {
+            "id": "PhkeSvEGsv",
             "type": "header",
             "data": {
-              "text": "5. Next steps",
+              "text": "Next steps",
               "level": 2
             }
           },
@@ -1720,7 +1723,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Physical computing"
     },
     {
       "id": "listening-vessels",
@@ -1755,25 +1759,25 @@
         "version": "2.31.7",
         "blocks": [
           {
-            "id": "r9wWhOH2Bn",
-            "type": "header",
-            "data": {
-              "text": "Listening Vessels",
-              "level": 2
-            }
-          },
-          {
-            "id": "wBeP7Vdk1v",
+            "id": "mywXQ0rn4P",
             "type": "paragraph",
             "data": {
-              "text": "Two parabolic dishes facing each other across an open space, so two people sitting far apart can hear one another. This is my capstone, and it is still in progress."
+              "text": "Richmond Agyenim-Boateng, with a groupmate · Capstone · <b>in progress</b>"
             }
           },
           {
-            "id": "okqULC6wjg",
+            "id": "lyApVduHHi",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Your groupmate’s name, if they are happy to be named."
+            }
+          },
+          {
+            "id": "sRF3hHge6N",
             "type": "header",
             "data": {
-              "text": "1. The idea",
+              "text": "About the project",
               "level": 2
             }
           },
@@ -1792,10 +1796,33 @@
             }
           },
           {
-            "id": "rJZrqO1waF",
+            "id": "dhW1OtKlNh",
             "type": "header",
             "data": {
-              "text": "2. My part",
+              "text": "How it works",
+              "level": 2
+            }
+          },
+          {
+            "id": "cvww2bgh7j",
+            "type": "paragraph",
+            "data": {
+              "text": "Two parabolic dishes face each other across an open space. A person sits at each one. When one person speaks into their dish, the curve sends the sound across the room, and the other dish gathers it right at the listener’s ear. So two strangers sitting far apart can hear each other clearly."
+            }
+          },
+          {
+            "id": "yDcQdekf3J",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Photos of the cardboard dish prototype and the midterm setup. A simple diagram of the two dishes and the sound path would help a lot here."
+            }
+          },
+          {
+            "id": "drXHygBsjG",
+            "type": "header",
+            "data": {
+              "text": "My contribution",
               "level": 2
             }
           },
@@ -1807,10 +1834,30 @@
             }
           },
           {
-            "id": "52qsAZET4Q",
+            "id": "T61HTiWDdh",
             "type": "header",
             "data": {
-              "text": "3. What the midterm critique showed us",
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "Of5DTvulDv",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Prototype:</b> cardboard ribs and petal-shaped sections lined with aluminium foil",
+                "<b>Next:</b> a full-size rib cut on the CNC machine, and fibreglass for one segment",
+                "<b>Exploring:</b> a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down"
+              ]
+            }
+          },
+          {
+            "id": "7IXY4Q8yfN",
+            "type": "header",
+            "data": {
+              "text": "Challenges and what I learned",
               "level": 2
             }
           },
@@ -1829,10 +1876,37 @@
             }
           },
           {
-            "id": "W1gzOmPpjR",
+            "id": "Cwipd8RDAI",
             "type": "header",
             "data": {
-              "text": "4. Next steps",
+              "text": "Updates",
+              "level": 2
+            }
+          },
+          {
+            "id": "lV550HvzX0",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Midterm:</b> built and tested the first cardboard dish, and got our first critique.",
+                "<b>Now:</b> preparing the CNC rib and fibreglass test, and learning how strangers open up to each other."
+              ]
+            }
+          },
+          {
+            "id": "xLWA48KQ0H",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Add a dated line here each time something changes (newest at the top)."
+            }
+          },
+          {
+            "id": "iDiHBh2vAu",
+            "type": "header",
+            "data": {
+              "text": "Next steps",
               "level": 2
             }
           },
@@ -1851,7 +1925,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Interactive installation"
     },
     {
       "id": "robotic-arm",
@@ -1915,10 +1990,10 @@
             }
           },
           {
-            "id": "lEr8kcQ47M",
+            "id": "nOAmz2rgpt",
             "type": "header",
             "data": {
-              "text": "1. The idea",
+              "text": "About the project",
               "level": 2
             }
           },
@@ -1927,21 +2002,6 @@
             "type": "paragraph",
             "data": {
               "text": "This project lets you control an industrial robotic arm with your bare hand. A webcam watches your hand, and the arm moves with it. There is no joystick, no controller and nothing to wear."
-            }
-          },
-          {
-            "id": "leyCd5jh75",
-            "type": "paragraph",
-            "data": {
-              "text": "Open your hand and the arm follows your wrist around the room. Close your hand into a fist and the arm swings to a set position, left or right depending on which hand you closed."
-            }
-          },
-          {
-            "id": "FrLEzrPSGk",
-            "type": "header",
-            "data": {
-              "text": "2. The concept",
-              "level": 2
             }
           },
           {
@@ -1959,11 +2019,18 @@
             }
           },
           {
-            "id": "i9l1LuZma7",
+            "id": "edrKYJfglP",
             "type": "header",
             "data": {
-              "text": "3. The interaction",
+              "text": "How it works",
               "level": 2
+            }
+          },
+          {
+            "id": "leyCd5jh75",
+            "type": "paragraph",
+            "data": {
+              "text": "Open your hand and the arm follows your wrist around the room. Close your hand into a fist and the arm swings to a set position, left or right depending on which hand you closed."
             }
           },
           {
@@ -2021,45 +2088,7 @@
             }
           },
           {
-            "id": "pbIIw41TUg",
-            "type": "header",
-            "data": {
-              "text": "4. Technical implementation",
-              "level": 2
-            }
-          },
-          {
-            "id": "hF9Fe2nZPk",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "<b>Language.</b> Python.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Hand tracking.</b> OpenCV reads the webcam, and MediaPipe Hands finds 21 points on each hand in every frame.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Robot.</b> A UFACTORY xArm, controlled over the network with the xArm Python SDK.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Three scripts.</b> <code>movement.py</code> follows the wrist, <code>rotation.py</code> matches the hand’s rotation, and <code>gesture.py</code> combines wrist following with the open and closed hand commands.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
-            }
-          },
-          {
-            "id": "a8dWugAa20",
+            "id": "eQotuVTbhO",
             "type": "header",
             "data": {
               "text": "How the hand becomes movement",
@@ -2099,11 +2128,11 @@
             }
           },
           {
-            "id": "41CwoVYwdf",
+            "id": "2ttSTHMW0w",
             "type": "header",
             "data": {
-              "text": "My role",
-              "level": 3
+              "text": "My contribution",
+              "level": 2
             }
           },
           {
@@ -2114,18 +2143,46 @@
             }
           },
           {
-            "id": "TxJmL4GWkT",
-            "type": "header",
+            "id": "4gvnTFFbLE",
+            "type": "paragraph",
             "data": {
-              "text": "Code I’m really proud of",
-              "level": 3
+              "text": "After the course, I rebuilt the project in my own repository so it is safer to run on a real arm. That version is described below."
             }
           },
           {
-            "id": "T1agM2yKPR",
+            "id": "3jW3pcDoZZ",
+            "type": "header",
+            "data": {
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "3SXK486rG2",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Language:</b> Python",
+                "<b>Hand tracking:</b> OpenCV reads the webcam, and MediaPipe Hands finds 21 points on each hand in every frame",
+                "<b>Robot:</b> a UFACTORY xArm with 7 joints, controlled over the network with the xArm Python SDK",
+                "<b>Testing:</b> pytest, with 56 tests that run on every push with GitHub Actions"
+              ]
+            }
+          },
+          {
+            "id": "QuvI3oq2J3",
+            "type": "header",
+            "data": {
+              "text": "Challenges and what I learned",
+              "level": 2
+            }
+          },
+          {
+            "id": "ZhLFaNcuA0",
             "type": "paragraph",
             "data": {
-              "text": "This is the mapping I built. The camera only knows where the wrist is in pixels, and the arm only understands joint angles. The function measures how far the wrist is from the centre of the image, scales that distance, and converts it into radians for the arm’s joints. Without it, the arm would have no way to follow a hand."
+              "text": "<b>Turning pixels into joint angles.</b> The camera only knows where the wrist is in pixels, and the arm only understands joint angles. This is the code I wrote to connect the two:"
             }
           },
           {
@@ -2138,40 +2195,61 @@
             }
           },
           {
-            "id": "A5nIsTsTEz",
+            "id": "T1agM2yKPR",
+            "type": "paragraph",
+            "data": {
+              "text": "This is the mapping I built. The camera only knows where the wrist is in pixels, and the arm only understands joint angles. The function measures how far the wrist is from the centre of the image, scales that distance, and converts it into radians for the arm’s joints. Without it, the arm would have no way to follow a hand."
+            }
+          },
+          {
+            "id": "vqDxF7OKO1",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>Making it safe and steady.</b> In the first version, small shakes of the hand made the arm jitter, and a real industrial arm can hurt someone if it moves suddenly. In my rebuild I changed a few things:"
+            }
+          },
+          {
+            "id": "sGeVVLViN9",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "It runs on a simulated arm by default. The real arm only moves with a special flag and a typed confirmation.",
+                "Every command passes through joint limits, speed and acceleration caps and a rate limit, with stop and emergency-stop buttons.",
+                "A One Euro filter smooths the hand points, and the gesture check uses hysteresis, so the arm stops flickering between open and closed.",
+                "<b>Clutch control:</b> an open palm engages, and a fist releases. The arm follows how your hand moves from that point, so it never jumps to where your hand is. Two hands in view means stop."
+              ]
+            }
+          },
+          {
+            "id": "rYcaBXo4ZA",
+            "type": "paragraph",
+            "data": {
+              "text": "The biggest lesson for me: with a robot, the interaction is not only about what feels natural. It also has to be safe when the tracking makes a mistake."
+            }
+          },
+          {
+            "id": "dhmO9HtwMd",
             "type": "header",
             "data": {
-              "text": "5. Next steps",
+              "text": "Next steps",
               "level": 2
             }
           },
           {
-            "id": "HojUOHXz7G",
+            "id": "SaDIJKnzsr",
             "type": "list",
             "data": {
               "style": "unordered",
-              "meta": {},
               "items": [
-                {
-                  "content": "<b>Add the gripper,</b> so pinching your fingers opens and closes the arm’s hand.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Use depth,</b> so moving your hand toward the camera moves the arm forward.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "<b>Smooth the movement,</b> so small shakes of the hand don’t make the arm jitter.",
-                  "meta": {},
-                  "items": []
-                }
+                "<b>Add the gripper,</b> so pinching your fingers opens and closes the arm’s hand.",
+                "<b>Use depth,</b> so moving your hand toward the camera moves the arm forward."
               ]
             }
           }
         ]
-      }
+      },
+      "label": "Robotics"
     },
     {
       "id": "voice-car",
@@ -2586,7 +2664,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Physical computing"
     },
     {
       "id": "syllabus-plus",
@@ -3013,7 +3092,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "UX design"
     },
     {
       "id": "campus-explorer",
@@ -3058,33 +3138,10 @@
         "version": "2.31.7",
         "blocks": [
           {
-            "id": "f6YUeC0ay7",
+            "id": "34HUcaIpE4",
             "type": "header",
             "data": {
-              "text": "Campus Explorer",
-              "level": 2
-            }
-          },
-          {
-            "id": "K5Y0vG8ovK",
-            "type": "paragraph",
-            "data": {
-              "text": "A way to stand inside NYU Abu Dhabi before you arrive."
-            }
-          },
-          {
-            "id": "NnngqdnEdv",
-            "type": "embed",
-            "data": {
-              "url": "https://youtu.be/f_FQeykDIjQ",
-              "caption": ""
-            }
-          },
-          {
-            "id": "Bk4rd-X6Jw",
-            "type": "header",
-            "data": {
-              "text": "1. The idea",
+              "text": "About the project",
               "level": 2
             }
           },
@@ -3096,32 +3153,10 @@
             }
           },
           {
-            "id": "BuEW5JPwIL",
-            "type": "paragraph",
-            "data": {
-              "text": "Anyone with a headset can visit the campus from anywhere in the world, without travelling to Abu Dhabi."
-            }
-          },
-          {
-            "id": "aJUHWScsiI",
-            "type": "header",
-            "data": {
-              "text": "2. The concept",
-              "level": 2
-            }
-          },
-          {
             "id": "kLoSWxMYCv",
             "type": "paragraph",
             "data": {
               "text": "Choosing a university often means choosing a place you have never seen. Many prospective students and their families can't visit a campus before they apply, because it is too far away or too expensive to travel there. They make one of the biggest decisions of their lives from photos and brochures."
-            }
-          },
-          {
-            "id": "2q2mzvCmGO",
-            "type": "paragraph",
-            "data": {
-              "text": "Campus Explorer tries to close that distance. A photo shows you a place, but VR puts you inside it. You can turn your head and see what is behind you, choose which way to walk, and get a feel for how big the spaces are and how they connect. The goal is the feeling of having been there."
             }
           },
           {
@@ -3132,11 +3167,19 @@
             }
           },
           {
-            "id": "6vCXBJ6oj7",
+            "id": "iDOeE1hn87",
             "type": "header",
             "data": {
-              "text": "3. The interaction",
+              "text": "How it works",
               "level": 2
+            }
+          },
+          {
+            "id": "NnngqdnEdv",
+            "type": "embed",
+            "data": {
+              "url": "https://youtu.be/f_FQeykDIjQ",
+              "caption": ""
             }
           },
           {
@@ -3172,24 +3215,10 @@
             }
           },
           {
-            "id": "C3adSCdGX_",
-            "type": "paragraph",
-            "data": {
-              "text": "Moving around campus:"
-            }
-          },
-          {
             "id": "ilgO5KuBmS",
             "type": "paragraph",
             "data": {
               "text": "Every scene shows arrows for forward, backward, left and right. Pointing the right-hand controller at an arrow and clicking it teleports you to the next location in that direction, so you choose your own path through campus the way you would on a real walk."
-            }
-          },
-          {
-            "id": "0NcS8azcFU",
-            "type": "paragraph",
-            "data": {
-              "text": "Learning about each place"
             }
           },
           {
@@ -3225,74 +3254,11 @@
             }
           },
           {
-            "id": "7NdFIEpuKS",
+            "id": "KmO4Vfq95N",
             "type": "header",
             "data": {
-              "text": "4. Technical implementation",
+              "text": "My contribution",
               "level": 2
-            }
-          },
-          {
-            "id": "Kl4H9dACft",
-            "type": "paragraph",
-            "data": {
-              "text": "Engine:&nbsp;Unity 2022.3.14f1, with scripts in C#"
-            }
-          },
-          {
-            "id": "XHUq_ZqiBC",
-            "type": "paragraph",
-            "data": {
-              "text": "Headset:&nbsp;Meta Quest 2, Quest Pro and Quest 3"
-            }
-          },
-          {
-            "id": "aJJY4S9_66",
-            "type": "paragraph",
-            "data": {
-              "text": "Images:&nbsp;High-quality 360° panoramic photographs of key campus locations"
-            }
-          },
-          {
-            "id": "annP5LTl9r",
-            "type": "paragraph",
-            "data": {
-              "text": "Movement:&nbsp;Teleportation scripts that link each scene to its neighbours through directional arrows"
-            }
-          },
-          {
-            "id": "fpgGAFsn-U",
-            "type": "paragraph",
-            "data": {
-              "text": "Narration:&nbsp;AI-generated voice descriptions for important landmarks"
-            }
-          },
-          {
-            "id": "mo88HL9bep",
-            "type": "paragraph",
-            "data": {
-              "text": "Accessibility:&nbsp;Audio descriptions and text boxes at key locations"
-            }
-          },
-          {
-            "id": "Z8iVZFCznW",
-            "type": "paragraph",
-            "data": {
-              "text": "How the scenes connect:&nbsp;"
-            }
-          },
-          {
-            "id": "2mXXXKQ4Ff",
-            "type": "paragraph",
-            "data": {
-              "text": "Each location is its own 360° scene. The arrows in a scene point to the locations next to it, so the whole tour works like a map of connected places. Moving forward from one scene and then backward returns you to where you started, just like walking on campus."
-            }
-          },
-          {
-            "id": "2Se4YhFy9H",
-            "type": "paragraph",
-            "data": {
-              "text": "My role:"
             }
           },
           {
@@ -3310,10 +3276,64 @@
             }
           },
           {
-            "id": "u1UXwBNQPM",
+            "id": "l7bUJ2sy5Z",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Was this a solo or group project? If others helped (narration, UI, testing), say who did what."
+            }
+          },
+          {
+            "id": "YuDEbrPk4E",
             "type": "header",
             "data": {
-              "text": "5. Next steps",
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "doO0Vb6Zmr",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "<b>Engine:</b> Unity 2022.3.14f1, with scripts in C#",
+                "<b>Headset:</b> Meta Quest 2, Quest Pro and Quest 3",
+                "<b>Images:</b> 360° panoramic photos of key campus locations, taken by me",
+                "<b>Movement:</b> teleport scripts that link each scene to its neighbours through arrows",
+                "<b>Narration:</b> AI-generated voice descriptions for important places, with matching text boxes"
+              ]
+            }
+          },
+          {
+            "id": "2mXXXKQ4Ff",
+            "type": "paragraph",
+            "data": {
+              "text": "Each location is its own 360° scene. The arrows in a scene point to the locations next to it, so the whole tour works like a map of connected places. Moving forward from one scene and then backward returns you to where you started, just like walking on campus."
+            }
+          },
+          {
+            "id": "lf842ncljR",
+            "type": "header",
+            "data": {
+              "text": "Challenges and what I learned",
+              "level": 2
+            },
+            "draft": true
+          },
+          {
+            "id": "Hvc05peqzm",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: One or two real problems you hit (for example lining up the 360° photos, or making the arrows feel natural) and how you solved them."
+            }
+          },
+          {
+            "id": "XCp8Hjx1UL",
+            "type": "header",
+            "data": {
+              "text": "Next steps",
               "level": 2
             }
           },
@@ -3343,7 +3363,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "VR & immersive"
     },
     {
       "id": "learnai",
@@ -3777,7 +3798,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "AI tool"
     },
     {
       "id": "echoes-of-place",
@@ -3824,10 +3846,10 @@
             }
           },
           {
-            "id": "rJIBWTiGdw",
+            "id": "IBFXDBIsVw",
             "type": "header",
             "data": {
-              "text": "1. The idea",
+              "text": "About the project",
               "level": 2
             }
           },
@@ -3846,51 +3868,10 @@
             }
           },
           {
-            "id": "kH3ggXfiT8",
-            "type": "header",
-            "data": {
-              "text": "My role",
-              "level": 3
-            }
-          },
-          {
-            "id": "8phungMGI6",
+            "id": "rxdvsilxDW",
             "type": "paragraph",
             "data": {
-              "text": "I built the digital installation: the visuals that play in the dark room alongside the sound, such as the audio waveforms and photos of the site."
-            }
-          },
-          {
-            "id": "9ikWivJXSm",
-            "type": "header",
-            "data": {
-              "text": "2. The concept",
-              "level": 2
-            }
-          },
-          {
-            "id": "yB6vQudPKq",
-            "type": "list",
-            "data": {
-              "style": "unordered",
-              "meta": {},
-              "items": [
-                {
-                  "content": "A sound-based exploration of how spaces hold emotional memory.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "It combines ambient sounds and reflections recorded at a real site.",
-                  "meta": {},
-                  "items": []
-                },
-                {
-                  "content": "It encourages listeners to re-experience familiar spaces through sound.",
-                  "meta": {},
-                  "items": []
-                }
-              ]
+              "text": "<b>[murmur]</b> by James Roussel, Shawn Micallef and Gabe Sawhney was a public sound project in Toronto. Signs at specific locations showed a phone number. When people called, they heard recorded memories from others who had been in that exact spot."
             }
           },
           {
@@ -3907,10 +3888,10 @@
             }
           },
           {
-            "id": "2jOnMgZlpz",
+            "id": "uTJ6qcjlZb",
             "type": "header",
             "data": {
-              "text": "3. The experience",
+              "text": "How it works",
               "level": 2
             }
           },
@@ -3942,25 +3923,79 @@
             }
           },
           {
-            "id": "7Az4izMC45",
+            "id": "fWT6Jj6iQV",
             "type": "header",
             "data": {
-              "text": "4. Inspiration",
+              "text": "My contribution",
               "level": 2
             }
           },
           {
-            "id": "rxdvsilxDW",
+            "id": "8phungMGI6",
             "type": "paragraph",
             "data": {
-              "text": "<b>[murmur]</b> by James Roussel, Shawn Micallef and Gabe Sawhney was a public sound project in Toronto. Signs at specific locations showed a phone number. When people called, they heard recorded memories from others who had been in that exact spot."
+              "text": "I built the digital installation: the visuals that play in the dark room alongside the sound, such as the audio waveforms and photos of the site."
             }
           },
           {
-            "id": "yJQpvUyPzL",
+            "id": "O5yhO7adRV",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: What did Areeba do? Which site did you record, and who did the recording?"
+            }
+          },
+          {
+            "id": "rItghwUXc4",
             "type": "header",
             "data": {
-              "text": "5. Intention",
+              "text": "Tools and technologies",
+              "level": 2
+            }
+          },
+          {
+            "id": "UcpJOBZHho",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Field recording",
+                "Sound design",
+                "Projected visuals: audio waveforms and photos of the site",
+                "Headphones, paper notes and a wall to pin them on"
+              ]
+            }
+          },
+          {
+            "id": "ZBE120LB2q",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: Which software did you use for the visuals and the sound (for example TouchDesigner, p5.js, Audacity)?"
+            }
+          },
+          {
+            "id": "8BE9JXHdnr",
+            "type": "header",
+            "data": {
+              "text": "Challenges and what I learned",
+              "level": 2
+            },
+            "draft": true
+          },
+          {
+            "id": "YR9ETO0U5d",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: One real challenge (for example syncing visuals with sound, or getting people to write their reactions) and what you learned."
+            }
+          },
+          {
+            "id": "kXcnjHIa3l",
+            "type": "header",
+            "data": {
+              "text": "What we wanted to find out",
               "level": 2
             }
           },
@@ -3997,7 +4032,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Sound installation"
     },
     {
       "id": "forming-presence",
@@ -4316,7 +4352,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Exhibition"
     },
     {
       "id": "a-noizzz",
@@ -4531,7 +4568,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Creative coding"
     },
     {
       "id": "biocalm",
@@ -4832,7 +4870,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Installation concept"
     },
     {
       "id": "confined-intelligence",
@@ -5020,7 +5059,8 @@
             }
           }
         ]
-      }
+      },
+      "label": "Creative coding"
     }
   ],
   "process": {
@@ -5029,5 +5069,25 @@
     "steps": "Notice | I start with a small moment between a person and a thing, like opening a gate, reaching out a hand or sitting down. | *Disco House* began with one question. What should a tent do when someone opens its door?\nPrototype | I build the cheapest version that works, usually cardboard, foil, tape and a microcontroller, so I can learn from it the same week. | Our first *Listening Vessels* dish was eight cardboard ribs and eight petals lined with aluminium foil.\nTest | I put it in front of people and watch what they actually do, not what I expected them to do. | At our capstone midterm, people felt uncomfortable facing each other, and our guiding questions made talking feel like an interview.\nRefine | I fix what broke, in the hardware, the code or the interaction itself, and then test again. | Echoes inside *Disco House* started the party with the gate shut, so the tent now takes five readings and waits until they agree."
   },
   "skills": "Languages | Python, JavaScript, TypeScript, C++, C#, SQL, HTML/CSS\nMachine learning & NLP | scikit-learn, PyTorch, spaCy, LightGBM, CatBoost, NetworkX, OpenCV, MediaPipe, OpenAI API\nWeb & back end | React, Node.js, Express, FastAPI, Django, Wagtail, REST APIs\nTools & databases | PostgreSQL, MongoDB, Nginx, Git, GitHub Actions, pytest, Vercel, Streamlit\nPhysical computing | Arduino, CircuitPython, Feather RP2040, Sensors, NeoPixels, Servos, Motor drivers\nDesign & prototyping | Figma, Wireframing, Cardboard prototyping, Photoshop, Illustrator, Premiere Pro\nCreative coding | p5.js, TouchDesigner, Unity, Ableton Live",
-  "experience": "2023 – 2027 | B.A. Interactive Media, Minor in Computer Science | NYU Abu Dhabi | Coursework includes Data Structures, Algorithms, Computer Systems Organization, Discrete Mathematics and Agile Software Development & DevOps. Young Achievers Foundation Ghana Scholar. Includes a study-away semester in New York, where I took Designing Interfaces for Live Performance at NYU Tisch.\n2026 – now | Founder | Wisp | I’m building a pre-launch AI coding agent that turns plain-language requests in Slack, WhatsApp and iMessage into reviewable pull requests. I built the pipeline that reads the repo, writes the code and opens the PR, with mandatory human approval, and I’ve used it to ship merged PRs on my own repositories.\nSep 2026 – now | Communications Assistant & Social Media Ambassador | NYU Abu Dhabi Athletics | I film, photograph and edit Reels, Stories and campaign graphics for NYU Abu Dhabi’s official athletics channels.\n2026 | Team member, AI for Smart Maintenance | UAE Ministry of Industry and Advanced Technology | Selected to represent NYU Abu Dhabi. Our team built a model that predicts aircraft belt defects, plus AI agents that draft work orders for a person to approve.\nJun – Aug 2025 | Software Engineer Intern | Techtopia Ghana | I rebuilt responsive web views in React, HTML and CSS, raising interface performance by a reported 15%, and shipped back-end features and REST API integrations in Node.js, Express and MongoDB for a live online store and a data analytics dashboard.\nNov – Dec 2024 | Student Web Developer | NYU Abu Dhabi | I delivered a live production website end to end in Django and Wagtail, deployed on PostgreSQL, Nginx and Gunicorn.\nJun – Aug 2024 | IT Intern | Young Achievers Foundation Ghana | I audited and fixed the foundation’s website for speed and mobile, led content migration during a full redesign, and took more than 20 first-time coders to finished projects through Python and Scratch lessons I designed and taught.\n2024 – now | Tutor & Mentor | Young Achievers Foundation Ghana | I tutor and mentor more than 30 students in Ghana."
+  "experience": "2023 – 2027 | B.A. Interactive Media, Minor in Computer Science | NYU Abu Dhabi | Coursework includes Data Structures, Algorithms, Computer Systems Organization, Discrete Mathematics and Agile Software Development & DevOps. Young Achievers Foundation Ghana Scholar. Includes a study-away semester in New York, where I took Designing Interfaces for Live Performance at NYU Tisch.\n2026 – now | Founder | Wisp | I’m building a pre-launch AI coding agent that turns plain-language requests in Slack, WhatsApp and iMessage into reviewable pull requests. I built the pipeline that reads the repo, writes the code and opens the PR, with mandatory human approval, and I’ve used it to ship merged PRs on my own repositories.\nSep 2026 – now | Communications Assistant & Social Media Ambassador | NYU Abu Dhabi Athletics | I film, photograph and edit Reels, Stories and campaign graphics for NYU Abu Dhabi’s official athletics channels.\n2026 | Team member, AI for Smart Maintenance | UAE Ministry of Industry and Advanced Technology | Selected to represent NYU Abu Dhabi. Our team built a model that predicts aircraft belt defects, plus AI agents that draft work orders for a person to approve.\nJun – Aug 2025 | Software Engineer Intern | Techtopia Ghana | I rebuilt responsive web views in React, HTML and CSS, raising interface performance by a reported 15%, and shipped back-end features and REST API integrations in Node.js, Express and MongoDB for a live online store and a data analytics dashboard.\nNov – Dec 2024 | Student Web Developer | NYU Abu Dhabi | I delivered a live production website end to end in Django and Wagtail, deployed on PostgreSQL, Nginx and Gunicorn.\nJun – Aug 2024 | IT Intern | Young Achievers Foundation Ghana | I audited and fixed the foundation’s website for speed and mobile, led content migration during a full redesign, and took more than 20 first-time coders to finished projects through Python and Scratch lessons I designed and taught.\n2024 – now | Tutor & Mentor | Young Achievers Foundation Ghana | I tutor and mentor more than 30 students in Ghana.",
+  "reviewer": {
+    "intro": "I’m a creative technologist from Ghana. I build interactive objects, installations and tools that sense what people do and respond to them. I prototype with cardboard, sensors and code, and I keep testing until they make sense to someone other than me.",
+    "study": "B.A. Interactive Media, Minor in Computer Science · NYU Abu Dhabi · Class of 2027",
+    "areas": [
+      "Physical computing",
+      "Human–computer interaction",
+      "Creative coding",
+      "Robotics & sensing",
+      "VR & immersive",
+      "Interactive installations"
+    ],
+    "selected": [
+      "disco-house",
+      "robotic-arm",
+      "air-harp",
+      "campus-explorer",
+      "echoes-of-place",
+      "listening-vessels"
+    ]
+  }
 }

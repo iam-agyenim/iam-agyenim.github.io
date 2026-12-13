@@ -106,7 +106,13 @@ window.DOC = (() => {
     }
   }
 
-  const blocks = (p) => ((p.doc && p.doc.blocks) || []).map(block).join('');
+  // Blocks marked draft are notes to myself ("TO ADD: …"). They show on my own
+  // computer (localhost) so I can see what is missing, never on the live site.
+  const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  const blocks = (p) => ((p.doc && p.doc.blocks) || [])
+    .filter((b) => !(b && b.draft) || LOCAL)
+    .map((b) => (b && b.draft ? `<div class="doc-draft">${block(b)}</div>` : block(b)))
+    .join('');
 
   /* -------------------------------------------------------- behaviour */
   function wire(scope, lightbox) {

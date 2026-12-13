@@ -151,6 +151,8 @@
     const t = e.target.closest('[data-open]');
     if (t) { e.preventDefault(); open(t.dataset.open); return; }
     if (e.target.closest('[data-close-simple]')) closeSimple();
+    const to = e.target.closest('[data-scroll-to]');
+    if (to) { const el = document.getElementById(to.dataset.scrollTo); if (el) el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' }); }
   });
 
   function open(id) {
@@ -784,24 +786,37 @@
     const about = D.about || {};
     const exp = lines(D.experience).map(cells);
     const skills = lines(D.skills).map(cells);
+    const rv = D.reviewer || {};
+    const study = rv.study || ((exp.find(([, role]) => /^b\.?a\.?|^b\.?s\.?|degree|bachelor/i.test(role || '')) || [])[1] || '');
+    const social = (contact.links || []).filter((l) => !/^cv$|résumé|resume/i.test(l.label));
     $('#simple-page').innerHTML = `
       <header class="s-head">
         <h1>${esc(site.firstName)} ${esc(site.lastName)}</h1>
-        <p class="s-role">${esc((site.roles || []).join(' · '))}</p>
-        <p class="muted">${esc(site.places || '')}</p>
-        <p class="s-status"><i aria-hidden="true"></i>${esc(contact.text || '')}</p>
-        <p class="s-links"><a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>${(contact.links || []).filter((l) => !/^cv$|résumé|resume/i.test(l.label)).map((l) => `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')}</p>
+        <p class="s-intro">${rich(rv.intro || site.intro || '')}</p>
+        ${study ? `<p class="s-study"><span class="mono">Studying</span> ${esc(study)}</p>` : ''}
+        ${(rv.areas || []).length ? `<ul class="s-areas" aria-label="Areas I work in">${rv.areas.map((a) => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
+        <div class="s-actions">
+          <button type="button" class="btn" data-scroll-to="s-work">See my projects ↓</button>
+          ${CV ? `<a class="btn ghost" href="${esc(CV)}" target="_blank" rel="noopener">Résumé (PDF)</a>` : ''}
+          <a class="btn ghost" href="mailto:${esc(contact.email)}">Email me</a>
+        </div>
+        <p class="s-links">${social.map((l) => `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')}<span class="muted">${esc(site.places || '')}</span></p>
       </header>
-      <section><h2 class="kicker">About</h2>${paras(about.text).map((t) => `<p>${rich(t)}</p>`).join('')}</section>
+      <section id="s-work">
+        <h2 class="kicker">Projects</h2>
+        <p class="pw-hint mono">Click a project to preview it.</p>
+        <div id="s-browser"></div>
+      </section>
+      <section><h2 class="kicker">About</h2>${paras(about.text).map((t) => `<p>${rich(t)}</p>`).join('')}
+        <p class="s-status"><i aria-hidden="true"></i>${esc(contact.text || '')}</p>
+      </section>
       <section><h2 class="kicker">Experience &amp; education</h2>
         ${exp.map(([when, role, org, line]) => `<div class="s-item"><p><b>${esc(role)}</b>${org ? ` · ${esc(org)}` : ''}</p><p class="mono muted">${esc(when)}</p>${line ? `<p>${rich(line)}</p>` : ''}</div>`).join('')}
-      </section>
-      <section><h2 class="kicker">Projects</h2>
-        ${projects.map((p) => `<div class="s-item"><p><button type="button" class="link" data-open="p/${esc(p.id)}"><b>${esc(p.title)}</b></button> <span class="muted">· ${esc(p.meta || '')}</span></p><p>${rich(p.pitch || '')}</p>${(p.tools || []).length ? `<p class="mono muted small">${p.tools.map(esc).join(' · ')}</p>` : ''}</div>`).join('')}
       </section>
       <section><h2 class="kicker">Skills</h2>
         ${skills.map(([g, l]) => `<p><b>${esc(g)}:</b> ${esc(l)}</p>`).join('')}
       </section>`;
+    window.ProjectBrowser($('#s-browser'), { projects, categories: D.categories || [], selected: rv.selected || [] });
     $('#simple').hidden = false;
     $('#simple').scrollTop = 0;
     document.body.classList.add('simple-on');
