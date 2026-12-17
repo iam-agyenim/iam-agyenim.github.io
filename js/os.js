@@ -333,19 +333,20 @@
       </div>
       <h4 class="kicker">Concept</h4>
       ${paras(c.concept).map((t) => `<p>${rich(t)}</p>`).join('')}
+      ${(c.photos || []).length ? `<h4 class="kicker">Documentation</h4><div class="doc cap-doc">${window.DOC.blocks({ doc: { blocks: [{ type: 'gallery', data: { images: c.photos } }] } })}</div>` : ''}
       <h4 class="kicker">How it developed</h4>
       <ol class="steps">
         ${(c.steps || []).map((st, n) => `
           <li>
             <span class="step-n mono">0${n + 1}</span>
-            <div><h4>${esc(st.title)}</h4><p>${rich(st.text)}</p>${out(st.url, 'Blog post', 'link')}</div>
+            <div><h4>${esc(st.title)}</h4><p>${rich(st.text)}</p>${st.url ? out(st.url, 'Blog post', 'link') : ''}</div>
           </li>`).join('')}
       </ol>
       <h4 class="kicker">Research</h4>
       <p>${rich(c.research || '')}</p>
       ${c.researchUrl ? `<p>${out(c.researchUrl, 'My research question and sources', 'link')}</p>` : ''}`;
   }
-  function capstoneApp(body) { body.innerHTML = `<div class="pad txt">${capstoneHTML()}</div>`; }
+  function capstoneApp(body) { body.innerHTML = `<div class="pad txt">${capstoneHTML()}</div>`; window.DOC.wire(body, lightbox); }
 
   /* ======================================================== projects */
   function thumb(p) {
@@ -848,6 +849,7 @@
         ${skills.map(([g, l]) => `<p><b>${esc(g)}:</b> ${esc(l)}</p>`).join('')}
       </section>`;
     window.ProjectBrowser($('#s-browser'), { projects, categories: D.categories || [], selected: rv.selected || [] });
+    window.DOC.wire($('#s-capstone'), lightbox);
     $('#simple').hidden = false;
     $('#simple').scrollTop = 0;
     document.body.classList.add('simple-on');

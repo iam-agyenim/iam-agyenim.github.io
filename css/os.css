@@ -378,6 +378,14 @@ body.simple-on .win[data-layer="desk"] { visibility: hidden; }
 .doc-gallery-grid { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .doc-gallery.n3 .doc-gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .doc-gallery.n1 .doc-gallery-grid { grid-template-columns: 1fr; }
+/* Tall phone clips, with any photos beside them cropped to match. */
+.doc-gallery-grid video { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px; background: #10121f; }
+.doc .has-clips .doc-gallery-grid img { aspect-ratio: 3 / 4; object-fit: cover; }
+.cap-doc .doc-gallery { margin: 10px 0 0; }
+@media (max-width: 560px) {
+  .doc-gallery.has-clips .doc-gallery-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+  .doc-gallery.has-clips .doc-gallery-grid > div { flex: 0 0 68%; scroll-snap-align: start; }
+}
 .doc-gallery-grid img { aspect-ratio: 1; object-fit: contain; background: var(--win-solid); border: 1px solid var(--line); }
 .doc-code { background: #10121f; border-radius: 11px; overflow: hidden; }
 .doc-code-bar { display: flex; justify-content: space-between; align-items: center; padding: 7px 12px; color: #9aa3c2; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }

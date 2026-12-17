@@ -40,6 +40,9 @@ window.DOC = (() => {
   const caption = (c) => (c && String(c).replace(/<[^>]*>/g, '').trim() ? `<figcaption>${clean(c)}</figcaption>` : '');
   const img = (url, alt = '') => `<img src="${esc(safeUrl(url))}" alt="${esc(String(alt).replace(/<[^>]*>/g, ''))}" loading="lazy" data-zoom />`;
 
+  // A video file in a gallery plays in place. Its poster is the .jpg of the same name.
+  const clip = (url, label = '') => `<video src="${esc(safeUrl(url))}" poster="${esc(safeUrl(String(url).replace(/\.\w+(\?.*)?$/, '.jpg')))}" aria-label="${esc(String(label).replace(/<[^>]*>/g, ''))}" controls muted loop playsinline preload="metadata"></video>`;
+
   function list(items = [], style = 'unordered') {
     const tag = style === 'ordered' ? 'ol' : 'ul';
     const cls = style === 'checklist' ? ' class="checklist"' : '';
@@ -75,7 +78,7 @@ window.DOC = (() => {
       case 'gallery': {
         const imgs = (d.images || []).filter((x) => x && x.url);
         if (!imgs.length) return '';
-        return `<figure class="doc-gallery n${Math.min(imgs.length, 4)}"><div class="doc-gallery-grid">${imgs.map((x) => `<div>${img(x.url, x.caption)}${x.caption ? `<span class="mono">${esc(x.caption)}</span>` : ''}</div>`).join('')}</div>${caption(d.caption)}</figure>`;
+        return `<figure class="doc-gallery n${Math.min(imgs.length, 4)}${imgs.some((x) => isVideoFile(x.url)) ? ' has-clips' : ''}"><div class="doc-gallery-grid">${imgs.map((x) => `<div>${isVideoFile(x.url) ? clip(x.url, x.caption) : img(x.url, x.caption)}${x.caption ? `<span class="mono">${esc(x.caption)}</span>` : ''}</div>`).join('')}</div>${caption(d.caption)}</figure>`;
       }
       case 'code': {
         if (!d.code) return '';

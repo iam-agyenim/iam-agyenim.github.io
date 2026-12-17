@@ -96,15 +96,15 @@
       "pitch": "Two parabolic dishes across a room, so two strangers can hear each other clearly without sitting face to face.",
       "howTitle": "How I’m making it",
       "how": [
-        "I built our first dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil. Then I 3D-printed a small, more accurate dish and saw the sound spike at its focal point. Full-size ribs are next."
+        "I built our first dish from cardboard and aluminium foil, then 3D-printed a small, more accurate one and saw the sound spike at its focal point. Now we have a full-size dish that a person can sit at, with a plywood frame, wire mesh and brown paper."
       ],
       "tools": [
-        "Cardboard",
-        "Aluminium foil",
+        "Plywood",
+        "Wire mesh",
+        "Brown paper",
         "Tinkercad",
         "3D printing",
-        "CNC (next)",
-        "Mesh and spray foam (next)"
+        "Cardboard and foil"
       ],
       "links": [
         {
@@ -114,10 +114,10 @@
       ],
       "media": {
         "art": "dish",
-        "image": "",
+        "image": "assets/media/vessels-cover.jpg",
         "video": "",
         "embed": "",
-        "alt": ""
+        "alt": "A person sitting at the full-size listening dish, seen from behind"
       },
       "piece": null,
       "doc": {
@@ -177,11 +177,70 @@
             }
           },
           {
-            "id": "yDcQdekf3J",
+            "id": "bDquq4Ny0P",
+            "type": "gallery",
+            "data": {
+              "images": [
+                {
+                  "url": "assets/media/vessels-sitting.mp4",
+                  "caption": "Sitting at the full-size dish"
+                },
+                {
+                  "url": "assets/media/vessels-close.mp4",
+                  "caption": "Listening close to the dish"
+                },
+                {
+                  "url": "assets/media/vessels-room.mp4",
+                  "caption": "The dish from across the room"
+                }
+              ]
+            }
+          },
+          {
+            "id": "Re7plJFqZL",
             "type": "paragraph",
             "draft": true,
             "data": {
-              "text": "TO ADD: Photos of the cardboard dish prototype and the midterm setup. A simple diagram of the two dishes and the sound path would help a lot here."
+              "text": "TO ADD: Photos of the cardboard dish and the midterm booth."
+            }
+          },
+          {
+            "id": "NVqzIqFAJe",
+            "type": "header",
+            "data": {
+              "text": "Building the full-size dish",
+              "level": 2
+            }
+          },
+          {
+            "id": "ey4bJvP1BR",
+            "type": "paragraph",
+            "data": {
+              "text": "The full-size dish has a round plywood frame with two curved ribs crossing inside it. We stretched wire mesh over the ribs to make the curve, then covered it with pieces of brown paper to make a surface that can reflect sound."
+            }
+          },
+          {
+            "id": "pYqlFQrIf4",
+            "type": "gallery",
+            "data": {
+              "images": [
+                {
+                  "url": "assets/media/vessels-mesh-frame.jpg",
+                  "caption": "Wire mesh over the plywood frame and ribs"
+                },
+                {
+                  "url": "assets/media/vessels-full-size.jpg",
+                  "caption": "The dish covered with brown paper"
+                }
+              ]
+            }
+          },
+          {
+            "id": "GMEKeaj9MT",
+            "type": "paragraph",
+            "draft": true,
+            "data": {
+              "text": "TO ADD: What you brushed on the paper (it looks glossy), the size of the dish, and who did which part."
             }
           },
           {
@@ -208,14 +267,14 @@
             }
           },
           {
-            "id": "FUELcXZpMg",
+            "id": "Mav3FysoDU",
             "type": "list",
             "data": {
               "style": "unordered",
               "items": [
                 "<b>First dish:</b> cardboard and aluminium foil",
                 "<b>Second dish:</b> designed in Tinkercad and 3D-printed",
-                "<b>Full size (next):</b> two ribs cut on the CNC machine, with mesh stretched between them and covered in spray foam",
+                "<b>Full size:</b> plywood frame and ribs, wire mesh and brown paper",
                 "<b>Exploring:</b> a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down"
               ]
             }
@@ -243,6 +302,19 @@
             }
           },
           {
+            "id": "vumw8KyYXq",
+            "type": "image",
+            "data": {
+              "file": {
+                "url": "assets/media/vessels-3d-printed.jpg"
+              },
+              "caption": "The small 3D-printed dishes",
+              "withBorder": false,
+              "stretched": false,
+              "withBackground": false
+            }
+          },
+          {
             "id": "5aPNFlZoqX",
             "type": "paragraph",
             "data": {
@@ -258,12 +330,12 @@
             }
           },
           {
-            "id": "ICFOaLPoib",
+            "id": "l4EzgKtdri",
             "type": "list",
             "data": {
               "style": "unordered",
               "items": [
-                "<b>Now:</b> preparing two full-size ribs. We changed the plan from fibreglass to mesh and spray foam because it is lighter.",
+                "<b>Now:</b> we have a full-size dish to sit at, and we have started trying it out.",
                 "<b>Prototype 4:</b> tested a small 3D-printed dish. The focal point works.",
                 "<b>Prototype 3:</b> built the first dish from cardboard and foil.",
                 "<b>Midterm:</b> tested Dialogue, our earlier booth idea, with people."
@@ -287,17 +359,18 @@
             }
           },
           {
-            "id": "gwtz8BeEsc",
+            "id": "H5E6s4L8r6",
             "type": "paragraph",
             "data": {
-              "text": "We will cut two full-size ribs on the CNC machine, stretch mesh between them and cover it with spray foam. Sanding matters, because bumps can scatter the sound."
+              "text": "Next we want to test with two people talking through a pair of dishes. We want to see if they can find the right spot on their own, if they can hear each other clearly, and if they feel comfortable."
             }
           },
           {
-            "id": "blJL7jFmUD",
+            "id": "2yIjm8OrVt",
             "type": "paragraph",
+            "draft": true,
             "data": {
-              "text": "So far I have only tested the 3D-printed dish myself. Once we have two full-size sections to sit in, we will test with friends."
+              "text": "TO ADD: What happened when people tried the full-size dish. Could they hear each other? What did they say?"
             }
           }
         ]
@@ -5372,9 +5445,28 @@
         "title": "3D-printed dish",
         "text": "I printed a small, more accurate dish. The sound clearly spiked at the focal point, so we can move on to the full size.",
         "url": "https://app.notion.com/p/Prototype-4-41cabc77834e8050af3df72dc0b745c8"
+      },
+      {
+        "title": "Full-size dish",
+        "text": "We built a dish big enough to sit at, with a plywood frame, wire mesh and brown paper.",
+        "url": ""
       }
     ],
     "research": "My individual research paper will go here after the final submission in spring.",
-    "researchUrl": "https://app.notion.com/p/Research-Question-Annotation-3f3abc77834e80f383b3c044c011445e"
+    "researchUrl": "https://app.notion.com/p/Research-Question-Annotation-3f3abc77834e80f383b3c044c011445e",
+    "photos": [
+      {
+        "url": "assets/media/vessels-sitting.mp4",
+        "caption": "Sitting at the full-size dish"
+      },
+      {
+        "url": "assets/media/vessels-mesh-frame.jpg",
+        "caption": "Wire mesh over the plywood frame"
+      },
+      {
+        "url": "assets/media/vessels-full-size.jpg",
+        "caption": "Covered with brown paper"
+      }
+    ]
   }
 }
