@@ -77,6 +77,10 @@
       {
         "label": "CV",
         "url": "assets/Richmond-Agyenim-Boateng-Resume.pdf?v=20261213"
+      },
+      {
+        "label": "Blog",
+        "url": "https://app.notion.com/p/IM-CAPSTONE-SEMINAR-306abc77834e83fca6c701b0ee6f72d5"
       }
     ]
   },
@@ -89,18 +93,25 @@
       "categories": [
         "physical"
       ],
-      "pitch": "Two parabolic dishes facing each other across a room, so two strangers sitting far apart can hear one another.",
+      "pitch": "Two parabolic dishes across a room, so two strangers can hear each other clearly without sitting face to face.",
       "howTitle": "How I’m making it",
       "how": [
-        "I built our first dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil, and tested it by playing music at its focal point."
+        "I built our first dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil. Then I 3D-printed a small, more accurate dish and saw the sound spike at its focal point. Full-size ribs are next."
       ],
       "tools": [
         "Cardboard",
         "Aluminium foil",
+        "Tinkercad",
+        "3D printing",
         "CNC (next)",
-        "Fibreglass (next)"
+        "Mesh and spray foam (next)"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "Capstone blog",
+          "url": "https://app.notion.com/p/IM-CAPSTONE-SEMINAR-306abc77834e83fca6c701b0ee6f72d5"
+        }
+      ],
       "media": {
         "art": "dish",
         "image": "",
@@ -159,10 +170,10 @@
             }
           },
           {
-            "id": "cvww2bgh7j",
+            "id": "uKXTOexIXV",
             "type": "paragraph",
             "data": {
-              "text": "Two parabolic dishes face each other across an open space. A person sits at each one. When one person speaks into their dish, the curve sends the sound across the room, and the other dish gathers it right at the listener’s ear. So two strangers sitting far apart can hear each other clearly."
+              "text": "Two parabolic dishes are placed apart in an open space, and one person sits at each. The curve of a dish gathers sound at one point, called the focal point. With your head near it, you can hear the other person clearly from a distance. The two people don’t sit face to face, so they talk through sound alone."
             }
           },
           {
@@ -182,10 +193,10 @@
             }
           },
           {
-            "id": "tQGjpi9lzY",
+            "id": "9nwvB9Dagj",
             "type": "paragraph",
             "data": {
-              "text": "I co-developed the concept with my groupmate. I designed and built our first prototype dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil. When I played music near its focal point, I could hear the shape directing the sound."
+              "text": "I developed the concept with my groupmate. I designed and built the first dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil. Then I designed a smaller dish in Tinkercad, 16 cm across and 4 cm deep, 3D-printed it and tested how well it focused sound."
             }
           },
           {
@@ -197,13 +208,14 @@
             }
           },
           {
-            "id": "Of5DTvulDv",
+            "id": "FUELcXZpMg",
             "type": "list",
             "data": {
               "style": "unordered",
               "items": [
-                "<b>Prototype:</b> cardboard ribs and petal-shaped sections lined with aluminium foil",
-                "<b>Next:</b> a full-size rib cut on the CNC machine, and fibreglass for one segment",
+                "<b>First dish:</b> cardboard and aluminium foil",
+                "<b>Second dish:</b> designed in Tinkercad and 3D-printed",
+                "<b>Full size (next):</b> two ribs cut on the CNC machine, with mesh stretched between them and covered in spray foam",
                 "<b>Exploring:</b> a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down"
               ]
             }
@@ -217,10 +229,17 @@
             }
           },
           {
-            "id": "znun4ez4MT",
+            "id": "6XG5MfNygA",
             "type": "paragraph",
             "data": {
-              "text": "Carrying sound turned out to be the easy part. People felt uncomfortable facing each other, and our guiding questions made the conversations feel like interviews. The real problem is making people comfortable enough to listen."
+              "text": "<b>Making people comfortable.</b> Our midterm prototype was a different idea: a private booth called Dialogue, where two people talked using guided questions. Sitting directly opposite each other felt awkward, almost like an interview, and the best conversations happened when people went off topic. That is why people no longer sit face to face in this version."
+            }
+          },
+          {
+            "id": "ZdYBhdXN7Z",
+            "type": "paragraph",
+            "data": {
+              "text": "<b>Knowing if the shape works.</b> The cardboard dish was not very accurate, so we could not be sure it focused sound properly. The 3D-printed dish gave me a more precise curve. The sound wave spiked at the focal point and dropped when I moved away. It also showed me that visitors will need help finding the right spot."
             }
           },
           {
@@ -239,13 +258,15 @@
             }
           },
           {
-            "id": "lV550HvzX0",
+            "id": "ICFOaLPoib",
             "type": "list",
             "data": {
               "style": "unordered",
               "items": [
-                "<b>Midterm:</b> built and tested the first cardboard dish, and got our first critique.",
-                "<b>Now:</b> preparing the CNC rib and fibreglass test, and learning how strangers open up to each other."
+                "<b>Now:</b> preparing two full-size ribs. We changed the plan from fibreglass to mesh and spray foam because it is lighter.",
+                "<b>Prototype 4:</b> tested a small 3D-printed dish. The focal point works.",
+                "<b>Prototype 3:</b> built the first dish from cardboard and foil.",
+                "<b>Midterm:</b> tested Dialogue, our earlier booth idea, with people."
               ]
             }
           },
@@ -266,17 +287,17 @@
             }
           },
           {
-            "id": "0PzmDYBFxU",
+            "id": "gwtz8BeEsc",
             "type": "paragraph",
             "data": {
-              "text": "We will cut a full-size rib on the CNC machine and try fibreglass on one segment. We are also exploring a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down."
+              "text": "We will cut two full-size ribs on the CNC machine, stretch mesh between them and cover it with spray foam. Sanding matters, because bumps can scatter the sound."
             }
           },
           {
-            "id": "YIUujsVpOl",
+            "id": "blJL7jFmUD",
             "type": "paragraph",
             "data": {
-              "text": "We have not tested the full installation with people yet. That is the next big step."
+              "text": "So far I have only tested the 3D-printed dish myself. Once we have two full-size sections to sit in, we will test with friends."
             }
           }
         ]
@@ -5319,5 +5340,41 @@
       "voice-car"
     ],
     "interests": "embodied and accessible interaction, human–robot interaction, and interfaces that reduce distance between people."
+  },
+  "capstone": {
+    "title": "Listening Vessels",
+    "status": "In progress · 2026–27",
+    "concept": "Listening Vessels is an installation that helps strangers have meaningful conversations. Two people sit at two parabolic dishes, apart from each other. The curve of each dish focuses sound, so they can hear each other clearly across the space without sitting face to face.\n\nOur aim is to see if listening to a stranger can also help a person understand themselves a little better.",
+    "project": "listening-vessels",
+    "blog": "https://app.notion.com/p/IM-CAPSTONE-SEMINAR-306abc77834e83fca6c701b0ee6f72d5",
+    "steps": [
+      {
+        "title": "Do we need the robot?",
+        "text": "We started with a humanoid robot companion and built one finger to test it. Then we asked if the robot was taking attention away from our real question, which was self-understanding.",
+        "url": "https://app.notion.com/p/Prototype-3e3abc77834e8097863ef85bb84e4c10"
+      },
+      {
+        "title": "Mirror of Dialogue",
+        "text": "The idea became two people talking through guided questions in a private glass booth.",
+        "url": "https://app.notion.com/p/Situating-your-Materialization-3f0abc77834e80ba81d1dc8425e942d5"
+      },
+      {
+        "title": "Midterm: testing Dialogue",
+        "text": "Sitting directly opposite each other felt awkward, almost like an interview. The best conversations happened when people went off topic.",
+        "url": "https://app.notion.com/p/Midterm-Prototype-3fbabc77834e80c299cac4de80cfd9cd"
+      },
+      {
+        "title": "First dish",
+        "text": "We moved to Listening Vessels, inspired by the Exploratorium. I built a dish from eight cardboard ribs and eight petals lined with aluminium foil.",
+        "url": "https://app.notion.com/p/Prototype-3-40fabc77834e807eba2de1f96ca361a9"
+      },
+      {
+        "title": "3D-printed dish",
+        "text": "I printed a small, more accurate dish. The sound clearly spiked at the focal point, so we can move on to the full size.",
+        "url": "https://app.notion.com/p/Prototype-4-41cabc77834e8050af3df72dc0b745c8"
+      }
+    ],
+    "research": "My individual research paper will go here after the final submission in spring.",
+    "researchUrl": "https://app.notion.com/p/Research-Question-Annotation-3f3abc77834e80f383b3c044c011445e"
   }
 }

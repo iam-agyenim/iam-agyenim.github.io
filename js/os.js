@@ -59,6 +59,7 @@
   const APPS = {
     about:      { title: 'About Me.txt', icon: 'doc', w: 600, h: 560, render: aboutApp },
     projects:   { title: 'Projects', icon: 'folder', w: 900, h: 640, render: projectsApp },
+    capstone:   { title: 'Capstone', icon: 'folder', w: 720, h: 660, render: capstoneApp },
     experience: { title: 'Experience', icon: 'folder', w: 640, h: 560, render: experienceApp },
     skills:     { title: 'Skills.txt', icon: 'doc', w: 560, h: 480, render: skillsApp },
     process:    { title: 'How I work.txt', icon: 'doc', w: 640, h: 600, render: processApp },
@@ -67,7 +68,7 @@
     contact:    { title: 'Say hello', icon: 'mail', w: 540, h: 470, render: contactApp },
     resume:     { title: 'Résumé.pdf', icon: 'pdf', w: 760, h: 820, render: resumeApp },
   };
-  const DESK_ICONS = [['about', 'About Me.txt'], ['projects', 'Projects'], ['experience', 'Experience'], ['skills', 'Skills.txt'], ['process', 'How I work.txt'], ['resume', 'Résumé.pdf'], ['contact', 'Say hello'], ['board', 'Chess'], ['terminal', 'Terminal'], ['simple', 'Simple view']];
+  const DESK_ICONS = [['about', 'About Me.txt'], ['projects', 'Projects'], ['capstone', 'Capstone'], ['experience', 'Experience'], ['skills', 'Skills.txt'], ['process', 'How I work.txt'], ['resume', 'Résumé.pdf'], ['contact', 'Say hello'], ['board', 'Chess'], ['terminal', 'Terminal'], ['simple', 'Simple view']];
   const DOCK = [['contact', 'Say hello'], ['resume', 'Résumé'], ['board', 'Chess'], ['terminal', 'Terminal'], ['projects', 'Projects'], 'sep', ['simple', 'Simple view']];
   const iconFor = (id) => (id === 'simple' ? ICON.simple : ICON[(APPS[id] || {}).icon] || ICON.doc);
 
@@ -317,6 +318,34 @@
         <p class="tip mono">Tip: try the Terminal, or play a game of Chess against the desk.</p>
       </div>`;
   }
+
+  /* ======================================================== capstone */
+  // Shared by the Capstone folder and Simple view.
+  function capstoneHTML() {
+    const c = D.capstone;
+    const out = (url, label, cls = 'btn ghost') => `<a class="${cls}" href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>`;
+    return `
+      <p class="card-meta mono">${esc(c.status || '')}</p>
+      <h3 class="case-title small">${esc(c.title)}</h3>
+      <div class="row-btns cap-btns">
+        ${out(c.blog, 'Read my capstone blog', 'btn')}
+        <button class="btn ghost" type="button" data-open="p/${esc(c.project)}">See the documentation</button>
+      </div>
+      <h4 class="kicker">Concept</h4>
+      ${paras(c.concept).map((t) => `<p>${rich(t)}</p>`).join('')}
+      <h4 class="kicker">How it developed</h4>
+      <ol class="steps">
+        ${(c.steps || []).map((st, n) => `
+          <li>
+            <span class="step-n mono">0${n + 1}</span>
+            <div><h4>${esc(st.title)}</h4><p>${rich(st.text)}</p>${out(st.url, 'Blog post', 'link')}</div>
+          </li>`).join('')}
+      </ol>
+      <h4 class="kicker">Research</h4>
+      <p>${rich(c.research || '')}</p>
+      ${c.researchUrl ? `<p>${out(c.researchUrl, 'My research question and sources', 'link')}</p>` : ''}`;
+  }
+  function capstoneApp(body) { body.innerHTML = `<div class="pad txt">${capstoneHTML()}</div>`; }
 
   /* ======================================================== projects */
   function thumb(p) {
@@ -714,14 +743,14 @@
     let hi = 0;
     const say = (html, cls = '') => { out.insertAdjacentHTML('beforeend', `<div class="${cls}">${html}</div>`); term.scrollTop = term.scrollHeight; };
     const { site, contact, projects } = D;
-    const names = { about: 'about', projects: 'projects', experience: 'experience', skills: 'skills', process: 'process', board: 'board', chess: 'board', contact: 'contact', resume: 'resume', simple: 'simple' };
+    const names = { about: 'about', projects: 'projects', capstone: 'capstone', experience: 'experience', skills: 'skills', process: 'process', board: 'board', chess: 'board', contact: 'contact', resume: 'resume', simple: 'simple' };
 
     const CMDS = {
       help: () => say(`commands:
   <b>whoami</b>       who made this desk
   <b>ls</b>           what's on the desk
   <b>projects</b>     list my projects
-  <b>open</b> &lt;name&gt;  open a window (about, projects, board, resume, disco-house…)
+  <b>open</b> &lt;name&gt;  open a window (about, projects, capstone, board, resume, disco-house…)
   <b>skills</b>       what I work with
   <b>contact</b>      how to reach me
   <b>sensor</b>       read the desk's proximity sensor
@@ -808,6 +837,7 @@
         <p class="pw-hint mono">Click a project to preview it.</p>
         <div id="s-browser"></div>
       </section>
+      <section id="s-capstone"><h2 class="kicker">Capstone</h2>${capstoneHTML()}</section>
       <section><h2 class="kicker">About</h2>${paras(about.text).map((t) => `<p>${rich(t)}</p>`).join('')}
         <p class="s-status"><i aria-hidden="true"></i>${esc(contact.text || '')}</p>
       </section>
