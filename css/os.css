@@ -552,6 +552,53 @@ body.simple-on .dock { display: none; }
 .doc-draft > :first-child { margin-top: 0; }
 .doc-draft > :last-child { margin-bottom: 0; }
 
+/* ------------------------------------------------------------ photos */
+.i-dusk { fill: #5b4bb5; } .i-sky { fill: #2b2a52; } .i-hill { fill: #8f9bff; }
+.ph-app { flex: 1; min-height: 0; display: grid; grid-template-columns: 180px 1fr; }
+.ph-app.solo { grid-template-columns: 1fr; }
+.ph-side { border-right: 1px solid var(--line); padding: 16px 10px; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; }
+.ph-side button { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; text-align: left; border: 0; background: none; color: var(--ink-2); font: 500 0.88rem var(--sans); padding: 7px 10px; border-radius: 8px; cursor: pointer; }
+.ph-side button:hover { background: var(--field); color: var(--ink); }
+.ph-side button.on { background: var(--accent-soft); color: var(--ink); }
+.ph-side small { color: var(--ink-2); font: 0.72rem var(--mono); }
+.ph-main { overflow-y: auto; overscroll-behavior: contain; padding: 22px 24px 28px; min-width: 0; }
+.ph-note { color: var(--ink-2); max-width: 60ch; margin: 6px 0 0; }
+/* rows fill the width and every photo keeps its own shape */
+.ph-grid { --row: 190px; list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.ph-grid::after { content: ""; flex-grow: 1000; }
+.ph-grid li { flex: var(--r) 1 calc(var(--r) * var(--row)); max-width: calc(var(--r) * var(--row) * 2.1); }
+.ph-grid button { display: block; width: 100%; padding: 0; border: 0; background: var(--field); border-radius: 6px; overflow: hidden; cursor: zoom-in; aspect-ratio: var(--r); }
+.ph-grid img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s, filter 0.2s; }
+.ph-grid button:hover img { transform: scale(1.025); filter: brightness(1.08); }
+.ph-grid button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.simple-page .ph-grid { --row: 150px; }
+.ph-more { margin-top: 14px; }
+
+.ph-view { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; margin: 0; background: #0b0b10; color: #eceaf4; overflow: hidden; }
+.ph-view[open] { display: grid; grid-template: "top top top" 52px "prev img next" minmax(0, 1fr) "cap cap cap" auto / 64px minmax(0, 1fr) 64px; }
+.ph-top { grid-area: top; display: flex; align-items: center; justify-content: space-between; padding: 0 12px 0 20px; }
+.ph-count { font-size: 0.78rem; color: #b5b3c6; }
+.ph-view button { background: none; border: 0; color: #fff; cursor: pointer; border-radius: 10px; }
+.ph-view button:hover { background: rgba(255, 255, 255, 0.1); }
+.ph-view button:focus-visible { outline: 2px solid #8f9bff; outline-offset: -2px; }
+.ph-close { width: 44px; height: 44px; font-size: 1.9rem; line-height: 1; }
+.ph-nav { font-size: 2.6rem; line-height: 1; height: 96px; align-self: center; margin: 0 8px; }
+.ph-nav.prev { grid-area: prev; } .ph-nav.next { grid-area: next; }
+.ph-view img { grid-area: img; width: 100%; height: 100%; object-fit: contain; min-height: 0; user-select: none; }
+.ph-cap { margin: 0; min-height: 56px; padding: 14px 20px calc(16px + env(safe-area-inset-bottom, 0px)); text-align: center; grid-area: cap; font-size: 0.92rem; }
+.ph-cap b { font-weight: 600; } .ph-cap span { color: #b5b3c6; } .ph-cap b + span { margin-left: 10px; }
+.ph-view.single .ph-nav { visibility: hidden; }
+@media (max-width: 819px) {
+  .ph-app { display: flex; flex-direction: column; }
+  .ph-side { flex: none; flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 10px 14px; }
+  .ph-side button { flex: none; min-height: 40px; align-items: center; }
+  .ph-main { flex: 1; min-height: 0; padding: 18px 14px calc(28px + env(safe-area-inset-bottom, 0px)); }
+  .ph-grid, .simple-page .ph-grid { --row: 130px; gap: 4px; }
+  .ph-view[open] { grid-template-columns: 0 minmax(0, 1fr) 0; }
+  .ph-nav { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .ph-grid img { transition: none; } .ph-grid button:hover img { transform: none; } }
+
 /* ---------------------------------------------------------- lightbox */
 .lightbox { border: 0; padding: 0; background: transparent; max-width: min(1200px, 94vw); max-height: 92vh; }
 .lightbox::backdrop { background: rgba(8, 9, 18, 0.88); }

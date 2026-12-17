@@ -8,6 +8,8 @@
       "Product & interaction designer"
     ],
     "places": "NYU Abu Dhabi · from Ghana",
+    "headline": "I design things that *notice people*.",
+    "intro": "I’m Richmond, and I study Interactive Media and Computer Science at NYU Abu Dhabi. I build objects, installations and interfaces that sense what a person does and respond, and I prototype them with cardboard, sensors and code, then keep changing them until they make sense to someone other than me.",
     "quote": "I want to keep building things that wake up when someone reaches for them.",
     "quoteAuthor": "Richmond",
     "disciplines": [
@@ -16,14 +18,12 @@
       "Prototyping",
       "Creative coding"
     ],
-    "footer": "Designed and coded by me. The dots at the top are listening.",
-    "headline": "I design things that *notice people*.",
-    "intro": "I’m Richmond, and I study Interactive Media and Computer Science at NYU Abu Dhabi. I build objects, installations and interfaces that sense what a person does and respond, and I prototype them with cardboard, sensors and code, then keep changing them until they make sense to someone other than me."
+    "footer": "Designed and coded by me. The dots at the top are listening."
   },
   "about": {
     "title": "About",
-    "exploringTitle": "Now exploring",
     "text": "I’m Richmond, a product and interaction designer from Ghana, studying Interactive Media with a minor in Computer Science at NYU Abu Dhabi. I build interactive objects and spaces that respond to people, and I’m drawn to presence and the invisible. I want to design interactive products where the digital and the physical meet.",
+    "exploringTitle": "Now exploring",
     "exploring": "How can we give ordinary objects a sense of awareness, presence, and personality?\nHow can we make invisible human experiences, like memory, emotion, and attention, tangible through interaction?\nHow can machines become creative collaborators rather than simply tools that follow instructions?"
   },
   "board": {
@@ -90,6 +90,7 @@
       "title": "Listening Vessels",
       "featured": false,
       "meta": "Capstone · in progress · with a groupmate",
+      "label": "Interactive installation",
       "categories": [
         "physical"
       ],
@@ -134,10 +135,10 @@
           {
             "id": "lyApVduHHi",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Your groupmate’s name, if they are happy to be named."
-            }
+            },
+            "draft": true
           },
           {
             "id": "sRF3hHge6N",
@@ -199,10 +200,10 @@
           {
             "id": "Re7plJFqZL",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Photos of the cardboard dish and the midterm booth."
-            }
+            },
+            "draft": true
           },
           {
             "id": "NVqzIqFAJe",
@@ -238,10 +239,10 @@
           {
             "id": "GMEKeaj9MT",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: What you brushed on the paper (it looks glossy), the size of the dish, and who did which part."
-            }
+            },
+            "draft": true
           },
           {
             "id": "drXHygBsjG",
@@ -345,10 +346,10 @@
           {
             "id": "xLWA48KQ0H",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Add a dated line here each time something changes (newest at the top)."
-            }
+            },
+            "draft": true
           },
           {
             "id": "iDiHBh2vAu",
@@ -368,14 +369,13 @@
           {
             "id": "2yIjm8OrVt",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: What happened when people tried the full-size dish. Could they hear each other? What did they say?"
-            }
+            },
+            "draft": true
           }
         ]
-      },
-      "label": "Interactive installation"
+      }
     },
     {
       "id": "mirage-of-the-self",
@@ -413,12 +413,7 @@
         "embed": "",
         "alt": ""
       },
-      "piece": {
-        "type": "",
-        "square": "",
-        "why": "",
-        "promotion": ""
-      },
+      "piece": null,
       "doc": {
         "time": 1797148800000,
         "version": "2.31.7",
@@ -433,10 +428,10 @@
           {
             "id": "Pr1ass7WzF",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Your teammates’ names, the course, and when and where it was shown."
-            }
+            },
+            "draft": true
           },
           {
             "id": "y6wqcGLFYA",
@@ -463,10 +458,10 @@
           {
             "id": "rm7ffUx9I8",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: A sentence or two in your own words on why you wanted to make this."
-            }
+            },
+            "draft": true
           },
           {
             "id": "gqmA0WQTZj",
@@ -508,10 +503,10 @@
           {
             "id": "PGO8Lt5Vs8",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Photos or a video of the path, the footsteps and the oasis. A simple top-down sketch of the layout would also help."
-            }
+            },
+            "draft": true
           },
           {
             "id": "WKNvZzxTKT",
@@ -531,10 +526,10 @@
           {
             "id": "25sXv7xSYR",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Say exactly what you did (for example the electronics and code) and what your teammates did."
-            }
+            },
+            "draft": true
           },
           {
             "id": "0NGTxFQhXe",
@@ -582,10 +577,10 @@
           {
             "id": "QIgoacx1JX",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Check these two challenges match what really happened, and add what you learned from showing it to visitors."
-            }
+            },
+            "draft": true
           }
         ]
       }
@@ -595,6 +590,7 @@
       "title": "Hand-Controlled Robotic Arm",
       "featured": false,
       "meta": "Creative Robotics & Technology · Computer vision",
+      "label": "Robotics",
       "categories": [
         "cs",
         "ai",
@@ -910,14 +906,14 @@
             }
           }
         ]
-      },
-      "label": "Robotics"
+      }
     },
     {
       "id": "campus-explorer",
       "title": "Campus Explorer",
       "featured": false,
       "meta": "VR & immersive",
+      "label": "VR & immersive",
       "categories": [
         "vr"
       ],
@@ -1096,10 +1092,10 @@
           {
             "id": "l7bUJ2sy5Z",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Was this a solo or group project? If others helped (narration, UI, testing), say who did what."
-            }
+            },
+            "draft": true
           },
           {
             "id": "YuDEbrPk4E",
@@ -1142,10 +1138,10 @@
           {
             "id": "Hvc05peqzm",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: One or two real problems you hit (for example lining up the 360° photos, or making the arrows feel natural) and how you solved them."
-            }
+            },
+            "draft": true
           },
           {
             "id": "XCp8Hjx1UL",
@@ -1181,14 +1177,14 @@
             }
           }
         ]
-      },
-      "label": "VR & immersive"
+      }
     },
     {
       "id": "air-harp",
       "title": "Air Harp",
       "featured": false,
       "meta": "Wearable instrument · Physical computing",
+      "label": "Physical computing",
       "categories": [
         "physical"
       ],
@@ -1391,10 +1387,10 @@
           {
             "id": "HBK49hfsp9",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Was the Air Harp a solo project? If anyone helped, say who did what. Is the guitar image the real instrument or the design file? Update the next steps if the screen visuals are now decided."
-            }
+            },
+            "draft": true
           },
           {
             "id": "CNQDCTa1EI",
@@ -1605,14 +1601,14 @@
             }
           }
         ]
-      },
-      "label": "Physical computing"
+      }
     },
     {
       "id": "voice-car",
       "title": "Voice-Controlled Robotic Car",
       "featured": false,
       "meta": "Physical computing · Web",
+      "label": "Physical computing",
       "categories": [
         "physical",
         "web"
@@ -2023,14 +2019,14 @@
             }
           }
         ]
-      },
-      "label": "Physical computing"
+      }
     },
     {
       "id": "disco-house",
       "title": "Disco House",
       "featured": true,
       "meta": "2026 · Desert Media Art · Installation",
+      "label": "Interactive installation",
       "categories": [
         "physical"
       ],
@@ -2235,10 +2231,10 @@
           {
             "id": "R6Sny6rQ3t",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Check this is right. If anyone helped (for example with the song or the tent), say who and what they did."
-            }
+            },
+            "draft": true
           },
           {
             "id": "CGCla8Ldkk",
@@ -2539,14 +2535,14 @@
             }
           }
         ]
-      },
-      "label": "Interactive installation"
+      }
     },
     {
       "id": "graphloc",
       "title": "Graphloc",
       "featured": false,
       "meta": "2026 · Research · AI for code",
+      "label": "Research · AI",
       "categories": [
         "cs",
         "ai"
@@ -2578,12 +2574,7 @@
         "embed": "",
         "alt": "Graph of the files linked to the file a real Flask bug fix changed"
       },
-      "piece": {
-        "type": "",
-        "square": "",
-        "why": "",
-        "promotion": ""
-      },
+      "piece": null,
       "doc": {
         "time": 1796860800000,
         "version": "2.31.7",
@@ -2722,14 +2713,14 @@
             }
           }
         ]
-      },
-      "label": "Research · AI"
+      }
     },
     {
       "id": "aircraft-belt-defects",
       "title": "Aircraft Belt Defect Prediction",
       "featured": false,
       "meta": "2026 · Machine learning · AI agents",
+      "label": "Machine learning",
       "categories": [
         "cs",
         "ai"
@@ -2765,12 +2756,7 @@
         "embed": "",
         "alt": "Fleet dashboard ranking aircraft by defect risk"
       },
-      "piece": {
-        "type": "",
-        "square": "",
-        "why": "",
-        "promotion": ""
-      },
+      "piece": null,
       "doc": {
         "time": 1796860800000,
         "version": "2.31.7",
@@ -2928,14 +2914,14 @@
             }
           }
         ]
-      },
-      "label": "Machine learning"
+      }
     },
     {
       "id": "ai-news-intelligence",
       "title": "AI News Intelligence",
       "featured": false,
       "meta": "2026 · Full-stack NLP · Evaluation",
+      "label": "NLP · Full stack",
       "categories": [
         "cs",
         "ai",
@@ -2969,12 +2955,7 @@
         "embed": "",
         "alt": "The News Intelligence dashboard"
       },
-      "piece": {
-        "type": "",
-        "square": "",
-        "why": "",
-        "promotion": ""
-      },
+      "piece": null,
       "doc": {
         "time": 1796860800000,
         "version": "2.31.7",
@@ -3134,14 +3115,14 @@
             }
           }
         ]
-      },
-      "label": "NLP · Full stack"
+      }
     },
     {
       "id": "wisp",
       "title": "Wisp",
       "featured": false,
       "meta": "2026 · Founder · AI coding agent",
+      "label": "AI agent",
       "categories": [
         "cs",
         "ai",
@@ -3168,12 +3149,7 @@
         "embed": "",
         "alt": ""
       },
-      "piece": {
-        "type": "",
-        "square": "",
-        "why": "",
-        "promotion": ""
-      },
+      "piece": null,
       "doc": {
         "time": 1796860800000,
         "version": "2.31.7",
@@ -3258,14 +3234,14 @@
             }
           }
         ]
-      },
-      "label": "AI agent"
+      }
     },
     {
       "id": "syllabus-plus",
       "title": "Syllabus+",
       "featured": false,
       "meta": "Team project · Web",
+      "label": "UX design",
       "categories": [
         "web"
       ],
@@ -3686,14 +3662,14 @@
             }
           }
         ]
-      },
-      "label": "UX design"
+      }
     },
     {
       "id": "learnai",
       "title": "LearnAI",
       "featured": false,
       "meta": "AI · Web",
+      "label": "AI tool",
       "categories": [
         "cs",
         "ai",
@@ -4121,14 +4097,14 @@
             }
           }
         ]
-      },
-      "label": "AI tool"
+      }
     },
     {
       "id": "echoes-of-place",
       "title": "Echoes of Place",
       "featured": false,
       "meta": "Site-specific sound artwork · with Areeba",
+      "label": "Sound installation",
       "categories": [
         "physical",
         "art"
@@ -4263,10 +4239,10 @@
           {
             "id": "O5yhO7adRV",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: What did Areeba do? Which site did you record, and who did the recording?"
-            }
+            },
+            "draft": true
           },
           {
             "id": "rItghwUXc4",
@@ -4292,10 +4268,10 @@
           {
             "id": "ZBE120LB2q",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: Which software did you use for the visuals and the sound (for example TouchDesigner, p5.js, Audacity)?"
-            }
+            },
+            "draft": true
           },
           {
             "id": "8BE9JXHdnr",
@@ -4309,10 +4285,10 @@
           {
             "id": "YR9ETO0U5d",
             "type": "paragraph",
-            "draft": true,
             "data": {
               "text": "TO ADD: One real challenge (for example syncing visuals with sound, or getting people to write their reactions) and what you learned."
-            }
+            },
+            "draft": true
           },
           {
             "id": "kXcnjHIa3l",
@@ -4355,14 +4331,14 @@
             }
           }
         ]
-      },
-      "label": "Sound installation"
+      }
     },
     {
       "id": "forming-presence",
       "title": "Forming Presence",
       "featured": false,
       "meta": "Exhibition · Co-curator · Fall 2025",
+      "label": "Exhibition",
       "categories": [
         "physical",
         "art"
@@ -4675,14 +4651,14 @@
             }
           }
         ]
-      },
-      "label": "Exhibition"
+      }
     },
     {
       "id": "a-noizzz",
       "title": "A NOIZZZ",
       "featured": false,
       "meta": "Internet artwork · with Adeliya",
+      "label": "Creative coding",
       "categories": [
         "web",
         "art"
@@ -4891,14 +4867,14 @@
             }
           }
         ]
-      },
-      "label": "Creative coding"
+      }
     },
     {
       "id": "biocalm",
       "title": "BioCalm",
       "featured": false,
       "meta": "Installation concept · with Darmen",
+      "label": "Installation concept",
       "categories": [
         "physical",
         "ai",
@@ -5193,14 +5169,14 @@
             }
           }
         ]
-      },
-      "label": "Installation concept"
+      }
     },
     {
       "id": "confined-intelligence",
       "title": "Confined Intelligence",
       "featured": false,
       "meta": "p5.js sketch · with Diana Donatella",
+      "label": "Creative coding",
       "categories": [
         "ai",
         "web",
@@ -5382,8 +5358,7 @@
             }
           }
         ]
-      },
-      "label": "Creative coding"
+      }
     }
   ],
   "process": {
@@ -5466,6 +5441,257 @@
       {
         "url": "assets/media/vessels-full-size.jpg",
         "caption": "Covered with brown paper"
+      }
+    ]
+  },
+  "photography": {
+    "intro": "",
+    "albums": [
+      {
+        "title": "NYUAD ATHLETICS",
+        "note": "",
+        "photos": [
+          {
+            "src": "assets/photos/dsc-2376-e0542e.jpg",
+            "thumb": "assets/photos/dsc-2376-e0542e-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-1984-5bfedd.jpg",
+            "thumb": "assets/photos/img-1984-5bfedd-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-2010-6f7ced.jpg",
+            "thumb": "assets/photos/img-2010-6f7ced-small.jpg",
+            "w": 2000,
+            "h": 1333,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-2014-1c138e.jpg",
+            "thumb": "assets/photos/img-2014-1c138e-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-2015-e88869.jpg",
+            "thumb": "assets/photos/img-2015-e88869-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-2017-133fff.jpg",
+            "thumb": "assets/photos/img-2017-133fff-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-2024-a8bf49.jpg",
+            "thumb": "assets/photos/img-2024-a8bf49-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-2025-1-a15aa3.jpg",
+            "thumb": "assets/photos/img-2025-1-a15aa3-small.jpg",
+            "w": 2000,
+            "h": 1936,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-2031-63f132.jpg",
+            "thumb": "assets/photos/img-2031-63f132-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-2048-29f25a.jpg",
+            "thumb": "assets/photos/img-2048-29f25a-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-2506-1-106885.jpg",
+            "thumb": "assets/photos/img-2506-1-106885-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-3030-af1f06.jpg",
+            "thumb": "assets/photos/img-3030-af1f06-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-3057-085f36.jpg",
+            "thumb": "assets/photos/img-3057-085f36-small.jpg",
+            "w": 1377,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-3190-1-031a0d.jpg",
+            "thumb": "assets/photos/img-3190-1-031a0d-small.jpg",
+            "w": 2000,
+            "h": 1333,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-3311-1-dcf984.jpg",
+            "thumb": "assets/photos/img-3311-1-dcf984-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-3311-df7b6b.jpg",
+            "thumb": "assets/photos/img-3311-df7b6b-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-3411-f44b42.jpg",
+            "thumb": "assets/photos/img-3411-f44b42-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-4383-47291d.jpg",
+            "thumb": "assets/photos/img-4383-47291d-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-4975-e841ad.jpg",
+            "thumb": "assets/photos/img-4975-e841ad-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-5041-eb96a5.jpg",
+            "thumb": "assets/photos/img-5041-eb96a5-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-5915-b4c52b.jpg",
+            "thumb": "assets/photos/img-5915-b4c52b-small.jpg",
+            "w": 2000,
+            "h": 1333,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-5926-28133b.jpg",
+            "thumb": "assets/photos/img-5926-28133b-small.jpg",
+            "w": 1852,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-5939-58cfa9.jpg",
+            "thumb": "assets/photos/img-5939-58cfa9-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          },
+          {
+            "src": "assets/photos/img-6036-c962f3.jpg",
+            "thumb": "assets/photos/img-6036-c962f3-small.jpg",
+            "w": 1333,
+            "h": 2000,
+            "title": "",
+            "place": "",
+            "year": "",
+            "alt": ""
+          }
+        ]
       }
     ]
   }

@@ -48,6 +48,7 @@
     folder: '<svg viewBox="0 0 64 64" aria-hidden="true"><path class="i-folder-back" d="M6 16a4 4 0 0 1 4-4h14l5 5h25a4 4 0 0 1 4 4v29a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z"/><path class="i-folder" d="M6 24a4 4 0 0 1 4-4h44a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z"/><circle class="i-glow" cx="32" cy="37" r="4"/></svg>',
     pdf: '<svg viewBox="0 0 64 64" aria-hidden="true"><path class="i-paper" d="M16 6h22l12 12v38a3 3 0 0 1-3 3H16a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/><path class="i-fold" d="M38 6v9a3 3 0 0 0 3 3h9"/><rect class="i-pdf" x="9" y="34" width="30" height="14" rx="3"/><text x="24" y="44.5" class="i-pdf-t">PDF</text></svg>',
     mail: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect class="i-tile i-blue" x="4" y="4" width="56" height="56" rx="14"/><rect class="i-white" x="14" y="20" width="36" height="25" rx="4"/><path class="i-env" d="m16 23 16 12 16-12"/></svg>',
+    photos: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect class="i-tile i-dusk" x="4" y="4" width="56" height="56" rx="14"/><rect class="i-white" x="12" y="15" width="40" height="34" rx="4"/><rect class="i-sky" x="15.5" y="18.5" width="33" height="27" rx="2"/><circle class="i-glow" cx="40" cy="26.5" r="4"/><path class="i-hill" d="M15.5 41 25 29.5 33 38.5 37.5 34 48.5 43.5A2 2 0 0 1 46.5 45.5H17.5A2 2 0 0 1 15.5 43.5z"/></svg>',
     board: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect class="i-tile i-sand" x="4" y="4" width="56" height="56" rx="14"/><path class="i-sq" d="M4 18a14 14 0 0 1 14-14h14v28H4zM32 32h28v14a14 14 0 0 1-14 14H32z"/><text x="32" y="44" class="i-piece">♞︎</text></svg>',
     term: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect class="i-tile i-ink" x="4" y="4" width="56" height="56" rx="14"/><path class="i-prompt" d="m17 24 9 8-9 8"/><path class="i-cursor" d="M30 41h15"/></svg>',
     simple: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect class="i-tile i-green" x="4" y="4" width="56" height="56" rx="14"/><rect class="i-white" x="17" y="14" width="30" height="36" rx="3"/><path class="i-lines-d" d="M22 23h20M22 30h20M22 37h13"/></svg>',
@@ -60,6 +61,7 @@
     about:      { title: 'About Me.txt', icon: 'doc', w: 600, h: 560, render: aboutApp },
     projects:   { title: 'Projects', icon: 'folder', w: 900, h: 640, render: projectsApp },
     capstone:   { title: 'Capstone', icon: 'folder', w: 720, h: 660, render: capstoneApp },
+    photos:     { title: 'Photos', icon: 'photos', w: 940, h: 660, render: (body) => window.PHOTOS.app(body, D) },
     experience: { title: 'Experience', icon: 'folder', w: 640, h: 560, render: experienceApp },
     skills:     { title: 'Skills.txt', icon: 'doc', w: 560, h: 480, render: skillsApp },
     process:    { title: 'How I work.txt', icon: 'doc', w: 640, h: 600, render: processApp },
@@ -68,8 +70,8 @@
     contact:    { title: 'Say hello', icon: 'mail', w: 540, h: 470, render: contactApp },
     resume:     { title: 'Résumé.pdf', icon: 'pdf', w: 760, h: 820, render: resumeApp },
   };
-  const DESK_ICONS = [['about', 'About Me.txt'], ['projects', 'Projects'], ['capstone', 'Capstone'], ['experience', 'Experience'], ['skills', 'Skills.txt'], ['process', 'How I work.txt'], ['resume', 'Résumé.pdf'], ['contact', 'Say hello'], ['board', 'Chess'], ['terminal', 'Terminal'], ['simple', 'Simple view']];
-  const DOCK = [['contact', 'Say hello'], ['resume', 'Résumé'], ['board', 'Chess'], ['terminal', 'Terminal'], ['projects', 'Projects'], 'sep', ['simple', 'Simple view']];
+  const DESK_ICONS = [['about', 'About Me.txt'], ['projects', 'Projects'], ['capstone', 'Capstone'], ['photos', 'Photos'], ['experience', 'Experience'], ['skills', 'Skills.txt'], ['process', 'How I work.txt'], ['resume', 'Résumé.pdf'], ['contact', 'Say hello'], ['board', 'Chess'], ['terminal', 'Terminal'], ['simple', 'Simple view']];
+  const DOCK = [['contact', 'Say hello'], ['resume', 'Résumé'], ['photos', 'Photos'], ['board', 'Chess'], ['terminal', 'Terminal'], ['projects', 'Projects'], 'sep', ['simple', 'Simple view']];
   const iconFor = (id) => (id === 'simple' ? ICON.simple : ICON[(APPS[id] || {}).icon] || ICON.doc);
 
   /* ============================================================ paint */
@@ -97,6 +99,11 @@
       $('#sticky-list').innerHTML = exploring.map((q) => `<li>${esc(q)}</li>`).join('');
     }
 
+    // Photos stays off the live site until there is something in it.
+    if (!window.PHOTOS.ready(D)) {
+      [DESK_ICONS, DOCK].forEach((list) => list.splice(list.findIndex((x) => x[0] === 'photos'), 1));
+      delete APPS.photos;
+    }
     $('#icons').innerHTML = DESK_ICONS.map(([id, label]) => `
       <li><button class="icon" type="button" data-open="${id}">${iconFor(id)}<span>${esc(label)}</span></button></li>`).join('');
     $('#dock').innerHTML = DOCK.map((d) => (d === 'sep' ? '<span class="dock-sep" aria-hidden="true"></span>' : `
@@ -744,14 +751,14 @@
     let hi = 0;
     const say = (html, cls = '') => { out.insertAdjacentHTML('beforeend', `<div class="${cls}">${html}</div>`); term.scrollTop = term.scrollHeight; };
     const { site, contact, projects } = D;
-    const names = { about: 'about', projects: 'projects', capstone: 'capstone', experience: 'experience', skills: 'skills', process: 'process', board: 'board', chess: 'board', contact: 'contact', resume: 'resume', simple: 'simple' };
+    const names = { about: 'about', projects: 'projects', capstone: 'capstone', ...(APPS.photos ? { photos: 'photos', photography: 'photos' } : {}), experience: 'experience', skills: 'skills', process: 'process', board: 'board', chess: 'board', contact: 'contact', resume: 'resume', simple: 'simple' };
 
     const CMDS = {
       help: () => say(`commands:
   <b>whoami</b>       who made this desk
   <b>ls</b>           what's on the desk
   <b>projects</b>     list my projects
-  <b>open</b> &lt;name&gt;  open a window (about, projects, capstone, board, resume, disco-house…)
+  <b>open</b> &lt;name&gt;  open a window (about, projects, capstone, ${APPS.photos ? 'photos, ' : ''}board, resume, disco-house…)
   <b>skills</b>       what I work with
   <b>contact</b>      how to reach me
   <b>sensor</b>       read the desk's proximity sensor
@@ -839,6 +846,7 @@
         <div id="s-browser"></div>
       </section>
       <section id="s-capstone"><h2 class="kicker">Capstone</h2>${capstoneHTML()}</section>
+      ${window.PHOTOS.simple(D)}
       <section><h2 class="kicker">About</h2>${paras(about.text).map((t) => `<p>${rich(t)}</p>`).join('')}
         <p class="s-status"><i aria-hidden="true"></i>${esc(contact.text || '')}</p>
       </section>
@@ -850,6 +858,7 @@
       </section>`;
     window.ProjectBrowser($('#s-browser'), { projects, categories: D.categories || [], selected: rv.selected || [] });
     window.DOC.wire($('#s-capstone'), lightbox);
+    window.PHOTOS.wireSimple(D);
     $('#simple').hidden = false;
     $('#simple').scrollTop = 0;
     document.body.classList.add('simple-on');
