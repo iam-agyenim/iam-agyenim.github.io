@@ -319,6 +319,7 @@
         <div class="row-btns">
           <button class="btn" type="button" data-open="projects">Projects</button>
           <button class="btn ghost" type="button" data-open="experience">Experience</button>
+          ${APPS.photos ? '<button class="btn ghost" type="button" data-open="photos">Photos</button>' : ''}
           <button class="btn ghost" type="button" data-open="resume">Résumé</button>
           <button class="btn ghost" type="button" data-open="contact">Say hello</button>
         </div>
@@ -439,7 +440,7 @@
               ${line ? `<p>${rich(line)}</p>` : ''}
             </li>`).join('')}
         </ol>
-        <div class="row-btns"><button class="btn" type="button" data-open="resume">Open my résumé</button></div>
+        <div class="row-btns"><button class="btn" type="button" data-open="resume">Open my résumé</button>${APPS.photos ? '<button class="btn ghost" type="button" data-open="photos">See my photos</button>' : ''}</div>
       </div>`;
   }
 
