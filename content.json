@@ -409,10 +409,10 @@
       ],
       "media": {
         "art": "mirage",
-        "image": "",
+        "image": "assets/media/mirage-path.jpg",
         "video": "",
         "embed": "",
-        "alt": ""
+        "alt": "A visitor sitting at the glowing oasis in the desert at night, at the end of a path of coloured glowing steps"
       },
       "piece": null,
       "doc": {
@@ -435,6 +435,14 @@
             "draft": true
           },
           {
+            "id": "gl0QvbHHjW",
+            "type": "embed",
+            "data": {
+              "url": "https://youtu.be/BF3LvGXkZGg",
+              "caption": "Mirage of the Self: video of the installation"
+            }
+          },
+          {
             "id": "y6wqcGLFYA",
             "type": "header",
             "data": {
@@ -443,26 +451,39 @@
             }
           },
           {
-            "id": "KOGbDyvGmo",
+            "id": "YFeKPim8Ma",
             "type": "paragraph",
             "data": {
-              "text": "In the desert, a mirage is water that seems to be there but disappears when you get close. We used that idea, together with the myth of Narcissus, who fell in love with his own reflection in a pool."
+              "text": "Mirage of the Self is an interactive installation journey drawing inspiration from the phenomenon of a desert mirage and the myth of the Greek hunter Narcissus. A mirage is an optical illusion that somehow shows you your desires and wants in life, while in the myth of Narcissus, the cold-hearted hunter is cursed to hopelessly fall in love with his own reflection in the pool of water as a consequence of his arrogance and vanity."
             }
           },
           {
-            "id": "Tnx1G1WPpi",
+            "id": "yUdxA762Q8",
             "type": "paragraph",
             "data": {
-              "text": "We wanted visitors to walk toward something they want, watch it fade as they get closer, and find themselves at the end instead."
+              "text": "This installation is built on a single question: what are we really walking toward when we pursue a destination, and what do we do when the destination turns out to be yourself?"
             }
           },
           {
-            "id": "rm7ffUx9I8",
+            "id": "PJjh1QVzcC",
             "type": "paragraph",
             "data": {
-              "text": "TO ADD: A sentence or two in your own words on why you wanted to make this."
-            },
-            "draft": true
+              "text": "The installation focuses on making this question palpable. We bring this to life through an oasis-like glowing landscape, connected through a series of glowing steps. As the visitors walk, the glowing path turns off behind them, prompting them to move forward."
+            }
+          },
+          {
+            "id": "yKAxBPu31L",
+            "type": "paragraph",
+            "data": {
+              "text": "Upon arrival at the oasis, the lights turn off to focus on the pool’s reflection of the visitor, where a quiet voice leads them through a guided visualisation and deep thinking audio, reflecting on their journey to the oasis, their wants in life, and whether desire was fulfilled along the way through their reflection."
+            }
+          },
+          {
+            "id": "LswHKAO8vt",
+            "type": "paragraph",
+            "data": {
+              "text": "Disappointment, curiosity, a sense of coming home; every response is allowed. Where Narcissus was held at the water’s edge until the end, the viewer is free to look, and then leave. That is the difference between being trapped by your reflection, and being changed by it."
+            }
           },
           {
             "id": "gqmA0WQTZj",
@@ -502,12 +523,36 @@
             }
           },
           {
-            "id": "PGO8Lt5Vs8",
-            "type": "paragraph",
+            "id": "APM8ulnnpV",
+            "type": "gallery",
             "data": {
-              "text": "TO ADD: Photos or a video of the path, the footsteps and the oasis. A simple top-down sketch of the layout would also help."
-            },
-            "draft": true
+              "images": [
+                {
+                  "url": "assets/media/mirage-oasis.jpg",
+                  "caption": "The path of glowing steps leading to the oasis"
+                },
+                {
+                  "url": "assets/media/mirage-reflection.jpg",
+                  "caption": "Meeting your own reflection in the pool"
+                }
+              ]
+            }
+          },
+          {
+            "id": "V54u232xKt",
+            "type": "gallery",
+            "data": {
+              "images": [
+                {
+                  "url": "assets/media/mirage-pool.jpg",
+                  "caption": "Looking into the pool"
+                },
+                {
+                  "url": "assets/media/mirage-leaning.jpg",
+                  "caption": "Leaning in for a closer look"
+                }
+              ]
+            }
           },
           {
             "id": "WKNvZzxTKT",
@@ -521,14 +566,26 @@
             "id": "a80UdmHqH5",
             "type": "paragraph",
             "data": {
-              "text": "This was a team project. The code for the two boards, the footsteps and the oasis, is in my GitHub repository."
+              "text": "This was a team project, and I designed all the technical parts. The code for the two boards, the footsteps and the oasis, is in my GitHub repository."
+            }
+          },
+          {
+            "id": "WdXiCmV7d3",
+            "type": "gallery",
+            "data": {
+              "images": [
+                {
+                  "url": "assets/media/mirage-building.mp4",
+                  "caption": "Me setting up the glowing steps"
+                }
+              ]
             }
           },
           {
             "id": "25sXv7xSYR",
             "type": "paragraph",
             "data": {
-              "text": "TO ADD: Say exactly what you did (for example the electronics and code) and what your teammates did."
+              "text": "TO ADD: What your teammates did."
             },
             "draft": true
           },
