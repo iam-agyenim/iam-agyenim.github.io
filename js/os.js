@@ -849,9 +849,7 @@
       </section>
       <section id="s-capstone"><h2 class="kicker">Capstone</h2>${capstoneHTML()}</section>
       ${window.PHOTOS.simple(D)}
-      <section><h2 class="kicker">About</h2>${paras(about.text).map((t) => `<p>${rich(t)}</p>`).join('')}
-        <p class="s-status"><i aria-hidden="true"></i>${esc(contact.text || '')}</p>
-      </section>
+      <section><h2 class="kicker">About</h2>${paras(about.text).map((t) => `<p>${rich(t)}</p>`).join('')}</section>
       <section><h2 class="kicker">Experience &amp; education</h2>
         ${exp.map(([when, role, org, line]) => `<div class="s-item"><p><b>${esc(role)}</b>${org ? ` · ${esc(org)}` : ''}</p><p class="mono muted">${esc(when)}</p>${line ? `<p>${rich(line)}</p>` : ''}</div>`).join('')}
       </section>
