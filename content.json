@@ -117,10 +117,10 @@
       ],
       "media": {
         "art": "dish",
-        "image": "assets/media/parabolic-pair.jpg",
+        "image": "assets/media/vessels-cover.jpg",
         "video": "",
         "embed": "",
-        "alt": "Two people sitting at two full-size parabolic dishes on opposite sides of a room"
+        "alt": "A person sitting at the full-size listening dish, seen from behind"
       },
       "piece": null,
       "doc": {
@@ -265,6 +265,10 @@
                 {
                   "url": "assets/media/vessels-full-size.jpg",
                   "caption": "The dish covered with brown paper"
+                },
+                {
+                  "url": "assets/media/parabolic-pair.jpg",
+                  "caption": "The two finished dishes across the room"
                 }
               ]
             }
