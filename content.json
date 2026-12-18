@@ -90,7 +90,7 @@
       "id": "parabolic-conversations",
       "title": "Parabolic Conversations",
       "featured": false,
-      "meta": "Capstone · in progress · with a groupmate",
+      "meta": "Capstone · in progress · with Saeed",
       "label": "Interactive installation",
       "categories": [
         "physical"
@@ -98,10 +98,11 @@
       "pitch": "Two parabolic dishes across a room, so two strangers can hear each other clearly without sitting face to face.",
       "howTitle": "How I’m making it",
       "how": [
-        "I built our first dish from cardboard and aluminium foil, then 3D-printed a small, more accurate one and saw the sound spike at its focal point. Now we have a full-size dish that a person can sit at, with a plywood frame, wire mesh and brown paper."
+        "I built our first dish from cardboard and aluminium foil, then 3D-printed a small, more accurate one and saw the sound spike at its focal point. Now Saeed and I have two full-size dishes that people can sit at, made with plywood, wire mesh and brown paper."
       ],
       "tools": [
         "Plywood",
+        "CNC-cut ribs",
         "Wire mesh",
         "Brown paper",
         "Tinkercad",
@@ -116,10 +117,10 @@
       ],
       "media": {
         "art": "dish",
-        "image": "assets/media/vessels-cover.jpg",
+        "image": "assets/media/parabolic-pair.jpg",
         "video": "",
         "embed": "",
-        "alt": "A person sitting at the full-size listening dish, seen from behind"
+        "alt": "Two people sitting at two full-size parabolic dishes on opposite sides of a room"
       },
       "piece": null,
       "doc": {
@@ -130,16 +131,8 @@
             "id": "mywXQ0rn4P",
             "type": "paragraph",
             "data": {
-              "text": "Richmond Agyenim-Boateng, with a groupmate · Capstone · <b>in progress</b>"
+              "text": "Richmond Agyenim-Boateng and Saeed · Capstone · <b>in progress</b>"
             }
-          },
-          {
-            "id": "lyApVduHHi",
-            "type": "paragraph",
-            "data": {
-              "text": "TO ADD: Your groupmate’s name, if they are happy to be named."
-            },
-            "draft": true
           },
           {
             "id": "sRF3hHge6N",
@@ -147,6 +140,41 @@
             "data": {
               "text": "About the project",
               "level": 2
+            }
+          },
+          {
+            "id": "SIt1F7cviE",
+            "type": "paragraph",
+            "data": {
+              "text": "The purpose of this installation is for people that would otherwise not talk to each other to talk to each other. We found through previous conversations that using simple chairs opposite each other, even with guiding prompts, can make people feel uncomfortable and the conversation awkward. We found that one solution is to create distance between the participants."
+            }
+          },
+          {
+            "id": "3SDKNNGSd3",
+            "type": "paragraph",
+            "data": {
+              "text": "A parabola is a shape that reflects incoming sounds or waves into a single point known as the focal point. Two people would sit across from each other in identical parabolas and they would be able to hear each other at a distance."
+            }
+          },
+          {
+            "id": "2j2QikjAwC",
+            "type": "paragraph",
+            "data": {
+              "text": "Our objective is to break social barriers. We often self-segregate based on our socioeconomic status, nationality, background, language, and familiarity. This can create echo chambers where our own beliefs are unchecked, views can get more extreme, and misinformation spreads faster."
+            }
+          },
+          {
+            "id": "Udu0cjhMpK",
+            "type": "paragraph",
+            "data": {
+              "text": "We learned from research that having people talk about what they have in common, rather than what makes them different, brings people closer together."
+            }
+          },
+          {
+            "id": "N775V7Mc1G",
+            "type": "paragraph",
+            "data": {
+              "text": "We want you to have a conversation with the person across from you about what you have in common with them."
             }
           },
           {
@@ -160,7 +188,7 @@
             "id": "Kc1v2XYF1q",
             "type": "paragraph",
             "data": {
-              "text": "But the idea goes beyond hearing. My groupmate and I are interested in how listening to a stranger’s experiences might help a person reflect on their own."
+              "text": "But the idea goes beyond hearing. Saeed and I are interested in how listening to a stranger’s experiences might help a person reflect on their own."
             }
           },
           {
@@ -183,6 +211,10 @@
             "type": "gallery",
             "data": {
               "images": [
+                {
+                  "url": "assets/media/parabolic-talking.mp4",
+                  "caption": "Two people sitting at the two full-size dishes"
+                },
                 {
                   "url": "assets/media/vessels-sitting.mp4",
                   "caption": "Sitting at the full-size dish"
@@ -210,7 +242,7 @@
             "id": "NVqzIqFAJe",
             "type": "header",
             "data": {
-              "text": "Building the full-size dish",
+              "text": "Building the full-size dishes",
               "level": 2
             }
           },
@@ -218,7 +250,7 @@
             "id": "ey4bJvP1BR",
             "type": "paragraph",
             "data": {
-              "text": "The full-size dish has a round plywood frame with two curved ribs crossing inside it. We stretched wire mesh over the ribs to make the curve, then covered it with pieces of brown paper to make a surface that can reflect sound."
+              "text": "Each full-size dish has a round plywood frame with two curved ribs crossing inside it. The ribs were cut on a CNC machine. We stretched wire mesh over the ribs to make the curve, then covered it with pieces of brown paper to make a surface that can reflect sound."
             }
           },
           {
@@ -241,7 +273,7 @@
             "id": "GMEKeaj9MT",
             "type": "paragraph",
             "data": {
-              "text": "TO ADD: What you brushed on the paper (it looks glossy), the size of the dish, and who did which part."
+              "text": "TO ADD: What you brushed on the paper (it looks glossy), and the size of the dishes."
             },
             "draft": true
           },
@@ -257,7 +289,14 @@
             "id": "9nwvB9Dagj",
             "type": "paragraph",
             "data": {
-              "text": "I developed the concept with my groupmate. I designed and built the first dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil. Then I designed a smaller dish in Tinkercad, 16 cm across and 4 cm deep, 3D-printed it and tested how well it focused sound."
+              "text": "I developed the concept with Saeed. I designed and built the first dish from eight cardboard ribs and eight petal-shaped sections lined with aluminium foil. Then I designed a smaller dish in Tinkercad, 16 cm across and 4 cm deep, 3D-printed it and tested how well it focused sound."
+            }
+          },
+          {
+            "id": "BOu609y5bP",
+            "type": "paragraph",
+            "data": {
+              "text": "For the full-size dishes, I put the CNC-cut ribs together, sanded them and cleaned them up. Saeed and I did the rest of the build together."
             }
           },
           {
@@ -276,7 +315,7 @@
               "items": [
                 "<b>First dish:</b> cardboard and aluminium foil",
                 "<b>Second dish:</b> designed in Tinkercad and 3D-printed",
-                "<b>Full size:</b> plywood frame and ribs, wire mesh and brown paper",
+                "<b>Full size:</b> plywood frames, CNC-cut ribs, wire mesh and brown paper",
                 "<b>Exploring:</b> a rope light, a seat sensor, a speaker and a transceiver, so the dishes can respond when someone sits down"
               ]
             }
@@ -337,7 +376,7 @@
             "data": {
               "style": "unordered",
               "items": [
-                "<b>Now:</b> we have a full-size dish to sit at, and we have started trying it out.",
+                "<b>Now:</b> we have two full-size dishes, and two people can sit at them across the room.",
                 "<b>Prototype 4:</b> tested a small 3D-printed dish. The focal point works.",
                 "<b>Prototype 3:</b> built the first dish from cardboard and foil.",
                 "<b>Midterm:</b> tested Dialogue, our earlier booth idea, with people."
@@ -364,14 +403,14 @@
             "id": "H5E6s4L8r6",
             "type": "paragraph",
             "data": {
-              "text": "Next we want to test with two people talking through a pair of dishes. We want to see if they can find the right spot on their own, if they can hear each other clearly, and if they feel comfortable."
+              "text": "Now that two people can sit at the pair of dishes, we want to see if they can find the right spot on their own, if they can hear each other clearly, and if they feel comfortable."
             }
           },
           {
             "id": "2yIjm8OrVt",
             "type": "paragraph",
             "data": {
-              "text": "TO ADD: What happened when people tried the full-size dish. Could they hear each other? What did they say?"
+              "text": "TO ADD: What happened when people tried the two dishes. Could they hear each other? What did they say?"
             },
             "draft": true
           }
@@ -5454,7 +5493,7 @@
   "capstone": {
     "title": "Parabolic Conversations",
     "status": "In progress · 2026–27",
-    "concept": "Parabolic Conversations is an installation that helps strangers have meaningful conversations. Two people sit at two parabolic dishes, apart from each other. The curve of each dish focuses sound, so they can hear each other clearly across the space without sitting face to face.\n\nOur aim is to see if listening to a stranger can also help a person understand themselves a little better.",
+    "concept": "The purpose of this installation is for people that would otherwise not talk to each other to talk to each other. We found through previous conversations that using simple chairs opposite each other, even with guiding prompts, can make people feel uncomfortable and the conversation awkward. We found that one solution is to create distance between the participants.\n\nA parabola is a shape that reflects incoming sounds or waves into a single point known as the focal point. Two people would sit across from each other in identical parabolas and they would be able to hear each other at a distance.\n\nOur objective is to break social barriers. We often self-segregate based on our socioeconomic status, nationality, background, language, and familiarity. This can create echo chambers where our own beliefs are unchecked, views can get more extreme, and misinformation spreads faster.\n\nWe learned from research that having people talk about what they have in common, rather than what makes them different, brings people closer together.\n\nWe want you to have a conversation with the person across from you about what you have in common with them.",
     "project": "parabolic-conversations",
     "blog": "https://app.notion.com/p/IM-CAPSTONE-SEMINAR-306abc77834e83fca6c701b0ee6f72d5",
     "steps": [
@@ -5484,8 +5523,8 @@
         "url": "https://app.notion.com/p/Prototype-4-41cabc77834e8050af3df72dc0b745c8"
       },
       {
-        "title": "Full-size dish",
-        "text": "We built a dish big enough to sit at, with a plywood frame, wire mesh and brown paper.",
+        "title": "Two full-size dishes",
+        "text": "We built two dishes big enough to sit at, with plywood frames, CNC-cut ribs, wire mesh and brown paper. Now two people can sit at them across the room.",
         "url": ""
       }
     ],
@@ -5493,8 +5532,12 @@
     "researchUrl": "https://app.notion.com/p/Research-Question-Annotation-3f3abc77834e80f383b3c044c011445e",
     "photos": [
       {
-        "url": "assets/media/vessels-sitting.mp4",
-        "caption": "Sitting at the full-size dish"
+        "url": "assets/media/parabolic-talking.mp4",
+        "caption": "Two people sitting at the two full-size dishes"
+      },
+      {
+        "url": "assets/media/parabolic-pair.jpg",
+        "caption": "The two dishes across the room"
       },
       {
         "url": "assets/media/vessels-mesh-frame.jpg",
