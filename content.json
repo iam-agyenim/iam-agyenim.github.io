@@ -722,10 +722,10 @@
       ],
       "media": {
         "art": "hand",
-        "image": "",
+        "image": "assets/media/robotic-arm-xarm.jpg",
         "video": "",
         "embed": "",
-        "alt": ""
+        "alt": "The white UFACTORY xArm robotic arm next to its control box"
       },
       "piece": {
         "type": "Q",
