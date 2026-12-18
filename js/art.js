@@ -103,7 +103,7 @@ window.ART = {
     </svg>`,
   },
   dish: {
-    label: 'Two parabolic dishes (Listening Vessels)',
+    label: 'Two parabolic dishes (Parabolic Conversations)',
     svg: `<svg class="art art-dish" viewBox="0 0 400 260" aria-hidden="true">
       <path class="dish" d="M70 50 Q130 130 70 210" />
       <path class="dish" d="M330 50 Q270 130 330 210" />

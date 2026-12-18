@@ -281,7 +281,8 @@
   /* ---------------------------------------------------------- routing */
   // #about, #projects, #p/disco-house, #simple … open straight away.
   function route() {
-    const h = decodeURIComponent(location.hash.slice(1));
+    // the capstone used to be called Listening Vessels; keep old links working
+    const h = decodeURIComponent(location.hash.slice(1)).replace('listening-vessels', 'parabolic-conversations');
     if (!h) return false;
     if (h === 'simple' || APPS[h] || (h.startsWith('p/') && D.projects.some((p) => p.id === h.slice(2)))) { open(h); return true; }
     const p = D.projects.find((x) => x.id === h); // old links: #disco-house
