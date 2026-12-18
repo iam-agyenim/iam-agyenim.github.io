@@ -1,7 +1,7 @@
 /* ==========================================================================
    Richmond Agyenim-Boateng · a desk that notices you
    One page, drawn from content.json:
-   - A night skyline that lights up around the visitor, with a field of listening dots on top
+   - Two hands reaching for each other, with a field of listening dots on top
    - Desktop icons and a dock that open windows (drag, focus, minimise, maximise)
    - Apps: About, Projects (+ one window per project), Experience, Skills,
      How I work, Chess (play the desk), Terminal, Contact, Résumé
@@ -978,7 +978,7 @@
       if (!reduceMotion && !document.hidden) requestAnimationFrame(frame);
     }
 
-    // the skyline drifts with the pointer and lights up around it; glass
+    // the wallpaper drifts with the pointer; glass
     // catches a highlight where the pointer crosses it
     const wall = $('#wall');
     const setPointer = (e) => {
@@ -999,7 +999,7 @@
       }
       if (reduceMotion) frame(performance.now());
     };
-    // a click on the empty desk sends a sonar ping across the city
+    // a click on the empty desk sends a sonar ping across the desk
     addEventListener('click', (e) => {
       if (reduceMotion || !e.target.closest || e.target.closest('button, a, .win, .dock, .menubar, .simple, .sticky, .hello, input, dialog')) return;
       if (!e.target.closest('.desk')) return;
